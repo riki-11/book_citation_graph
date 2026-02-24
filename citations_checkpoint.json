@@ -1,0 +1,25 @@
+{
+  "total_extracted": 3,
+  "last_chunk_processed": 124,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "The Perception of Causality",
+      "author": "Albert Michotte",
+      "context": "The aristocratic Belgian psychologist Albert Michotte published a book in 1945 (translated into English in 1963) that overturned centuries of thinking about causality, going back at least to Hume’s examination of the association of ideas.",
+      "source_chunk": 105
+    },
+    {
+      "title": "Stumbling to Happiness",
+      "author": "Daniel Gilbert",
+      "context": "The psychologist Daniel Gilbert, widely known as the author of Stumbling to Happiness , once wrote an essay, titled “How Mental Systems Believe,” in which he developed a theory of believing and unbelieving that he traced to the seventeenth-century philosopher Baruch Spinoza.",
+      "source_chunk": 111
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "author": "James Surowiecki",
+      "context": "As James Surowiecki explained in his best-selling The Wisdom of Crowds , this is the kind of task in which individuals do very poorly, but pools of individual judgments do remarkably well.",
+      "source_chunk": 117
+    }
+  ]
+}
