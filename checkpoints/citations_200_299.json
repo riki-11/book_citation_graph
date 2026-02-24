@@ -1,0 +1,119 @@
+{
+  "chunk_range": [
+    200,
+    299
+  ],
+  "total_extracted": 18,
+  "last_chunk_processed": 299,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "Moneyball",
+      "author": "Michael Lewis",
+      "context": "Michael Lewis’s bestselling Moneyball is a story about the inefficiency of this mode of prediction.",
+      "source_chunk": 207
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Hsee called the resulting pattern less is more.",
+      "source_chunk": 220
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "context": "The Linda problem and the dinnerware problem have exactly the same structure.",
+      "source_chunk": 220
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "To teach students any psychology they did not know before, you must surprise them. But which surprise will do? Nisbett and Borgida found that when they presented their students with a surprising statistical fact, the students managed to learn nothing at all. But when the students were surprised by individual cases—two nice people who had not helped—they immediately made the generalization and inferred that helping is more difficult than they had thought. Nisbett and Borgida summarize the results in a memorable sentence:\n\nSubjects’ unwillingness to deduce the particular from the general was matched only by their willingness to infer the general from the particular.\n\nThis is a profoundly important conclusion. People who are taught surprising statistical facts about human behavior may be impressed to the point of telling their friends about what they have heard, but this does not mean that their understanding of the world has really changed. The test of learning psychology is whether your understanding of situations you encounter has changed, not whether you have learned a new fact. There is a deep gap between our thinking about statistics and our thinking about individual cases. Statistical results with a causal interpretation have a stronger effect on our thinking than noncausal information. But even compelling causal statistics will not change long-held beliefs or beliefs rooted in personal experience. On the other hand, surprising individual cases have a powerful impact and are a more effective tool for teaching psychology because the incongruity must be resolved and embedded in a causal story. That is why this book contains questions that are addressed personally to the reader. You are more likely to learn something by finding surprises in your own behavior than by hearing surprising facts about people in general.\n\nSpeaking of Causes and Statistics",
+      "source_chunk": 239
+    },
+    {
+      "title": "Regression towards Mediocrity in Hereditary Stature",
+      "author": "Sir Francis Galton",
+      "context": "You can sense the thrill of discovery in an article he published in 1886 under the title “Regression towards Mediocrity in Hereditary Stature,” which reports measurements of size in successive generations of seeds and in comparisons of the height of children to the height of their parents.",
+      "source_chunk": 247
+    },
+    {
+      "title": "Judgment in Managerial Decision Making",
+      "author": "Max Bazerman",
+      "context": "One of my favorite examples of the errors of intuitive prediction is adapted from Max Bazerman’s excellent text Judgment in Managerial Decision Making :",
+      "source_chunk": 252
+    },
+    {
+      "title": "Judgment in Managerial Decision Making",
+      "author": "Max Bazerman",
+      "context": "One of my favorite examples of the errors of intuitive prediction is adapted from Max Bazerman’s excellent text Judgment in Managerial Decision Making :",
+      "source_chunk": 253
+    },
+    {
+      "title": "The Black Swan",
+      "author": "Nassim Taleb",
+      "context": "In The Black Swan , Taleb introduced the notion of a narrative fallacy to describe how flawed stories of the past shape our views of the world and our expectations for the future.",
+      "source_chunk": 269
+    },
+    {
+      "title": "The Halo Effect",
+      "author": "Philip Rosenzweig",
+      "context": "In his penetrating book The Halo Effect , Philip Rosenzweig, a business school professor based in Switzerland, shows how the demand for illusory certainty is met in two popular genres of business writing: histories of the rise (usually) and fall (occasionally) of particular individuals and companies, and analyses of differences between successful and less successful firms.",
+      "source_chunk": 281
+    },
+    {
+      "title": "Built to Last",
+      "author": "Jim Collins and Jerry I. Porras",
+      "context": "One of the best-known examples of this genre is Jim Collins and Jerry I. Porras’s Built to Last .",
+      "source_chunk": 282
+    },
+    {
+      "title": "Built to Last",
+      "author": null,
+      "context": "The basic message of Built to Last and other similar books is that good managerial practices can be identified and that good practices will be rewarded by good results.",
+      "source_chunk": 283
+    },
+    {
+      "title": "Built to Last",
+      "author": null,
+      "context": "On average, the gap in corporate profitability and stock returns between the outstanding firms and the less successful firms studied in Built to Last shrank to almost nothing in the period following the study.",
+      "source_chunk": 283
+    },
+    {
+      "title": "In Search of Excellence",
+      "author": null,
+      "context": "The average profitability of the companies identified in the famous In Search of Excellence dropped sharply as well within a short time.",
+      "source_chunk": 283
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Looking back, the most striking part of the story is that our knowledge of the general rule—that we could not predict—had no effect on our confidence in individual cases. I can see now that our reaction was similar to that of Nisbett and Borgida’s students when they were told that most people did not help a stranger suffering a seizure. They certainly believed the statistics they were shown, but the base rates did not influence their judgment of whether an individual they saw on the video would or would not help a stranger. Just as Nisbett and Borgida showed, people are often reluctant to infer the particular from the general.",
+      "source_chunk": 289
+    },
+    {
+      "title": "A Random Walk Down Wall Street",
+      "author": "Burton Malkiel",
+      "context": "Everybody in the investment business has read Burton Malkiel’s wonderful book A Random Walk Down Wall Street .",
+      "source_chunk": 290
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "On the evening before the seminar, Richard Thaler and I had dinner with some of the top executives of the firm, the people who decide on the size of bonuses.",
+      "source_chunk": 294
+    },
+    {
+      "title": "The Black Swan",
+      "author": "Nassim Taleb",
+      "context": "As Nassim Taleb pointed out in The Black Swan , our tendency to construct and believe coherent narratives of the past makes it difficult for us to accept the limits of our forecasting ability.",
+      "source_chunk": 298
+    },
+    {
+      "title": "Expert Political Judgment: How Good Is It? How Can We Know?",
+      "author": "Philip Tetlock",
+      "context": "Philip Tetlock, a psychologist at the University of Pennsylvania, explored these so-called expert predictions in a landmark twenty-year study, which he published in his 2005 book Expert Political Judgment: How Good Is It? How Can We Know?",
+      "source_chunk": 299
+    }
+  ]
+}

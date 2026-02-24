@@ -1,0 +1,485 @@
+{
+  "chunk_range": [
+    600,
+    699
+  ],
+  "total_extracted": 79,
+  "last_chunk_processed": 699,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "The Foundations of Statistics",
+      "author": "L. J. Savage",
+      "context": "24. L. J. Savage, The Foundations of Statistics (New York: Wiley, 1954).",
+      "source_chunk": 621
+    },
+    {
+      "title": "Essai d'une nouvelle théorie de la mesure du risque",
+      "author": "Daniel Bernoulli",
+      "context": "The psychophysical approach to decision making can be traced to a remarkable essay that Daniel Bernoulli published in 1738 (Bernoulli 1954) in which he attempted to explain why people are generally averse to risk and why risk aversion decreases with increasing wealth.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Prospect Theory",
+      "author": "Kahneman and Tversky",
+      "context": "This assumption plays a central role in a treatment of risky choice that we called prospect theory (Kahneman and Tversky 1979).",
+      "source_chunk": 626
+    },
+    {
+      "title": "Theory of Games and Economic Behavior",
+      "author": "John von Neumann and Oskar Morgenstern",
+      "context": "Modern decision theory can be said to begin with the pioneering work of von Neumann and Morgenstern (1947), who laid down several qualitative principles, or axioms, that should govern the preferences of a rational decision maker.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Expected Utility Hypotheses and the Allais Paradox",
+      "author": "Maurice Allais and Olaf Hagen",
+      "context": "In particular, there is convincing evidence that people do not always obey the substitution axiom, and considerable disagreement exists about the normative merit of this axiom (e.g., Allais and Hagen 1979).",
+      "source_chunk": 629
+    },
+    {
+      "title": "Schlaifer 1959",
+      "author": "Schlaifer",
+      "context": "The first is to adopt a procedure that will transform equivalent versions of any problem into the same canonical representation. This is the rationale for the standard admonition to students of business, that they should consider each decision problem in terms of total assets rather than in terms of gains or losses (Schlaifer 1959).",
+      "source_chunk": 633
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Thaler (1980) noted that lobbyists for the credit card industry insisted that any price difference between cash and credit purchases be labeled a cash discount rather than a credit card surcharge.",
+      "source_chunk": 641
+    },
+    {
+      "title": "Speech and Language Processing",
+      "author": "Herbert H. Clark and Eleanor F. Clark",
+      "context": "Studies of language comprehension indicate that people quickly recode much of what they hear into an abstract representation that no longer distinguishes whether the idea was expressed in an active or in a passive form and no longer discriminates what was actually said from what was implied, presupposed, or implicated (Clark and Clark 1977).",
+      "source_chunk": 641
+    },
+    {
+      "title": "The Psychology of Consumer Behavior",
+      "author": "Richard Thaler",
+      "context": "Our analysis of mental accounting owes a large debt to the stimulating work of Richard Thaler (1980, 1985), who showed the relevance of this process to consumer behavior.",
+      "source_chunk": 642
+    },
+    {
+      "title": "The Foundations of Statistics",
+      "author": "Leonard J. Savage",
+      "context": "The following problem, based on examples of Savage (1954) and Thaler (1980), introduces some of the rules that govern the construction of mental accounts and illustrates the extension of the concavity of value to the acceptability of transactions.",
+      "source_chunk": 642
+    },
+    {
+      "title": "Thaler (1980)",
+      "author": "Richard Thaler",
+      "context": "Thaler (1980) discussed the example of a man who develops tennis elbow soon after paying the membership fee in a tennis club and continues to play in agony to avoid wasting his investment.",
+      "source_chunk": 651
+    },
+    {
+      "title": "Hedonic Psychophysics",
+      "author": null,
+      "context": "In contrast to the large amount of research on decision making, there has been relatively little systematic exploration of the psychophysics that relate hedonic experience to objective states.",
+      "source_chunk": 653
+    },
+    {
+      "title": "The hedonic treadmill",
+      "author": "Brickman and Campbell",
+      "context": "Brickman and Campbell’s (1971) concept of the hedonic treadmill suggests the radical hypothesis that rapid adaptation will cause the effects of any objective improvement to be short-lived.",
+      "source_chunk": 653
+    },
+    {
+      "title": "Expected Utility Hypotheses and the Allais Paradox",
+      "author": "M. Allais and O. Hagen",
+      "context": "Allais, M., and O. Hagen, eds. 1979. Expected Utility Hypotheses and the Allais Paradox . Hingham, MA: D. Reidel.",
+      "source_chunk": 654
+    },
+    {
+      "title": "Adaptation Level Theory: A Symposium",
+      "author": "M. H. Appley",
+      "context": "Brickman, P., and D. T. Campbell. 1971. “Hedonic Relativism and Planning the Good Society.” In Adaptation Level Theory: A Symposium , ed. M. H. Appley. New York: Academic Press, 287–302.",
+      "source_chunk": 654
+    },
+    {
+      "title": "Psychology and Language",
+      "author": "H. H. Clark and E. V. Clark",
+      "context": "Clark, H. H., and E. V. Clark. 1977. Psychology and Language . New York: Harcourt.",
+      "source_chunk": 654
+    },
+    {
+      "title": "Cognitive Processes in Choice and Decision Behavior",
+      "author": "T. Wallsten",
+      "context": "Fischhoff, B., P. Slovic, and S. Lichtenstein. 1980. “Knowing What You Want: Measuring Labile Values.” In Cognitive Processes in Choice and Decision Behavior , ed. T. Wallsten. Hillsdale, NJ: Erlbaum, 117–41.",
+      "source_chunk": 654
+    },
+    {
+      "title": "Waterfowl and Wetlands: Toward Bioeconomic Analysis",
+      "author": "Hammack, J., and G. M. Brown Jr.",
+      "context": "Hammack, J., and G. M. Brown Jr. 1974. Waterfowl and Wetlands: Toward Bioeconomic Analysis . Baltimore: Johns Hopkins University Press.",
+      "source_chunk": 655
+    },
+    {
+      "title": "The Foundation of Statistics",
+      "author": "Savage, L. J.",
+      "context": "Savage, L. J. 1954. The Foundation of Statistics . New York: Wiley.",
+      "source_chunk": 655
+    },
+    {
+      "title": "Probability and Statistics for Business Decisions",
+      "author": "Schlaifer, R.",
+      "context": "Schlaifer, R. 1959. Probability and Statistics for Business Decisions . New York: McGraw-Hill.",
+      "source_chunk": 655
+    },
+    {
+      "title": "Judgment Under Uncertainty: Heuristics and Biases",
+      "author": null,
+      "context": "———. 1982. \"The Simulation Heuristic.\" In Judgment Under Uncertainty: Heuristics and Biases , ed. D. Kahneman, P. Slovic, and A. Tversky. New York: Cambridge University Press, 201–208.",
+      "source_chunk": 655
+    },
+    {
+      "title": "The Foundation of Statistics",
+      "author": "L. J. Savage",
+      "context": "Savage, L. J. 1954. The Foundation of Statistics . New York: Wiley.",
+      "source_chunk": 656
+    },
+    {
+      "title": "Probability and Statistics for Business Decisions",
+      "author": "R. Schlaifer",
+      "context": "Schlaifer, R. 1959. Probability and Statistics for Business Decisions . New York: McGraw-Hill.",
+      "source_chunk": 656
+    },
+    {
+      "title": "New Directions for Methodology of Social and Behavioral Science: Question Framing and Response Consistency",
+      "author": "R. Hogarth",
+      "context": "Slovic, P., B. Fischhoff, and S. Lichtenstein. 1982. “Response Mode, Framing, and InformationProcessing Effects in Risk Assessment.” In New Directions for Methodology of Social and Behavioral Science: Question Framing and Response Consistency , ed. R. Hogarth. San Francisco: Jossey-Bass, 21–36.",
+      "source_chunk": 656
+    },
+    {
+      "title": "Conflicting Objectives in Decisions",
+      "author": "D. Bell, R. L. Kenney, and H. Raiffa",
+      "context": "Tversky, A. 1977. “On the Elicitation of Preferences: Descriptive and Prescriptive Considerations.” In Conflicting Objectives in Decisions , ed. D. Bell, R. L. Kenney, and H. Raiffa. New York: Wiley, 209–22.",
+      "source_chunk": 656
+    },
+    {
+      "title": "Theory of Games and Economic Behavior",
+      "author": "J. von Neumann and O. Morgenstern",
+      "context": "von Neumann, J., and O. Morgenstern. 1947. Theory of Games and Economic Behavior , 2nd ed. Princeton: Princeton University Press.",
+      "source_chunk": 656
+    },
+    {
+      "title": "Theory of Games and Economic Behavior",
+      "author": "John von Neumann and Oskar Morgenstern",
+      "context": "von Neumann, J., and O. Morgenstern. 1947. Theory of Games and Economic Behavior , 2nd ed. Princeton: Princeton University Press.",
+      "source_chunk": 657
+    },
+    {
+      "title": "Statistical Power Analysis for the Behavioral Sciences",
+      "author": "Jacob Cohen",
+      "context": "We had read a book that criticized psychologists for using small samples, but did not explain their choices: Jacob Cohen, Statistical Power Analysis for the Behavioral Sciences (Hillsdale, NJ: Erlbaum, 1969).",
+      "source_chunk": 658
+    },
+    {
+      "title": "Moonwalking with Einstein: The Art and Science of Remembering",
+      "author": "Joshua Foer",
+      "context": "For an excellent popular introduction to the subject, see Joshua Foer, Moonwalking with Einstein: The Art and Science of Remem bering (New York: Penguin Press, 2011).",
+      "source_chunk": 659
+    },
+    {
+      "title": "The Cambridge Handbook of Expertise and Expert Performance",
+      "author": "K. Anders Ericsson et al., eds.",
+      "context": "He presents work that is reviewed in more technical detail in K. Anders Ericsson et al., eds., The Cambridge Handbook of Expertise and Expert Performance (New York: Cambridge University Press, 2006.)",
+      "source_chunk": 659
+    },
+    {
+      "title": "Sources of Power",
+      "author": "Gary A. Klein",
+      "context": "Gary A. Klein, Sources of Power (Cambridge, MA: MIT Press, 1999).",
+      "source_chunk": 659
+    },
+    {
+      "title": "In Two Minds : Dual Processes and Beyond",
+      "author": "Jonathan St. B. T. Evans and Keith Frankish",
+      "context": "offered many labels : For reviews of the field, see Jonathan St. B. T. Evans and Keith Frankish, eds., In Two Minds : Dual Processes and Beyond (New York: Oxford University Press, 2009)",
+      "source_chunk": 660
+    },
+    {
+      "title": "The Illusion of Conscious Will",
+      "author": "Daniel M. Wegner",
+      "context": "subjective experience of agency : This sense of free will is sometimes illusory, as shown in Daniel M. Wegner, The Illusion of Conscious Will (Cambridge, MA: Bradford Books, 2003).",
+      "source_chunk": 660
+    },
+    {
+      "title": "Without Conscience : The Disturbing World of the Psychopaths Among Us",
+      "author": "Robert D. Hare",
+      "context": "psychopathic charm : Professor Hare wrote me to say, “Your teacher was right,” March 16, 2011. Robert D. Hare, Without Conscience : The Disturbing World of the Psychopaths Among Us (New York: Guilford Press, 1999).",
+      "source_chunk": 660
+    },
+    {
+      "title": "Snakes in Suits : When Psychopaths Go to Work",
+      "author": "Paul Babiak and Robert D. Hare",
+      "context": "psychopathic charm : Professor Hare wrote me to say, “Your teacher was right,” March 16, 2011. Robert D. Hare, Without Conscience : The Disturbing World of the Psychopaths Among Us (New York: Guilford Press, 1999). Paul Babiak and Robert D. Hare, Snakes in Suits : When Psychopaths Go to Work (New York: Harper, 2007).",
+      "source_chunk": 660
+    },
+    {
+      "title": "Your Memory: A User’s Guide",
+      "author": "Alan D. Baddeley",
+      "context": "Alan D. Baddeley, Your Memory: A User’s Guide (New York: Firefly Books, 2004).",
+      "source_chunk": 661
+    },
+    {
+      "title": "Attention and Effort",
+      "author": "Daniel Kahneman",
+      "context": "Much of the material of this chapter draws on my Attention and Effort (1973).",
+      "source_chunk": 661
+    },
+    {
+      "title": "Working Memory",
+      "author": "Alan D. Baddeley",
+      "context": "See Alan D. Baddeley, Working Memory (New York: Oxford University Press, 1986).",
+      "source_chunk": 662
+    },
+    {
+      "title": "Working Memory",
+      "author": "Baddeley",
+      "context": "working memory : Baddeley, Working Memory .",
+      "source_chunk": 664
+    },
+    {
+      "title": "Flow: The Psychology of Optimal Experience",
+      "author": "Mihaly Csikszentmihalyi",
+      "context": "“optimal experience” : Mihaly Csikszentmihalyi, Flow: The Psychology of Optimal Experience (New York: Harper, 1990).",
+      "source_chunk": 664
+    },
+    {
+      "title": "Rationality and the Reflective Mind",
+      "author": "Keith E. Stanovich",
+      "context": "call them more rational : Keith E. Stanovich, Rationality and the Reflective Mind (New York: Oxford University Press, 2011).",
+      "source_chunk": 665
+    },
+    {
+      "title": "Strangers to Ourselves",
+      "author": "Timothy Wilson",
+      "context": "introduced to that stranger : Timothy Wilson’s Strangers to Ourselves (Cambridge, MA: Belknap Press, 2002) presents a concept of an “adaptive unconscious” that is similar to System 1.",
+      "source_chunk": 668
+    },
+    {
+      "title": "Positivity: Groundbreaking Research Reveals How to Embrace the Hidden Strength of Positive Emotions, Overcome Negativity, and Thrive",
+      "author": "Barbara Fredrickson",
+      "context": "form a cluster : Barbara Fredrickson, Positivity: Groundbreaking Research Reveals How to Embrace the Hidden Strength of Positive Emotions, Overcome Negativity, and Thrive (New York: Random House, 2009).",
+      "source_chunk": 670
+    },
+    {
+      "title": "The Perception of Causality",
+      "author": "Albert Michotte",
+      "context": "indicate surprise : Albert Michotte, The Perception of Causality (Andover, MA: Methuen, 1963).",
+      "source_chunk": 671
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "author": "James Surowiecki",
+      "context": "Wisdom of Crowds: James Surowiecki, The Wisdom of Crowds (New York: Anchor Books, 2005).",
+      "source_chunk": 671
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "author": "James Surowiecki",
+      "context": "Wisdom of Crowds: James Surowiecki, The Wisdom of Crowds (New York: Anchor Books, 2005).",
+      "source_chunk": 672
+    },
+    {
+      "title": "Simple Heuristics That Make Us Smart",
+      "author": "Gerd Gigerenzer",
+      "context": "an alternative approach to judgment heuristics has been proposed by Gerd Gigerenzer, Peter M. Todd, and the ABC Research Group, in Simple Heuristics That Make Us Smart (New York: Oxford University Press, 1999).",
+      "source_chunk": 674
+    },
+    {
+      "title": "Teaching Statistics: A Bag of Tricks",
+      "author": "Andrew Gelman and Deborah Nolan",
+      "context": "The example was discussed by Andrew Gelman and Deborah Nolan, Teaching Statistics: A Bag of Tricks (New York: Oxford University Press, 2002).",
+      "source_chunk": 676
+    },
+    {
+      "title": "Introduction to Probability Theory and Its Applications",
+      "author": "William Feller",
+      "context": "German spies : William Feller, Introduction to Probability Theory and Its Applications (New York: Wiley, 1950).",
+      "source_chunk": 677
+    },
+    {
+      "title": "Descartes' Error: Emotion, Reason, and the Human Brain",
+      "author": "Antonio R. Damasio",
+      "context": "Damasio’s idea is known as the “somatic marker hypothesis” and it has gathered substantial support: Antonio R. Damasio, Descartes' Error: Emotion, Reason, and the Human Brain (New York: Putnam, 1994).",
+      "source_chunk": 680
+    },
+    {
+      "title": "Heuristics and Biases",
+      "author": null,
+      "context": "Paul Slovic, Melissa Finucane, Ellen Peters, and Donald G. MacGregor, “The Affect Heuristic,” in Thomas Gilovich, Dale Griffin, and Daniel Kahneman, eds., Heuristics and Biases (New York: Cambridge University Press, 2002), 397–420.",
+      "source_chunk": 680
+    },
+    {
+      "title": "The Perception of Risk",
+      "author": "Paul Slovic",
+      "context": "“‘Risk’ does not exist” : Paul Slovic, The Perception of Risk (Sterling, VA: EarthScan, 2000).",
+      "source_chunk": 681
+    },
+    {
+      "title": "Judgment in Managerial Decision Making",
+      "author": "Max H. Bazerman and Don A. Moore",
+      "context": "“a shy poetry lover” : I borrowed this example from Max H. Bazerman and Don A. Moore, Judgment in Managerial Decision Making (New York: Wiley, 2008).",
+      "source_chunk": 681
+    },
+    {
+      "title": "Bully for Brontosaurus",
+      "author": "Stephen Jay Gould",
+      "context": "“a little homunculus” : Stephen Jay Gould, Bully for Brontosaurus (New York: Norton, 1991).",
+      "source_chunk": 682
+    },
+    {
+      "title": "Bully for Brontosaurus",
+      "author": "Stephen Jay Gould",
+      "context": "“a little homunculus” : Stephen Jay Gould, Bully for Brontosaurus (New York: Norton, 1991).",
+      "source_chunk": 683
+    },
+    {
+      "title": "Progress in Social Psychology",
+      "author": null,
+      "context": "not too far from the Bayesian : Amos Tversky and Daniel Kahneman, “Causal Schemas in Judgments Under Uncertainty,” in Progress in Social Psychology , ed. Morris Fishbein (Hillsdale, NJ: Erlbaum, 1980), 49–72.",
+      "source_chunk": 683
+    },
+    {
+      "title": "Pioneer of Heredity and Biometry",
+      "author": "Michael Bulmer",
+      "context": "help of the most brilliant statisticians : Michael Bulmer, Francis Galton: Pioneer of Heredity and Biometry (Baltimore: Johns Hopkins University Press, 2003).",
+      "source_chunk": 684
+    },
+    {
+      "title": "The Most Dangerous Equation",
+      "author": "Howard Wainer",
+      "context": "confusing mere correlation with causation : Howard Wainer, “The Most Dangerous Equation,” American Scientist 95 (2007): 249–56.",
+      "source_chunk": 685
+    },
+    {
+      "title": "The Black Swan: The Impact of the Highly Improbable",
+      "author": "Nassim Nicholas Taleb",
+      "context": "narrative fallacy: Nassim Nicholas Taleb, The Black Swan : The Impact of the Highly Improbable (New York: Random House, 2007).",
+      "source_chunk": 685
+    },
+    {
+      "title": "Moneyball: The Art of Winning an Unfair Game",
+      "author": "Michael Lewis",
+      "context": "throwing the ball : Michael Lewis, Moneyball: The Art of Winning an Unfair Game (New York: Norton, 2003).",
+      "source_chunk": 685
+    },
+    {
+      "title": "Legacy of Ashes: The History of the CIA",
+      "author": "Tim Weiner",
+      "context": "Also Tim Weiner, Legacy of Ashes: The History of the CIA (New York: Doubleday, 2007)",
+      "source_chunk": 686
+    },
+    {
+      "title": "The Halo effect:…and the Eight Other Business Delusions That Deceive Managers",
+      "author": "Phil Rosenzweig",
+      "context": "his penetrating book : The Halo effect was praised as one of the best business books of the year by both the Financial Times and The Wall Street Journal : Phil Rosenzweig, The Halo effect:…and the Eight Other Business Delusions That Deceive Managers (New York: Simon & Schuster, 2007)",
+      "source_chunk": 686
+    },
+    {
+      "title": "Built to Last: Successful Habits of Visionary Companies",
+      "author": "James C. Collins and Jerry I. Porras",
+      "context": "“a visionary company” : James C. Collins and Jerry I. Porras, Built to Last: Successful Habits of Visionary Companies (New York: Harper, 2002).",
+      "source_chunk": 686
+    },
+    {
+      "title": "Built to Last: Successful Habits of Visionary Companies",
+      "author": "James C. Collins and Jerry I. Porras",
+      "context": "“a visionary company” : James C. Collins and Jerry I. Porras, Built to Last: Successful Habits of Visionary Companies (New York: Harper, 2002).",
+      "source_chunk": 687
+    },
+    {
+      "title": "The Halo Effect",
+      "author": "Phil Rosenzweig",
+      "context": "In Search of Excellence: Rosenzweig, The Halo Effect .",
+      "source_chunk": 687
+    },
+    {
+      "title": "Common Sense on Mutual Funds: New Imperatives for the Intelligent Investor",
+      "author": "John C. Bogle",
+      "context": "underperform the overall market : John C. Bogle, Common Sense on Mutual Funds: New Imperatives for the Intelligent Investor (New York: Wiley, 2000), 213.",
+      "source_chunk": 688
+    },
+    {
+      "title": "Expert Political Judgment: How Good is It? How Can We Know?",
+      "author": "Philip E. Tetlock",
+      "context": "“In this age of academic hyperspecialization” : Philip E. Tetlock, Expert Political Judgment: How Good is It? How Can We Know? (Princeton: Princeton University Press, 2005), 233.",
+      "source_chunk": 688
+    },
+    {
+      "title": "The Checklist Manifesto: How to Get Things Right",
+      "author": "Atul Gawande",
+      "context": "virtues of checklists : Atul Gawande, The Checklist Manifesto: How to Get Things Right (New York: Metropolitan Books, 2009).",
+      "source_chunk": 690
+    },
+    {
+      "title": "Sources of Power",
+      "author": "Gary Klein",
+      "context": "articulated this position : Klein, Sources of Power .",
+      "source_chunk": 690
+    },
+    {
+      "title": "Intuition: Its Powers and Perils",
+      "author": "David G. Myers",
+      "context": "Simon, “What Is an Explanation of Behavior?” David G. Myers, Intuition: Its Powers and Perils (New Haven: Yale University Press, 2002), 56.",
+      "source_chunk": 691
+    },
+    {
+      "title": "Moonwalking with Einstein",
+      "author": "Joshua Foer",
+      "context": "10,000 hours : Foer, Moonwalking with Einstein .",
+      "source_chunk": 691
+    },
+    {
+      "title": "Human Inference: Strategies and Shortcomings of Social Judgment",
+      "author": "Richard E. Nisbett and Lee D. Ross",
+      "context": "“Pallid” statistical information : Richard E. Nisbett and Lee D. Ross, Human Inference: Strategies and Shortcomings of Social Judgment (Englewood Cliffs, NJ: Prentice-Hall, 1980).",
+      "source_chunk": 691
+    },
+    {
+      "title": "How Doctors Think",
+      "author": "Jerome Groopman",
+      "context": "impersonality of procedures : For an example of the doubts about evidence-based medicine, see Jerome Groopman, How Doctors Think (New York: Mariner Books, 2008), 6.",
+      "source_chunk": 691
+    },
+    {
+      "title": "Aging with Grace: What the Nun Study Teaches Us About Leading Longer, Healthier, and More Meaningful Lives",
+      "author": "David Snowdon",
+      "context": "David Snowdon, Aging with Grace: What the Nun Study Teaches Us About Leading Longer, Healthier, and More Meaningful Lives (New York: Bantam Books, 2001).",
+      "source_chunk": 692
+    },
+    {
+      "title": "Overconfidence as a Cause of Diagnostic Error in Medicine",
+      "author": "Eta S. Berner and Mark L. Graber",
+      "context": "“diagnosis antemortem” : Eta S. Berner and Mark L. Graber, “Overconfidence as a Cause of Diagnostic Error in Medicine,” American Journal of Medicine 121 (2008): S2–S23.",
+      "source_chunk": 695
+    },
+    {
+      "title": "Overconfidence in Clinical Decision Making",
+      "author": "Pat Croskerry and Geoff Norman",
+      "context": "“disclosing uncertainty to patients” : Pat Croskerry and Geoff Norman, “Overconfidence in Clinical Decision Making,” American Journal of Medicine 121 (2008): S24–S29.",
+      "source_chunk": 695
+    },
+    {
+      "title": "Timid Choices and Bold Forecasts",
+      "author": "Daniel Kahneman and Dan Lovallo",
+      "context": "background of risk taking : Kahneman and Lovallo, “Timid Choices and Bold Forecasts.”",
+      "source_chunk": 695
+    },
+    {
+      "title": "Managing Overconfidence",
+      "author": "J. Edward Russo and Paul J. H. Schoemaker",
+      "context": "Royal Dutch Shell : J. Edward Russo and Paul J. H. Schoemaker, “Managing Overconfidence,” Sloan Management Review 33 (1992): 7–17.",
+      "source_chunk": 695
+    },
+    {
+      "title": "Mathematical Psychology: An Elementary Introduction",
+      "author": "Clyde H. Coombs, Robyn M. Dawes, and Amos Tversky",
+      "context": "Mathematical Psychology: Clyde H. Coombs, Robyn M. Dawes, and Amos Tversky, Mathematical Psychology: An Elementary Introduction (Englewood Cliffs, NJ: Prentice-Hall, 1970).",
+      "source_chunk": 695
+    }
+  ]
+}

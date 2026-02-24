@@ -1,0 +1,65 @@
+{
+  "chunk_range": [
+    100,
+    199
+  ],
+  "total_extracted": 9,
+  "last_chunk_processed": 199,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "The Black Swan",
+      "author": "Nassim Taleb",
+      "context": "A story in Nassim Taleb’s The Black Swan illustrates this automatic search for causality.",
+      "source_chunk": 103
+    },
+    {
+      "title": "The Perception of Causality",
+      "author": "Albert Michotte",
+      "context": "The aristocratic Belgian psychologist Albert Michotte published a book in 1945 (translated into English in 1963) that overturned centuries of thinking about causality, going back at least to Hume’s examination of the association of ideas.",
+      "source_chunk": 105
+    },
+    {
+      "title": "Stumbling to Happiness",
+      "author": "Daniel Gilbert",
+      "context": "The psychologist Daniel Gilbert, widely known as the author of Stumbling to Happiness , once wrote an essay, titled “How Mental Systems Believe,” in which he developed a theory of believing and unbelieving that he traced to the seventeenth-century philosopher Baruch Spinoza.",
+      "source_chunk": 111
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "author": "James Surowiecki",
+      "context": "As James Surowiecki explained in his best-selling The Wisdom of Crowds , this is the kind of task in which individuals do very poorly, but pools of individual judgments do remarkably well.",
+      "source_chunk": 117
+    },
+    {
+      "title": "How to Solve It",
+      "author": "George Pólya",
+      "context": "George Pólya included substitution in his classic How to Solve It : “If you can’t solve a problem, then there is an easier problem you can solve: find it.”",
+      "source_chunk": 135
+    },
+    {
+      "title": "An Introduction to Probability Theory and Its Applications",
+      "author": "William Feller",
+      "context": "“To the untrained eye,” Feller remarks, “randomness appears as regularity or tendency to cluster.”",
+      "source_chunk": 155
+    },
+    {
+      "title": "Attention and Effort",
+      "author": "Daniel Kahneman",
+      "context": "At night I wrote Attention and Effort .",
+      "source_chunk": 177
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Cass Sunstein would seek mechanisms that insulate decision makers from public pressures, letting the allocation of resources be determined by impartial experts who have a broad view of all risks and of the resources available to reduce them.",
+      "source_chunk": 199
+    },
+    {
+      "title": "The Science of Fear",
+      "author": "Daniel Gardner",
+      "context": "Paul Slovic trusts the experts much less and the public somewhat more than Sunstein does, and he points out that insulating the experts from the emotions of the public produces policies that the public will reject—an impossible situation in a democracy.",
+      "source_chunk": 199
+    }
+  ]
+}

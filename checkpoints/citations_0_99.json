@@ -1,0 +1,59 @@
+{
+  "chunk_range": [
+    0,
+    99
+  ],
+  "total_extracted": 8,
+  "last_chunk_processed": 99,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "Prospect Theory: An Analysis of Decision Under Risk",
+      "author": null,
+      "context": "Five years after the Science article, we published “Prospect Theory: An Analysis of Decision Under Risk,” a theory of choice that is by some counts more influential than our work on judgment, and is one of the foundations of behavioral economics.",
+      "source_chunk": 11
+    },
+    {
+      "title": "The Black Swan",
+      "author": "Nassim Taleb",
+      "context": "My views on this topic have been influenced by Nassim Taleb, the author of The Black Swan .",
+      "source_chunk": 18
+    },
+    {
+      "title": "The Invisible Gorilla",
+      "author": "Christopher Chabris and Daniel Simons",
+      "context": "The most dramatic demonstration was offered by Christopher Chabris and Daniel Simons in their book The Invisible Gorilla.",
+      "source_chunk": 26
+    },
+    {
+      "title": "The Invisible Gorilla",
+      "author": null,
+      "context": "The authors of The Invisible Gorilla had made the gorilla “invisible” by keeping the observers intensely busy counting passes.",
+      "source_chunk": 42
+    },
+    {
+      "title": "Attention and Effort",
+      "author": "Daniel Kahneman",
+      "context": "He eventually became the leading authority on “cognitive pupillometry,” and I wrote a book titled Attention and Effort , which was based in large part on what we learned together and on follow-up research I did at Harvard the following year.",
+      "source_chunk": 43
+    },
+    {
+      "title": "Rationality and the Reflective Mind",
+      "author": "Keith Stanovich",
+      "context": "Stanovich published his conclusions in a book titled Rationality and the Reflective Mind , which offers a bold and distinctive approach to the topic of this chapter.",
+      "source_chunk": 65
+    },
+    {
+      "title": "An Enquiry Concerning Human Understanding",
+      "author": "David Hume",
+      "context": "In An Enquiry Concerning Human Understanding , published in 1748, the Scottish philosopher David Hume reduced the principles of association to three: resemblance, contiguity in time and place, and causality.",
+      "source_chunk": 68
+    },
+    {
+      "title": "Strangers to Ourselves",
+      "author": "Timothy Wilson",
+      "context": "Some years ago, the psychologist Timothy Wilson wrote a book with the evocative title Strangers to Ourselves.",
+      "source_chunk": 79
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "chunk_range": [
+    700,
+    739
+  ],
+  "total_extracted": 90,
+  "last_chunk_processed": 739,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "The Emotional Brain: The Mysterious Underpinnings of Emotional Life",
+      "author": "Joseph LeDoux",
+      "context": "bypassing the visual cortex : Joseph LeDoux, The Emotional Brain: The Mysterious Underpinnings of Emotional Life (New York: Touchstone, 1996).",
+      "source_chunk": 703
+    },
+    {
+      "title": "Animal Behavior: An Evolutionary Approach",
+      "author": "John Alcock",
+      "context": "“wins the contest” : John Alcock, Animal Behavior: An Evolutionary Approach (Sunderland, MA: Sinauer Associates, 2009), 278–84, cited by Eyal Zamir, “Law and Psychology: The Crucial Role of Reference Points and Loss Aversion,” working paper, Hebrew University, 2011.",
+      "source_chunk": 705
+    },
+    {
+      "title": "Fairness as a Constraint on Profit Seeking: Entitlements in the Market",
+      "author": "Daniel Kahneman, Jack L. Knetsch, and Richard H. Thaler",
+      "context": "merchants, employers, and landlords : Daniel Kahneman, Jack L. Knetsch, and Richard H. Thaler, “Fairness as a Constraint on Profit Seeking: Entitlements in the Market,” The American Economic Review 76 (1986): 728–41.",
+      "source_chunk": 705
+    },
+    {
+      "title": "A Behavioral Account of the Labor Market: The Role of Fairness Concerns",
+      "author": "Ernst Fehr, Lorenz Goette, and Christian Zehnder",
+      "context": "fairness concerns are economically significant : Ernst Fehr, Lorenz Goette, and Christian Zehnder, “A Behavioral Account of the Labor Market: The Role of Fairness Concerns,” Annual Review of Economics 1 (2009): 355–84. Eric T. Anderson and Duncan I. Simester, “Price Stickiness and Customer Antagonism,” Quarterly Journal of Economics 125 (2010): 729–65.",
+      "source_chunk": 705
+    },
+    {
+      "title": "Price Stickiness and Customer Antagonism",
+      "author": "Eric T. Anderson and Duncan I. Simester",
+      "context": "fairness concerns are economically significant : Ernst Fehr, Lorenz Goette, and Christian Zehnder, “A Behavioral Account of the Labor Market: The Role of Fairness Concerns,” Annual Review of Economics 1 (2009): 355–84. Eric T. Anderson and Duncan I. Simester, “Price Stickiness and Customer Antagonism,” Quarterly Journal of Economics 125 (2010): 729–65.",
+      "source_chunk": 705
+    },
+    {
+      "title": "The Neural Basis of Altruistic Punishment",
+      "author": "Dominique de Quervain et al.",
+      "context": "altruistic punishment is accompanied : Dominique de Quervain et al., “The Neural Basis of Altruistic Punishment,” Science 305 (2004): 1254–58.",
+      "source_chunk": 705
+    },
+    {
+      "title": "Judicial Choice and Disparities Between Measures of Economic Value",
+      "author": "David Cohen and Jack L. Knetsch",
+      "context": "actual losses and foregone gains : David Cohen and Jack L. Knetsch, “Judicial Choice and Disparities Between Measures of Economic Value,” Osgoode Hall Law Review 30 (1992): 737–70. Russell Korobkin, “The Endowment Effect and Legal Analysis,” Northwestern University Law Review 97 (2003): 1227–93.",
+      "source_chunk": 705
+    },
+    {
+      "title": "The Endowment Effect and Legal Analysis",
+      "author": "Russell Korobkin",
+      "context": "actual losses and foregone gains : David Cohen and Jack L. Knetsch, “Judicial Choice and Disparities Between Measures of Economic Value,” Osgoode Hall Law Review 30 (1992): 737–70. Russell Korobkin, “The Endowment Effect and Legal Analysis,” Northwestern University Law Review 97 (2003): 1227–93.",
+      "source_chunk": 705
+    },
+    {
+      "title": "Law and Psychology: The Crucial Role of Reference Points and Loss Aversion",
+      "author": "Eyal Zamir",
+      "context": "asymmetrical effects on individual well-being : Zamir, “Law and Psychology.”",
+      "source_chunk": 705
+    },
+    {
+      "title": "Decision Analysis: Introductory Lectures on Choices under Uncertainty",
+      "author": "Howard Raiffa",
+      "context": "Howard Raiffa, Decision Analysis: Introductory Lectures on Choices under Uncertainty (Reading, MA: Addison-Wesley, 1968).",
+      "source_chunk": 706
+    },
+    {
+      "title": "Causation in the Law",
+      "author": "Herbert L. A. Hart and Tony Honoré",
+      "context": "Unusual events call for causal explanations and also evoke counterfactual thoughts, and the two are closely related. The same event can be compared to either a personal norm or the norm of other people, leading to different counterfactuals, different causal attributions, and different emotions (regret or blame): Herbert L. A. Hart and Tony Honoré, Causation in the Law (New York: Oxford University Press, 1985), 33.",
+      "source_chunk": 710
+    },
+    {
+      "title": "Judgment Under Uncertainty: Heuristics and Biases",
+      "author": null,
+      "context": "Daniel Kahneman and Amos Tversky, \"The Simulation Heuristic,\" in Judgment Under Uncertainty : Heuristics and Biases , ed. Daniel Kahneman, Paul Slovic, and Amos Tversky (New York: Cambridge University Press, 1982), 160–73.",
+      "source_chunk": 710
+    },
+    {
+      "title": "What Might Have Been: The Social Psychology of Counterfactual Thinking",
+      "author": null,
+      "context": "Dale T. Miller and Brian R. Taylor, \"Counterfactual Thought, Regret, and Superstition: How to Avoid Kicking Yourself,\" in What Might Have Been: The Social Psychology of Counterfactual Thinking , ed. Neal J. Roese and James M. Olson (Hillsdale, NJ: Erlbaum, 1995), 305–31.",
+      "source_chunk": 710
+    },
+    {
+      "title": "The Laws of Fear: Beyond the Precautionary Principle",
+      "author": "Cass R. Sunstein",
+      "context": "where the precautionary principle : Cass R. Sunstein, The Laws of Fear: Beyond the Precautionary Principle (New York: Cambridge University Press, 2005).",
+      "source_chunk": 711
+    },
+    {
+      "title": "Choices, Values, and Frames",
+      "author": "Kahneman and Tversky",
+      "context": "Christopher Hsee introduced the terminology of joint and separate evaluation, and formulated the important evaluability hypothesis, which explains reversals by the idea that some attributes become evaluable only in joint evaluation: \"Attribute Evaluability: Its Implications for Joint-Separate Evaluation Reversals and Beyond,\" in Kahneman and Tversky, Choices, Values, and Frames .",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Construction of Preference",
+      "author": "Sarah Lichtenstein and Paul Slovic",
+      "context": "For a transcript of the famous interview, see Sarah Lichtenstein and Paul Slovic, eds., The Construction of Preference (New York: Cambridge University Press, 2006).",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Construction of Preference",
+      "author": "Sarah Lichtenstein and Paul Slovic",
+      "context": "“context in which the choices are made” : Lichtenstein and Slovic, The Construction of Preference , 96.",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Function of Measurement in Modern Physical Science",
+      "author": "Thomas S. Kuhn",
+      "context": "Kuhn famously argued that the same is true of physical sciences as well: Thomas S. Kuhn, “The Function of Measurement in Modern Physical Science,” Isis 52 (1961): 161–93.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Determinants of Stated Willingness to Pay for Public Goods: A Study in the Headline Method",
+      "author": "Daniel Kahneman and Ilana Ritov",
+      "context": "There is evidence that questions about the emotional appeal of species and the willingness to contribute to their protection yield the same rankings: Daniel Kahneman and Ilana Ritov, “Determinants of Stated Willingness to Pay for Public Goods: A Study in the Headline Method,” Journal of Risk and Uncertainty 9 (1994): 5–38.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Attribute Evaluability",
+      "author": null,
+      "context": "Hsee, “Attribute Evaluability.”",
+      "source_chunk": 713
+    },
+    {
+      "title": "Predictably Incoherent Judgments",
+      "author": "Cass R. Sunstein, Daniel Kahneman, David Schkade, and Ilana Ritov",
+      "context": "“requisite record-keeping” : Cass R. Sunstein, Daniel Kahneman, David Schkade, and Ilana Ritov, “Predictably Incoherent Judgments,” Stanford Law Review 54 (2002): 1190.",
+      "source_chunk": 713
+    },
+    {
+      "title": "The Framing of Decisions and the Psychology of Choice",
+      "author": "Amos Tversky and Daniel Kahneman",
+      "context": "unjustified influences of formulation : Amos Tversky and Daniel Kahneman, “The Framing of Decisions and the Psychology of Choice,” Science 211 (1981): 453–58.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Toward a Positive Theory of Consumer Choice",
+      "author": "Richard Thaler",
+      "context": "paid with cash or on credit : Thaler, “Toward a Positive Theory of Consumer Choice.”",
+      "source_chunk": 713
+    },
+    {
+      "title": "On the Elicitation of Preferences for Alternative Therapies",
+      "author": "Barbara McNeil, Stephen G. Paucher, Harold C. Sox Jr., and Amos Tversky",
+      "context": "10% mortality is frightening : Barbara McNeil, Stephen G. Paucher, Harold C. Sox Jr., and Amos Tversky, “On the Elicitation of Preferences for Alternative Therapies,” New England Journal of Medicine 306 (1982): 1259–62.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Choice and Consequence",
+      "author": "Thomas Schelling",
+      "context": "Choice and Consequence: Thomas Schelling, Choice and Consequence (Cambridge, MA: Harvard University Press, 1985).",
+      "source_chunk": 713
+    },
+    {
+      "title": "The MPG Illusion",
+      "author": "Richard P. Larrick and Jack B. Soll",
+      "context": "misleading frame : Richard P. Larrick and Jack B. Soll, “The MPG Illusion,” Science 320 (2008): 1593–94.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Do Defaults Save Lives?",
+      "author": "Eric J. Johnson and Daniel Goldstein",
+      "context": "rate of organ donation in European countries : Eric J. Johnson and Daniel Goldstein, “Do Defaults Save Lives?” Science 302 (2003): 1338–39.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Mathematical Psychics",
+      "author": "Francis Edgeworth",
+      "context": "at any moment : Francis Edgeworth, Mathematical Psychics (New York: Kelley, 1881).",
+      "source_chunk": 714
+    },
+    {
+      "title": "Choices, Values, and Frames",
+      "author": null,
+      "context": "Daniel Kahneman, “Experienced Utility and Objective Happiness: A Moment-Based Approach” and “Evaluation by Moments: Past and Future,” in Kahneman and Tversky, Choices, Values, and Frames , 673–92, 693–708.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Well-Being: The Foundations of Hedonic Psychology",
+      "author": null,
+      "context": "burst of stimulation : Peter Shizgal, “On the Neural Computation of Utility: Implications from Studies of Brain Stimulation Reward,” in Well-Being: The Foundations of Hedonic Psychology , ed. Daniel Kahneman, Edward Diener, and Norbert Schwarz (New York: Russell Sage Foundation, 1999), 500–24.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Well-Being",
+      "author": "Daniel Kahneman, Ed Diener, Norbert Schwarz",
+      "context": "Arthur A. Stone, Saul S. Shiffman, and Marten W. DeVries, “Ecological Momentary Assessment Well-Being: The Foundations of Hedonic Psychology,” in Kahneman, Diener, and Schwarz, Well-Being , 26–39.",
+      "source_chunk": 716
+    },
+    {
+      "title": "Measuring the Subjective Well-Being of Nations: National Accounts of Time Use and Well-Being",
+      "author": "Alan B. Krueger",
+      "context": "Alan B. Krueger, ed., Measuring the Subjective Well-Being of Nations: National Accounts of Time Use and Well-Being (Chicago: University of Chicago Press, 2009).",
+      "source_chunk": 716
+    },
+    {
+      "title": "Mood as Information: On the Impact of Moods on the Evaluation of One’s Life",
+      "author": "Norbert Schwarz",
+      "context": "The original study was reported by Norbert Schwarz in his doctoral thesis (in German) \"Mood as Information: On the Impact of Moods on the Evaluation of One’s Life\" (Heidelberg: Springer Verlag, 1987).",
+      "source_chunk": 718
+    },
+    {
+      "title": "Well-Being",
+      "author": null,
+      "context": "It has been described in many places, notably Norbert Schwarz and Fritz Strack, \"Reports of Subjective Well-Being: Judgmental Processes and Their Methodological Implications,\" in Kahneman, Diener, and Schwarz, Well-Being , 61–84.",
+      "source_chunk": 718
+    },
+    {
+      "title": "The Shape of the River : Long-Term Consequences of Considering Race in College and University Admissions",
+      "author": "William G. Bowen and Derek Curtis Bok",
+      "context": "The study was described in William G. Bowen and Derek Curtis Bok, The Shape of the River : Long-Term Consequences of Considering Race in College and University Admissions (Princeton: Princeton University Press, 1998).",
+      "source_chunk": 718
+    },
+    {
+      "title": "The American Freshman: National Norms for Fall 1976",
+      "author": "Alexander Astin, M. R. King, and G. T. Richardson",
+      "context": "“being very well-off financially” : Alexander Astin, M. R. King, and G. T. Richardson, “The American Freshman: National Norms for Fall 1976,” Cooperative Institutional Research Program of the American Council on Education and the University of California at Los Angeles, Graduate School of Education, Laboratory for Research in Higher Education, 1976.",
+      "source_chunk": 718
+    },
+    {
+      "title": "Using Calendar and Diary Methods in Life Events Research",
+      "author": null,
+      "context": "Norbert Schwarz, Daniel Kahneman, and Jing Xu, “Global and Episodic Reports of Hedonic Experience,” in R. Belli, D. Alwin, and F. Stafford (eds.), Using Calendar and Diary Methods in Life Events Research (Newbury Park, CA: Sage), pp. 157–74.",
+      "source_chunk": 719
+    },
+    {
+      "title": "Evaluation by Moments",
+      "author": "Daniel Kahneman",
+      "context": "The study is described in more detail in Kahneman, “Evaluation by Moments.”",
+      "source_chunk": 719
+    },
+    {
+      "title": "Coping with Irrevocable Loss, Cataclysms, Crises, and Catastrophes: Psychology in Action",
+      "author": "Camille Wortman and Roxane C. Silver",
+      "context": "Camille Wortman and Roxane C. Silver, “Coping with Irrevocable Loss, Cataclysms, Crises, and Catastrophes: Psychology in Action,” American Psychological Association, Master Lecture Series 6 (1987): 189–235.",
+      "source_chunk": 719
+    },
+    {
+      "title": "Feeling and Thinking: The Role of Affect in Social Cognition",
+      "author": "Joseph P. Forgas",
+      "context": "Daniel Gilbert and Timothy D. Wilson, “Miswanting: Some Problems in Affective Forecasting,” in Feeling and Thinking: The Role of Affect in Social Cognition , ed. Joseph P. Forgas (New York: Cambridge University Press, 2000), 178–97.",
+      "source_chunk": 720
+    },
+    {
+      "title": "Happiness: Lessons from a New Science",
+      "author": "Lord Richard Layard",
+      "context": "These advances were due in good part to the influence of Lord Richard Layard’s book Happiness: Lessons from a New Science , first published in 2005.",
+      "source_chunk": 721
+    },
+    {
+      "title": "The Politics of Happiness: What Government Can Learn from the New Research on Well-Being",
+      "author": "Derek Bok",
+      "context": "Other important sources are: Derek Bok, The Politics of Happiness: What Government Can Learn from the New Research on Well-Being (Princeton: Princeton University Press, 2010).",
+      "source_chunk": 721
+    },
+    {
+      "title": "Well-Being for Public Policy",
+      "author": "Ed Diener, Richard Lucus, Ulrich Schmimmack, and John F. Helliwell",
+      "context": "Other important sources are: Ed Diener, Richard Lucus, Ulrich Schmimmack, and John F. Helliwell, Well-Being for Public Policy (New York: Oxford University Press, 2009).",
+      "source_chunk": 721
+    },
+    {
+      "title": "Measuring the Subjective Well-Being of Nations: National Account of Time Use and Well-Being",
+      "author": "Alan B. Krueger (ed.)",
+      "context": "Other important sources are: Alan B. Krueger, ed., Measuring the Subjective Well-Being of Nations: National Account of Time Use and Well-Being (Chicago: University of Chicago Press, 2009).",
+      "source_chunk": 721
+    },
+    {
+      "title": "Report of the Commission on the Measurement of Economic Performance and Social Progress",
+      "author": "Joseph E. Stiglitz, Amartya Sen, and Jean-Paul Fitoussi",
+      "context": "Other important sources are: Joseph E. Stiglitz, Amartya Sen, and Jean-Paul Fitoussi, Report of the Commission on the Measurement of Economic Performance and Social Progress .",
+      "source_chunk": 721
+    },
+    {
+      "title": "Measuring Subjective Well-being for Public Policy: Recommendations on Measures",
+      "author": "Paul Dolan, Richard Layard, and Robert Metcalfe",
+      "context": "Paul Dolan, Richard Layard, and Robert Metcalfe, Measuring Subjective Well-being for Public Policy: Recommendations on Measures (London: Office for National Statistics, 2011).",
+      "source_chunk": 721
+    },
+    {
+      "title": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+      "author": "Dan Ariely",
+      "context": "Irrational is a strong word : The view of the mind that Dan Ariely has presented in Predictably Irrational: The Hidden Forces That Shape Our Decisions (New York: Harper, 2008) is not much different from mine, but we differ in our use of the term.",
+      "source_chunk": 721
+    },
+    {
+      "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+      "author": "Richard H. Thaler and Cass R. Sunstein",
+      "context": "Nudge: Richard H. Thaler and Cass R. Sunstein, Nudge: Improving Decisions About Health, Wealth, and Happiness (New Haven: Yale University Press, 2008).",
+      "source_chunk": 721
+    },
+    {
+      "title": "The Checklist Manifesto: How to Get Things Right",
+      "author": "Atul Gawande",
+      "context": "can institute and enforce : Atul Gawande, The Checklist Manifesto: How to Get Things Right (New York: Holt, 2009).",
+      "source_chunk": 722
+    },
+    {
+      "title": "Attention and Effort",
+      "author": "Daniel Kahneman",
+      "context": "Attention and Effort (Kahneman)",
+      "source_chunk": 722
+    },
+    {
+      "title": "Attention and Effort",
+      "author": "Daniel Kahneman",
+      "context": "Attention and Effort (Kahneman)",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Black Swan",
+      "author": "Nassim Nicholas Taleb",
+      "context": "Black Swan, The (Taleb)",
+      "source_chunk": 723
+    },
+    {
+      "title": "Blink",
+      "author": "Malcolm Gladwell",
+      "context": "Blink (Gladwell)",
+      "source_chunk": 723
+    },
+    {
+      "title": "Built to Last",
+      "author": "Jim Collins and Jerry Porras",
+      "context": "Built to Last (Collins and Porras)",
+      "source_chunk": 723
+    },
+    {
+      "title": "“Becoming Famous Overnight”",
+      "author": "Larry Jacoby",
+      "context": "“Becoming Famous Overnight” (Jacoby)",
+      "source_chunk": 723
+    },
+    {
+      "title": "“Belief in the Law of Small Numbers”",
+      "author": "Amos Tversky and Daniel Kahneman",
+      "context": "“Belief in the Law of Small Numbers” (Tversky and Kahneman)",
+      "source_chunk": 723
+    },
+    {
+      "title": "“Boys Will Be Boys”",
+      "author": "Brad Barber and Terrance Odean",
+      "context": "“Boys Will Be Boys” (Barber and Odean)",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "context": "Checklist Manifesto, A (Gawande)",
+      "source_chunk": 724
+    },
+    {
+      "title": "Choice and Consequence",
+      "author": "Thomas Schelling",
+      "context": "Choice and Consequence (Schelling)",
+      "source_chunk": 724
+    },
+    {
+      "title": "Choices, Values, and Frames",
+      "author": "Daniel Kahneman and Amos Tversky",
+      "context": "“Choices, Values, and Frames” (Kahneman and Tversky)",
+      "source_chunk": 724
+    },
+    {
+      "title": "Clinical vs. Statistical Prediction: A Theoretical Analysis and a Review of the Evidence",
+      "author": "Paul Meehl",
+      "context": "Clinical vs. Statistical Prediction: A Theoretical Analysis and a Review of the Evidence (Meehl)",
+      "source_chunk": 724
+    },
+    {
+      "title": "Conditions for Intuitive Expertise: A Failure to Disagree",
+      "author": "Daniel Kahneman and Gary Klein",
+      "context": "“Conditions for Intuitive Expertise: A Failure to Disagree” (Kahneman and Klein)",
+      "source_chunk": 724
+    },
+    {
+      "title": "Consequences of Erudite Vernacular Utilized Irrespective of Necessity: Problems with Using Long Words Needlessly",
+      "author": "Daniel Oppenheimer",
+      "context": "“Consequences of Erudite Vernacular Utilized Irrespective of Necessity: Problems with Using Long Words Needlessly” (Oppenheimer)",
+      "source_chunk": 724
+    },
+    {
+      "title": "An Enquiry Concerning Human Understanding",
+      "author": "Hume",
+      "context": "Enquiry Concerning Human Understanding, An (Hume)",
+      "source_chunk": 726
+    },
+    {
+      "title": "Expert Political Judgment: How Good Is It? How Can We Know?",
+      "author": "Tetlock",
+      "context": "Expert Political Judgment: How Good Is It? How Can We Know? (Tetlock)",
+      "source_chunk": 726
+    },
+    {
+      "title": "The Far Side",
+      "author": "Larson",
+      "context": "Far Side, The (Larson)",
+      "source_chunk": 726
+    },
+    {
+      "title": "Free to Choose",
+      "author": "Friedman",
+      "context": "Free to Choose (Friedman)",
+      "source_chunk": 727
+    },
+    {
+      "title": "The Hedgehog and the Fox",
+      "author": "Isaiah Berlin",
+      "context": "“Hedgehog and the Fox, The” (Berlin)",
+      "source_chunk": 728
+    },
+    {
+      "title": "How to Solve It",
+      "author": "George Pólya",
+      "context": "How to Solve It (Pólya)",
+      "source_chunk": 728
+    },
+    {
+      "title": "In Search of Excellence",
+      "author": "Thomas Peters and Robert Waterman",
+      "context": "In Search of Excellence (Peters and Waterman)",
+      "source_chunk": 728
+    },
+    {
+      "title": "The Invisible Gorilla",
+      "author": "Christopher Chabris and Daniel Simons",
+      "context": "Invisible Gorilla, The (Chabris and Simons)",
+      "source_chunk": 728
+    },
+    {
+      "title": "Introduction to the Principles of Morals and Legislation",
+      "author": "Jeremy Bentham",
+      "context": "Introduction to the Principles of Morals and Legislation (Bentham)",
+      "source_chunk": 728
+    },
+    {
+      "title": "Judgment in Managerial Decision Making",
+      "author": "Max Bazerman",
+      "context": "Judgment in Managerial Decision Making (Bazerman)",
+      "source_chunk": 728
+    },
+    {
+      "title": "Judgment in Managerial Decision Making",
+      "author": "Bazerman",
+      "context": "Judgment in Managerial Decision Making (Bazerman)",
+      "source_chunk": 729
+    },
+    {
+      "title": "Judgment Under Uncertainty: Heuristics and Biases",
+      "author": "Tversky and Kahneman",
+      "context": "“Judgment Under Uncertainty: Heuristics and Biases” (Tversky and Kahneman)",
+      "source_chunk": 729
+    },
+    {
+      "title": "The Killing Ground",
+      "author": null,
+      "context": "Killing Ground, The",
+      "source_chunk": 729
+    },
+    {
+      "title": "Mathematical Psychology",
+      "author": "Dawes, Tversky, and Coombs",
+      "context": "Mathematical Psychology (Dawes, Tversky, and Coombs)",
+      "source_chunk": 730
+    },
+    {
+      "title": "Moneyball",
+      "author": "Lewis",
+      "context": "Moneyball (Lewis)",
+      "source_chunk": 730
+    },
+    {
+      "title": "The MPG Illusion",
+      "author": "Larrick and Soll",
+      "context": "“MPG Illusion, The” (Larrick and Soll)",
+      "source_chunk": 730
+    },
+    {
+      "title": "Nudge",
+      "author": "Thaler and Sunstein",
+      "context": "Nudge (Thaler and Sunstein)",
+      "source_chunk": 730
+    },
+    {
+      "title": "A Random Walk Down Wall Street",
+      "author": "Malkiel",
+      "context": "Randomness and chance; misconceptions of Random Walk Down Wall Street, A (Malkiel)",
+      "source_chunk": 732
+    },
+    {
+      "title": "Rationality and the Reflective Mind",
+      "author": "Stanovich",
+      "context": "Rationality and the Reflective Mind (Stanovich)",
+      "source_chunk": 732
+    },
+    {
+      "title": "Prospect Theory: An Analysis of Decision Under Risk",
+      "author": "Kahneman and Tversky",
+      "context": "“Prospect Theory: An Analysis of Decision Under Risk” (Kahneman and Tversky)",
+      "source_chunk": 732
+    },
+    {
+      "title": "Regression towards Mediocrity in Hereditary Stature",
+      "author": "Galton",
+      "context": "“Regression towards Mediocrity in Hereditary Stature” (Galton)",
+      "source_chunk": 732
+    },
+    {
+      "title": "Regression towards Mediocrity in Hereditary Stature",
+      "author": "Galton",
+      "context": "“Regression towards Mediocrity in Hereditary Stature” (Galton)",
+      "source_chunk": 733
+    },
+    {
+      "title": "Robust Beauty of Improper Linear Models in Decision Making, The",
+      "author": "Dawes",
+      "context": "“Robust Beauty of Improper Linear Models in Decision Making, The” (Dawes)",
+      "source_chunk": 733
+    },
+    {
+      "title": "Sources of Power",
+      "author": "Klein",
+      "context": "Sources of Power (Klein)",
+      "source_chunk": 734
+    },
+    {
+      "title": "Strangers to Ourselves",
+      "author": "Wilson",
+      "context": "Strangers to Ourselves (Wilson)",
+      "source_chunk": 734
+    },
+    {
+      "title": "Stumbling to Happiness",
+      "author": "Gilbert",
+      "context": "Stumbling to Happiness (Gilbert)",
+      "source_chunk": 734
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "author": "James Surowiecki",
+      "context": "Wisdom of Crowds, The (Surowiecki)",
+      "source_chunk": 736
+    }
+  ]
+}

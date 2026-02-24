@@ -1,0 +1,71 @@
+{
+  "chunk_range": [
+    500,
+    599
+  ],
+  "total_extracted": 10,
+  "last_chunk_processed": 599,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "Choice and Consequence",
+      "author": "Thomas Schelling",
+      "context": "I am grateful to the great economist Thomas Schelling for my favorite example of a framing effect, which he described in his book Choice and Consequence .",
+      "source_chunk": 511
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "With Richard Thaler, Sunstein coauthored Nudge , which is the basic manual for applying behavioral economics to policy.",
+      "source_chunk": 516
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "The graph reliably evokes nervous laughter from audiences, and the nervousness is easy to understand: after all, people who decide to get married do so either because they expect it will make them happier or because they hope that making a tie permanent will maintain the present state of bliss. In the useful term introduced by Daniel Gilbert and Timothy Wilson, the decision to get married reflects, for many people, a massive error of affective forecasting . On their wedding day, the bride and the groom know that the rate of divorce is high and that the incidence of marital disappointment is even higher, but they do not believe that these statistics apply to them.",
+      "source_chunk": 551
+    },
+    {
+      "title": "Free to Choose",
+      "author": "Milton Friedman",
+      "context": "Milton Friedman, the leading figure in that school, expressed this view in the title of one of his popular books: Free to Choose .",
+      "source_chunk": 572
+    },
+    {
+      "title": "A Theory of Rational Addiction",
+      "author": null,
+      "context": "A famous example of the Chicago approach is titled A Theory of Rational Addiction ; it explains how a rational agent with a strong preference for intense and immediate gratification may make the rational decision to accept future addiction as a consequence.",
+      "source_chunk": 572
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "In 2008 the economist Richard Thaler and the jurist Cass Sunstein teamed up to write a book, Nudge , which quickly became an international bestseller and the bible of behavioral economics.",
+      "source_chunk": 574
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "In contrast, the recommendations of Nudge require firms to offer contracts that are sufficiently simple to be read and understood by Human customers.",
+      "source_chunk": 575
+    },
+    {
+      "title": "Save More Tomorrow",
+      "author": "Richard Thaler and Shlomo Benartzi",
+      "context": "This brilliant innovation, proposed by Richard Thaler and Shlomo Benartzi in 2003, has now improved the savings rate and brightened the future prospects of millions of workers.",
+      "source_chunk": 576
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "In a storybook sequel to the writing of Nudge , Sunstein was invited by President Obama to serve as administrator of the Office of Information and Regulatory Affairs...",
+      "source_chunk": 577
+    },
+    {
+      "title": "Judgment Under Uncertainty: Heuristics and Biases",
+      "author": "Amos Tversky and Daniel Kahneman",
+      "context": "Appendix A: Judgment Under Uncertainty: Heuristics and Biases *\n\nAmos Tversky and Daniel Kahneman",
+      "source_chunk": 585
+    }
+  ]
+}

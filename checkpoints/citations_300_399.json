@@ -1,0 +1,121 @@
+{
+  "chunk_range": [
+    300,
+    399
+  ],
+  "total_extracted": 18,
+  "last_chunk_processed": 399,
+  "failed_chunk_indices": [
+    302
+  ],
+  "citations": [
+    {
+      "title": "Clinical vs. Statistical Prediction: A Theoretical Analysis and a Review of the Evidence",
+      "author": "Paul Meehl",
+      "context": "I never met Meehl, but he was one of my heroes from the time I read his Clinical vs . Statistical Prediction : A Theoretical Analysis and a Review of the Evidence .",
+      "source_chunk": 303
+    },
+    {
+      "title": "the book",
+      "author": "Paul Meehl",
+      "context": "In the slim volume that he later called “my disturbing little book,” Meehl reviewed the results of 20 studies...",
+      "source_chunk": 304
+    },
+    {
+      "title": "There is no controversy in social science which shows such a large body of qualitatively diverse studies coming out so uniformly in the same direction as this one.",
+      "author": "Paul Meehl",
+      "context": "As Meehl pointed out with justified pride thirty years after the publication of his book, \"There is no controversy in social science which shows such a large body of qualitatively diverse studies coming out so uniformly in the same direction as this one.\"",
+      "source_chunk": 305
+    },
+    {
+      "title": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "context": "Atul Gawande’s recent A Checklist Manifesto provides many other examples of the virtues of checklists and simple rules.",
+      "source_chunk": 313
+    },
+    {
+      "title": "disturbing little book",
+      "author": "Paul Meehl",
+      "context": "The expanding list of tasks that are assigned to algorithms should eventually reduce the discomfort that most people feel when they first encounter the pattern of results that Meehl described in his disturbing little book.",
+      "source_chunk": 316
+    },
+    {
+      "title": "the little book",
+      "author": "Paul Meehl",
+      "context": "Fortunately, I had read Paul Meehl’s “little book,” which had appeared just a year earlier.",
+      "source_chunk": 318
+    },
+    {
+      "title": "Meehl’s book",
+      "author": "Paul Meehl",
+      "context": "As Meehl’s book had suggested, the new interview procedure was a substantial improvement over the old one.",
+      "source_chunk": 319
+    },
+    {
+      "title": "Sources of Power",
+      "author": "Gary Klein",
+      "context": "I had also been a fan of Klein’s studies of expertise in firefighters since I first saw a draft of a paper he wrote in the 1970s, and was impressed by his book Sources of Power , much of which analyzes how experienced professionals develop intuitive skills.",
+      "source_chunk": 323
+    },
+    {
+      "title": "Blink",
+      "author": "Malcolm Gladwell",
+      "context": "Malcolm Gladwell’s bestseller Blink appeared while Klein and I were working on the project, and it was reassuring to find ourselves in agreement about it.",
+      "source_chunk": 324
+    },
+    {
+      "title": "Conditions for Intuitive Expertise: A Failure to Disagree",
+      "author": null,
+      "context": "…eventually published a joint article with a title that tells the story: “Conditions for Intuitive Expertise: A Failure to Disagree.”",
+      "source_chunk": 324
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "context": "The accurate intuitions that Gary Klein has described are due to highly valid cues that the expert’s System 1 has learned to use, even if System 2 has not learned to name them.",
+      "source_chunk": 332
+    },
+    {
+      "title": "Judgment in Economic Decision Making",
+      "author": "Robin Hogarth",
+      "context": "Some environments are worse than irregular. Robin Hogarth described “wicked” environments, in which professionals are likely to learn the wrong lessons from experience.",
+      "source_chunk": 332
+    },
+    {
+      "title": "The Lives of a Cell: Notes of a Biology Watcher",
+      "author": "Lewis Thomas",
+      "context": "He borrows from Lewis Thomas the example of a physician in the early twentieth century who often had intuitions about patients who were about to develop typhoid.",
+      "source_chunk": 332
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Like the participants in the Tom W experiment, Seymour knew the relevant base rate but did not think of applying it.",
+      "source_chunk": 346
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "context": "When they made predictions about individual cases about which they had a little information (a brief and bland interview), Nisbett and Borgida’s students completely neglected the global results they had just learned.",
+      "source_chunk": 346
+    },
+    {
+      "title": "Mathematical Psychology",
+      "author": null,
+      "context": "While still a graduate student he had coauthored a textbook, Mathematical Psychology , and he directed me to a few chapters that he thought would be a good introduction.",
+      "source_chunk": 372
+    },
+    {
+      "title": "Bernoulli’s Error",
+      "author": null,
+      "context": "Bernoulli’s Error",
+      "source_chunk": 376
+    },
+    {
+      "title": "the book of life",
+      "author": null,
+      "context": "I read a chapter in his book that described experiments...",
+      "source_chunk": 384
+    }
+  ]
+}

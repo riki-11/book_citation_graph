@@ -1,0 +1,41 @@
+{
+  "chunk_range": [
+    400,
+    499
+  ],
+  "total_extracted": 5,
+  "last_chunk_processed": 499,
+  "failed_chunk_indices": [],
+  "citations": [
+    {
+      "title": "Jack Knetsch’s earlier experiment",
+      "author": "Jack Knetsch",
+      "context": "In an exact replication of Jack Knetsch’s earlier experiment, List found that only 18% of the inexperienced traders were willing to exchange their gift for the other.",
+      "source_chunk": 412
+    },
+    {
+      "title": "Jack Knetsch also conducted experiments in which subtle manipulations made the endowment effect disappear",
+      "author": "Jack Knetsch",
+      "context": "Jack Knetsch also conducted experiments in which subtle manipulations made the endowment effect disappear.",
+      "source_chunk": 412
+    },
+    {
+      "title": "Theory of Games and Economic Behavior",
+      "author": "John von Neumann and Oskar Morgenstern",
+      "context": "In 1952, a few years after the publication of von Neumann and Morgenstern’s theory, a meeting was convened in Paris to discuss the economics of risk.",
+      "source_chunk": 433
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Matthew Rabin and Richard Thaler pointed out that \"the aggregated gamble of one hundred 50–50 lose $100/gain $200 bets has an expected return of $5,000, with only a 1/2,300 chance of losing any money and merely a 1/62,000 chance of losing more than $1,000.\"",
+      "source_chunk": 466
+    },
+    {
+      "title": "Thaler's early classic on consumer behavior",
+      "author": "Richard Thaler",
+      "context": "Richard Thaler’s early classic on consumer behavior included a compelling example, slightly modified in the following question:",
+      "source_chunk": 484
+    }
+  ]
+}
