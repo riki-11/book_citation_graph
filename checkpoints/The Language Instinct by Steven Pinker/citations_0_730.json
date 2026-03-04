@@ -1,0 +1,4598 @@
+{
+  "chunk_range": [
+    0,
+    730
+  ],
+  "total_extracted": 764,
+  "last_chunk_processed": 730,
+  "failed_chunk_indices": [
+    604,
+    641
+  ],
+  "citations": [
+    {
+      "title": "The Descent of Man",
+      "author": "Charles Darwin",
+      "context": "In The Descent of Man he had to contend with language because its confinement to humans seemed to present a challenge to his theory.",
+      "source_chunk": 10
+    },
+    {
+      "title": "The Language Gap",
+      "author": null,
+      "context": "The myth that nonstandard dialects of English are grammatically deficient is widespread. In the 1960s some well-meaning educational psychologists announced that American black children had been so culturally deprived that they lacked true language and were confined instead to a “non-logical mode of expressive behavior.”",
+      "source_chunk": 25
+    },
+    {
+      "title": "The Study of Urban Black English",
+      "author": "William Labov",
+      "context": "Here is an example, from an interview conducted by the linguist William Labov on a stoop in Harlem.",
+      "source_chunk": 25
+    },
+    {
+      "title": "The Logic of Nonstandard English",
+      "author": "William Labov",
+      "context": "Labov observes in his scholarly article that “for most readers of this paper, first contact with Larry would produce some fairly negative reactions on both sides.”",
+      "source_chunk": 25
+    },
+    {
+      "title": "Alice’s Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "context": "Perhaps they are as literal-minded as the Duck in Alice’s Adventures in Wonderland:",
+      "source_chunk": 46
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "In experimental tests they have difficulty with tasks that normal four-year-olds breeze through. A classic example is the wug-test, another demonstration that normal children do not learn language by imitating their parents.",
+      "source_chunk": 56
+    },
+    {
+      "title": "Nineteen Eighty-four",
+      "author": "George Orwell",
+      "context": "The year 1984 has come and gone, and it is losing its connotation of the totalitarian nightmare of George Orwell’s 1949 novel.",
+      "source_chunk": 62
+    },
+    {
+      "title": "Nineteen Eighty-four",
+      "author": "George Orwell",
+      "context": "In an appendix to Nineteen Eighty-four, Orwell wrote of an even more ominous date.",
+      "source_chunk": 62
+    },
+    {
+      "title": "Crayola product line",
+      "author": null,
+      "context": "Languages are organized a bit like the Crayola product line, the fancier ones adding colors to the more basic ones.",
+      "source_chunk": 74
+    },
+    {
+      "title": "The Great Eskimo Vocabulary Hoax",
+      "author": "Geoffrey Pullum",
+      "context": "The linguist Geoffrey Pullum, who popularized Martin’s article in his essay “The Great Eskimo Vocabulary Hoax,” speculates about why the story got so out of control...",
+      "source_chunk": 77
+    },
+    {
+      "title": "The Linguistic Shaping of Thought",
+      "author": "Alfred Bloom",
+      "context": "The only really dramatic finding comes from the linguist and now Swarthmore College president Alfred Bloom in his book The Linguistic Shaping of Thought.",
+      "source_chunk": 80
+    },
+    {
+      "title": "A Man Without Words",
+      "author": "Susan Schaller",
+      "context": "In her recent book A Man Without Words, Susan Schaller tells the story of Ildefonso, a twenty-seven-year-old illegal immigrant from a small Mexican village whom she met while working as a sign language interpreter in Los Angeles.",
+      "source_chunk": 83
+    },
+    {
+      "title": "Absalom, Absalom!",
+      "author": "William Faulkner",
+      "context": "The Guinness Book of World Records once claimed to recognize the longest English sentence: a 1,300-word stretch in William Faulkner’s novel Absalom, Absalom!, that begins:",
+      "source_chunk": 110
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "Pinker wrote that Faulkner wrote, “They both bore it as though in deliberate flagellant exaltation…”",
+      "source_chunk": 110
+    },
+    {
+      "title": "Bartlett’s Familiar Quotations",
+      "author": null,
+      "context": "The classic example is a sentence from Chomsky, his only entry in Bartlett’s Familiar Quotations:",
+      "source_chunk": 111
+    },
+    {
+      "title": "The Tin Men",
+      "author": "Michael Frayn",
+      "context": "The most straightforward way to combine words in order is explained in Michael Frayn’s novel The Tin Men.",
+      "source_chunk": 113
+    },
+    {
+      "title": "Latin Grammar",
+      "author": null,
+      "context": "Alice thought this must be the right way of speaking to a mouse: she had never done such a thing before, but she remembered having seen, in her brother’s Latin Grammar, \"A Mouse—of a mouse—to a mouse—a mouse—O mouse!\"",
+      "source_chunk": 146
+    },
+    {
+      "title": "Grammatical Man",
+      "author": null,
+      "context": "There has been a book on mind and matter called Grammatical Man, and a Nobel Prize lecture comparing the machinery of life to a generative grammar.",
+      "source_chunk": 159
+    },
+    {
+      "title": "A Dictionary of the English Language",
+      "author": "Samuel Johnson",
+      "context": "In the preface to his Dictionary, Samuel Johnson wrote:",
+      "source_chunk": 160
+    },
+    {
+      "title": "The New Hacker’s Dictionary",
+      "author": null,
+      "context": "The New Hacker’s Dictionary, a compilation of hackish jargon, is a near-exhaustive catalogue of the not-quite-freely-extendible root affixes in English:",
+      "source_chunk": 172
+    },
+    {
+      "title": "Funk & Wagnall’s New Standard Unabridged Dictionary",
+      "author": null,
+      "context": "Funk & Wagnall’s New Standard Unabridged Dictionary, to take an example, has 450,000 entries, a healthy number, but too many to test exhaustively.",
+      "source_chunk": 189
+    },
+    {
+      "title": "the scandal of induction",
+      "author": "Quine",
+      "context": "It is an example of a more general problem that Quine calls “the scandal of induction,” which applies to scientists and children alike: how can they be so successful at observing a finite set of events and making some correct generalization about all future events of that sort, rejecting an infinite number of false generalizations that are also consistent with the original observations?",
+      "source_chunk": 195
+    },
+    {
+      "title": "DragonDictate",
+      "author": null,
+      "context": "Perhaps the state of the art is a system called DragonDictate, which runs on a personal computer and can recognize 30,000 words.",
+      "source_chunk": 209
+    },
+    {
+      "title": "Style: Toward Clarity and Grace",
+      "author": "Joseph Williams",
+      "context": "One practical benefit is a set of guidelines for clear prose, a scientific style manual, such as Joseph Williams’ 1990 Style: Toward Clarity and Grace, which is informed by many of the findings we will examine.",
+      "source_chunk": 257
+    },
+    {
+      "title": "The Language of Judges",
+      "author": "Lawrence Solan",
+      "context": "Many of the people’s habits of interpretation have been worked out in the laboratory, and the linguist and lawyer Lawrence Solan has explained the connections between language and law in his interesting 1993 book The Language of Judges, to which we will return.",
+      "source_chunk": 257
+    },
+    {
+      "title": "on style",
+      "author": "Williams",
+      "context": "In his book on style, Williams notes that the usual advice \"Avoid passives\" should be flouted when the topic being discussed has the role connected with the deep-structure object of the verb.",
+      "source_chunk": 295
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Recently the archeologist Colin Renfrew has argued that the Indo-European takeover was a victory not of the chariot but of the cradle. His controversial theory is that the Indo-Europeans lived in Anatolia (part of modern Turkey) on the flanks of the Fertile Cresent region around 7000 B.C., where they were among the world’s first farmers. Farming is a method for mass-producing human beings by turning land into bodies. Farmers’ daughters and sons need more land, and even if they moved just a mile or two from their parents, they would quickly engulf the less fecund hunter-gatherers standing in their way. Archeologists agree that farming spread in a wave that began in Turkey around 8500 B.C. and reached Ireland and Scandinavia by 2500 B.C. Geneticists recently discovered that a certain set of genes is most concentrated among modern people in Turkey and becomes progressively diluted as one moves through the Balkans to northern Europe. This supports the theory originally proposed by the human geneticist Luca Cavalli-Sforza that farming spread by the movement of farmers, as their offspring interbred with indigenous hunter-gatherers, rather than by the movement of farming techniques, as a fad adopted by the hunter-gatherers. Whether these people were the Indo-Europeans, and whether they spread into Iran, India, and China by a similar process, is still not known. It is an awesome possibility. Every time we use a word like brother, or form the past tense of an irregular verb like break-broke or drink-drank, we would be using the preserved speech patterns of the instigators of the most important event in human history, the spread of agriculture.",
+      "source_chunk": 334
+    },
+    {
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "context": "from Romulus and Remus, the eventual founders of Rome, to Mowgli in Kipling’s The Jungle Book.",
+      "source_chunk": 371
+    },
+    {
+      "title": "The Wild Boy of Aveyron",
+      "author": null,
+      "context": "like Victor, the Wild Boy of Aveyron (the subject of a lovely film by François Truffaut)",
+      "source_chunk": 371
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "The psycholinguist Martin Braine once tried for several weeks to stamp out one of his daughter’s grammatical errors. Here is the result:",
+      "source_chunk": 376
+    },
+    {
+      "title": "a book on evolutionary theory often considered to be one of the most important since Darwin’s",
+      "author": "George Williams",
+      "context": "In a book on evolutionary theory often considered to be one of the most important since Darwin’s, the biologist George Williams speculates:",
+      "source_chunk": 388
+    },
+    {
+      "title": "Gopnik",
+      "author": null,
+      "context": "one boy studied by Gopnik was tops in his math class",
+      "source_chunk": 441
+    },
+    {
+      "title": "a recent, widely excerpted book",
+      "author": "Carl Sagan and Ann Druyan",
+      "context": "In a recent, widely excerpted book, Carl Sagan and Ann Druyan have used the ape language experiments as part of a call for us to reassess our place in nature:",
+      "source_chunk": 457
+    },
+    {
+      "title": "Aping Language",
+      "author": "Joel Wallman",
+      "context": "More recently, Joel Wallman has written a history of the topic called Aping Language.",
+      "source_chunk": 459
+    },
+    {
+      "title": "The Behavior of Organisms",
+      "author": "B. F. Skinner",
+      "context": "They recounted their experiences in a famous article called “The Misbehavior of Organisms,” a play on Skinner’s book The Behavior of Organisms.",
+      "source_chunk": 461
+    },
+    {
+      "title": "The Origin of Species",
+      "author": "Charles Darwin",
+      "context": "In The Origin of Species Darwin noted “the strange fact that every particle of food and drink which we swallow has to pass over the orifice of the trachea, with some risk of falling into the lungs.”",
+      "source_chunk": 486
+    },
+    {
+      "title": "The Origin of Species",
+      "author": "Charles Darwin",
+      "context": "In a chapter of The Origin of Species, Darwin painstakingly argued that his theory of natural selection could account for the evolution of instincts as well as bodies.",
+      "source_chunk": 487
+    },
+    {
+      "title": "The Blind Watchmaker",
+      "author": "Richard Dawkins",
+      "context": "The biologist Richard Dawkins has explained this reasoning lucidly in his book The Blind Watchmaker.",
+      "source_chunk": 496
+    },
+    {
+      "title": "The Throwing Madonna",
+      "author": "William Calvin",
+      "context": "The neuroscientist William Calvin, in his book The Throwing Madonna, explains the left-brain specialization for hand control, and consequently for language, as follows.",
+      "source_chunk": 503
+    },
+    {
+      "title": "The American Language",
+      "author": "H. L. Mencken",
+      "context": "It had the misfortune of not becoming the standard of government and education, and large parts of the “grammar” curriculum in American schools have been dedicated to stigmatizing it as ungrammatical, sloppy speech. Familiar examples are aks a question, workin’, ain’t, I don’t see no birds, he don’t, them boys, we was, and past-tense forms like drug, seen, clumb, drownded, and growed. For ambitious adults who had been unable to complete school, there were full-page magazine ads for correspondence courses, containing lists of examples under screaming headlines like “DO YOU MAKE ANY OF THESE EMBARRASSING MISTAKES?”\n\nFrequently the language mavens claim that nonstandard American English is not just different but less sophisticated and logical. The case, they would have to admit, is hard to make for nonstandard irregular verbs like drag-drug (and even more so for regularizations like feeled and growed). After all, in “correct” English, Richard Lederer notes, “Today we speak, but first we spoke; some faucets leak, but never loke. Today we write, but first we wrote; we bite our tongues, but never bote.”",
+      "source_chunk": 521
+    },
+    {
+      "title": "Catcher in the Rye",
+      "author": "J. D. Salinger",
+      "context": "an actual quote from Holden Caulfield in J. D. Salinger’s Catcher in the Rye",
+      "source_chunk": 524
+    },
+    {
+      "title": "Catcher in the Rye",
+      "author": "J. D. Salinger",
+      "context": "He’s one of those guys who’s always patting themself on the back, [an actual quote from Holden Caulfield in J. D. Salinger’s Catcher in the Rye]",
+      "source_chunk": 525
+    },
+    {
+      "title": "The Careful Writer",
+      "author": "Theodore Bernstein",
+      "context": "Look up broadcasted in Theodore Bernstein’s The Careful Writer, and here is what you will find:",
+      "source_chunk": 530
+    },
+    {
+      "title": "Words at Play",
+      "author": "Willard Espy",
+      "context": "Entertainers like Willard Espy, Dimitri Borgman, Gyles Brandreth, and Richard Lederer write books with titles like Words at Play, Language on Vacation, The Joy of Lex, and Anguished English.",
+      "source_chunk": 537
+    },
+    {
+      "title": "Language on Vacation",
+      "author": "Dimitri Borgman",
+      "context": "Entertainers like Willard Espy, Dimitri Borgman, Gyles Brandreth, and Richard Lederer write books with titles like Words at Play, Language on Vacation, The Joy of Lex, and Anguished English.",
+      "source_chunk": 537
+    },
+    {
+      "title": "The Joy of Lex",
+      "author": "Gyles Brandreth",
+      "context": "Entertainers like Willard Espy, Dimitri Borgman, Gyles Brandreth, and Richard Lederer write books with titles like Words at Play, Language on Vacation, The Joy of Lex, and Anguished English.",
+      "source_chunk": 537
+    },
+    {
+      "title": "Anguished English",
+      "author": "Richard Lederer",
+      "context": "Entertainers like Willard Espy, Dimitri Borgman, Gyles Brandreth, and Richard Lederer write books with titles like Words at Play, Language on Vacation, The Joy of Lex, and Anguished English.",
+      "source_chunk": 537
+    },
+    {
+      "title": "The Careful Writer",
+      "author": "Theodore Bernstein",
+      "context": "typified by the late Theodore Bernstein, a New York Times editor and the author of the delightful handbook The Careful Writer",
+      "source_chunk": 541
+    },
+    {
+      "title": "The Elements of Style",
+      "author": "Strunk and White",
+      "context": "There are excellent manuals of composition that discuss these and other skills with great wisdom, like Strunk and White’s The Elements of Style and Williams’s Style: Toward Clarity and Grace.",
+      "source_chunk": 559
+    },
+    {
+      "title": "Style: Toward Clarity and Grace",
+      "author": "Williams",
+      "context": "There are excellent manuals of composition that discuss these and other skills with great wisdom, like Strunk and White’s The Elements of Style and Williams’s Style: Toward Clarity and Grace.",
+      "source_chunk": 559
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "For Fodor, a sentence perception module that delivers the speaker’s message verbatim, undistorted by the listener’s biases and expectations, is emblematic of a universally structured human mind, the same in all places and times, that would allow people to agree on what is just and true as a matter of objective reality rather than of taste, custom, and self-interest. It is a bit of a stretch, but no one can deny that there is a connection. Modern intellectual life is suffused with a relativism that denies that there is such a thing as a universal human nature, and the existence of a language instinct in any form challenges that denial.",
+      "source_chunk": 564
+    },
+    {
+      "title": "The Standard Social Science Model",
+      "author": null,
+      "context": "The doctrine underlying that relativism, the Standard Social Science Model (SSSM), began to dominate intellectual life in the 1920s. It was a fusion of an idea from anthropology and an idea from psychology.",
+      "source_chunk": 564
+    },
+    {
+      "title": "Coming of Age in Samoa",
+      "author": "Margaret Mead",
+      "context": "We are forced to conclude that human nature is almost unbelievably malleable, responding accurately and contrastingly to contrasting cultural conditions…. The members of either or both sexes may, with more or less success in the case of different individuals, be educated to approximate [any temperament]…. If we are to achieve a richer culture, rich in contrasting values, we must recognize the whole gamut of human potentialities, and so weave a less arbitrary social fabric, one in which each diverse human gift will find a fitting place. [Mead, 1935]",
+      "source_chunk": 565
+    },
+    {
+      "title": "Behaviorism",
+      "author": "John B. Watson",
+      "context": "Give me a dozen healthy infants, well-formed, and my own specified world to bring them up in and I’ll guarantee to take any one at random and train him to become any type of specialist I might select—doctor, lawyer, artist, merchant-chief, and yes, even beggarman and thief, regardless of his talents, penchants, tendencies, abilities, vocations, and race of his ancestors. [Watson, 1925]",
+      "source_chunk": 565
+    },
+    {
+      "title": "The Interpretation of Cultures",
+      "author": "Clifford Geertz",
+      "context": "One of America’s most prominent, Clifford Geertz, has exhorted his colleagues to be “merchants of astonishment” who “hawk the anomalous, peddle the strange.” “If we wanted only home truths,” he adds, “we should have stayed at home.”",
+      "source_chunk": 571
+    },
+    {
+      "title": "One Hundred Years of Anthropological Malpractice",
+      "author": null,
+      "context": "The Eskimo vocabulary story will get its own section in a project of mine—a book whose working title is One Hundred Years of Anthropological Malpractice.",
+      "source_chunk": 572
+    },
+    {
+      "title": "Don Juan novels",
+      "author": "Carlos Castañeda",
+      "context": "One of the unifying threads will be that complete cultural relativism makes anthropologists far more credulous of almost any absurdity (Casteñeda’s Don Juan novels—which I really enjoyed by the way—are in many textbooks as sober fact) than almost any ordinary person would be, equipped only with common sense.",
+      "source_chunk": 572
+    },
+    {
+      "title": "Coming of Age in Samoa",
+      "author": "Margaret Mead",
+      "context": "The allusion to Samoan free sex pertains to Derek Freeman’s 1983 bombshell showing how Margaret Mead got the facts wrong in her classic book Coming of Age in Samoa.",
+      "source_chunk": 573
+    },
+    {
+      "title": "Human Universals",
+      "author": "Donald E. Brown",
+      "context": "The other accusations are carefully documented in a recent review, Human Universals, written by another anthropologist, Donald E. Brown, who was trained in the standard ethnographic tradition.",
+      "source_chunk": 573
+    },
+    {
+      "title": "metaculture",
+      "author": "Dan Sperber",
+      "context": "what Dan Sperber calls a metaculture.",
+      "source_chunk": 573
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Similarity is thus the mainspring of a hypothetical general multipurpose learning device, and there is the rub. In the words of the logician Nelson Goodman, similarity is “a pretender, an imposter, a quack.”",
+      "source_chunk": 578
+    },
+    {
+      "title": "The Adapted Mind",
+      "author": null,
+      "context": "I refer you to a recent compendium called The Adapted Mind",
+      "source_chunk": 583
+    },
+    {
+      "title": "Language is universal",
+      "author": "Murdoch",
+      "context": "Language is universal: Murdoch, 1975; Brown, 1991.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language",
+      "author": "Brown",
+      "context": "Language is universal: Murdoch, 1975; Brown, 1991.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language",
+      "author": "Sapir",
+      "context": "No primitive languages: Sapir, 1921; Voegelin & Voegelin, 1977. Plato and swineherds: Sapir, 1921, p. 219.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language",
+      "author": "Voegelin & Voegelin",
+      "context": "No primitive languages: Sapir, 1921; Voegelin & Voegelin, 1977.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Bantu syntax",
+      "author": "Bresnan & Moshi",
+      "context": "Bantu syntax: Bresnan & Moshi, 1988; Bresnan, 1990.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Bantu syntax",
+      "author": "Bresnan",
+      "context": "Bantu syntax: Bresnan & Moshi, 1988; Bresnan, 1990.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Cherokee pronouns",
+      "author": "Holmes & Smith",
+      "context": "Cherokee pronouns: Holmes & Smith, 1977.",
+      "source_chunk": 602
+    },
+    {
+      "title": "The logic of nonstandard English",
+      "author": "Labov",
+      "context": "Logic of nonstandard English: Labov, 1969.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language learning: The role of input and interaction",
+      "author": "Bates, Thal, & Marchman",
+      "context": "Putnam on general multipurpose learning strategies: Piatelli-Palmarini, 1980; Putnam, 1971; see also Bates, Thal, & Marchman, 1991.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Creole languages: Their structure and acquisition",
+      "author": "Holm",
+      "context": "Creoles: Holm, 1988; Bickerton, 1981, 1984.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language reach",
+      "author": "Bickerton",
+      "context": "Creoles: Holm, 1988; Bickerton, 1981, 1984.",
+      "source_chunk": 602
+    },
+    {
+      "title": "The Sign Language",
+      "author": "Klima & Bellugi",
+      "context": "Sign language: Klima & Bellugi, 1979; Wilbur, 1979.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Sign Language",
+      "author": "Wilbur",
+      "context": "Sign language: Klima & Bellugi, 1979; Wilbur, 1979.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Lenguaje de Signos Nicaragüense and Idioma de Signos Nicaragüense",
+      "author": "Kegl & Lopez",
+      "context": "Lenguaje de Signos Nicaragüense and Idioma de Signos Nicaragüense: Kegl & Lopez, 1990; Kegal & Iwata, 1989.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Lenguaje de Signos Nicaragüense and Idioma de Signos Nicaragüense",
+      "author": "Kegal & Iwata",
+      "context": "Lenguaje de Signos Nicaragüense and Idioma de Signos Nicaragüense: Kegl & Lopez, 1990; Kegal & Iwata, 1989.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Children acquiring ASL",
+      "author": "Petitto",
+      "context": "Children acquiring ASL: Petitto, 1988.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Adults acquiring language (signed and spoken)",
+      "author": "Newport",
+      "context": "Adults acquiring language (signed and spoken): Newport, 1990.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Simon",
+      "author": "Singleton & Newport",
+      "context": "Simon: Singleton & Newport, 1993.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Sign languages as creoles",
+      "author": "Woodward",
+      "context": "Sign languages as creoles: Woodward, 1978; Fischer, 1978.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Sign languages as creoles",
+      "author": "Fischer",
+      "context": "Sign languages as creoles: Woodward, 1978; Fischer, 1978.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Unlearnability of artificial sign systems",
+      "author": "Supalla",
+      "context": "Unlearnability of artificial sign systems: Supalla, 1986.",
+      "source_chunk": 602
+    },
+    {
+      "title": "The language of Aunt Mae",
+      "author": "Heath",
+      "context": "Aunt Mae: Heath, 1983, p. 84.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Syntax and semantics",
+      "author": "Chomsky",
+      "context": "Structure dependence: Chomsky, 1975.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Children, Chomsky, and Jabba",
+      "author": "Crain & Nakayama",
+      "context": "Children, Chomsky, and Jabba: Crain & Nakayama, 1986.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Universal auxiliaries",
+      "author": "Steele et al.",
+      "context": "Universal auxiliaries: Steele et al., 1981.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language universals",
+      "author": "Greenberg",
+      "context": "Language universals: Greenberg, 1963; Comrie, 1981; Shopen, 1985.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language universals",
+      "author": "Comrie",
+      "context": "Language universals: Greenberg, 1963; Comrie, 1981; Shopen, 1985.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language universals",
+      "author": "Shopen",
+      "context": "Language universals: Greenberg, 1963; Comrie, 1981; Shopen, 1985.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Fluent backwards talkers",
+      "author": "Cowan, Braine, & Leavitt",
+      "context": "Fluent backwards talkers: Cowan, Braine, & Leavitt, 1985.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language development",
+      "author": "Brown",
+      "context": "Language development: Brown, 1973; Pinker, 1989; Ingram, 1989.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language development",
+      "author": "Pinker",
+      "context": "Language development: Brown, 1973; Pinker, 1989; Ingram, 1989.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language development",
+      "author": "Ingram",
+      "context": "Language development: Brown, 1973; Pinker, 1989; Ingram, 1989.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Sarah masters agreement",
+      "author": "Brown",
+      "context": "Sarah masters agreement: Brown, 1973.",
+      "source_chunk": 602
+    },
+    {
+      "title": "The CHILDES project",
+      "author": "MacWhinney",
+      "context": "Examples are from a computer search of Sarah’s transcripts in the Child Language Data Exchange System; MacWhinney, 1991.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Children’s creative errors (be’s, gots, do’s)",
+      "author": "Marcus, Pinker, Ullman, Hollander, Rosen, & Xu",
+      "context": "Children’s creative errors (be’s, gots, do’s): Marcus, Pinker, Ullman, Hollander, Rosen, & Xu, 1992.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language mutants",
+      "author": "Gopnik",
+      "context": "Language mutants: Gopnik, 1990a, b; Gopnik & Crago, 1991; Gopnik, 1993.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Language mutants",
+      "author": "Gopnik & Crago",
+      "context": "Language mutants: Gopnik, 1990a, b; Gopnik & Crago, 1991; Gopnik, 1993.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Blatherers",
+      "author": "Cromer",
+      "context": "Blatherers: Cromer, 1991.",
+      "source_chunk": 602
+    },
+    {
+      "title": "More blatherers",
+      "author": "Curtiss",
+      "context": "More blatherers: Curtiss, 1989.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Williams syndrome",
+      "author": "Bellugi et al.",
+      "context": "Williams syndrome: Bellugi et al., 1991, 1992.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Newspeak",
+      "author": "Orwell",
+      "context": "Newspeak: Orwell, 1949, pp. 246–247, 255.",
+      "source_chunk": 602
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard Thaler",
+      "context": "Blatherers: Cromer, 1991.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Origin of Species",
+      "author": "Charles Darwin",
+      "context": "More blatherers: Curtiss, 1989.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "Mentalese",
+      "source_chunk": 603
+    },
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "context": "Newspeak: Orwell, 1949, pp. 246–247, 255.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Animal Rights Considered",
+      "author": "Peter Singer",
+      "context": "Language and animal rights: Singer, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Science and Sanity",
+      "author": "Alfred Korzybski",
+      "context": "General Semantics: Korzybski, 1933; Hayakawa, 1964; Murphy, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Language in Thought and Action",
+      "author": "S. I. Hayakawa",
+      "context": "General Semantics: Korzybski, 1933; Hayakawa, 1964; Murphy, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Language",
+      "author": "George Lakoff",
+      "context": "General Semantics: Korzybski, 1933; Hayakawa, 1964; Murphy, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Language",
+      "author": "Edward Sapir",
+      "context": "Sapir: Sapir, 1921.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Language, Thought, and Reality: Selected Writings of Benjamin Lee Whorf",
+      "author": "Benjamin Lee Whorf",
+      "context": "Whorf: Carroll, 1956.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Ant and the Peacock: Altruism and Sexual Selection",
+      "author": "David Krakauer",
+      "context": "Sapir: Sapir, 1921. Boas school: Degler, 1991; Brown, 1991.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language Myth: Why Language Is Not an Instinct",
+      "author": "Vyvyan Evans",
+      "context": "Whorf: Carroll, 1956.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language of Thought",
+      "author": "Jerry Fodor",
+      "context": "Early Whorf critics: Lenneberg, 1953; Brown, 1958.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Die Schrecken der Deutschen Sprache",
+      "author": "Hans F. Ebel",
+      "context": "Die Schrecken der Deutschen Sprache: quoted in Brown, 1958, p. 232; see also Espy, 1989, p. 100.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Cambridge Encyclopedia of Language",
+      "author": "David Crystal",
+      "context": "Color lexicons: Crystal, 1987, p. 106.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Brain and Human Behavior",
+      "author": "David Hubel",
+      "context": "Color vision: Hubel, 1988.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Color Names and Color Realms",
+      "author": "Brent Berlin & Paul Kay",
+      "context": "Color universals: Berlin & Kay, 1969.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Development of Color Concepts in Children",
+      "author": "Eleanor Heider",
+      "context": "New Guineans learn red: Heider, 1972.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Language in Thought and Reality: Selected Writings of Benjamin Lee Whorf",
+      "author": "Benjamin Lee Whorf",
+      "context": "Timeless Hopi: Carroll, 1956, p. 57.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Hopi Time: A Linguistic Analysis of Temporal Concepts in a Hopi Narrative",
+      "author": "Ekkehart Malotki",
+      "context": "Hopi prayer hour: Malotki, 1983, p. 1.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Great Eskimo Vocabulary Hoax and Other Essays on Language and Politics",
+      "author": "Geoffrey K. Pullum",
+      "context": "The Great Eskimo Vocabulary Hoax: Martin, 1986; Pullum, 1991.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Great Eskimo Vocabulary Hoax and Other Essays on Language and Politics",
+      "author": "Geoffrey K. Pullum",
+      "context": "Pullum on Eskimos: Pullum, 1991, pp. 162, 165–166.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language of the Inuit: Syntax, Semantics and Society in the Arctic",
+      "author": "Louis-Jacques Dorais",
+      "context": "Whorf in the lab: Cromer, 1991b; Kay & Kempton, 1984.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language of Thought",
+      "author": "Jerry Fodor",
+      "context": "Subjunctives and the Chinese mind: Bloom, 1981, 1984; Au, 1983, 1984; Liu, 1985; Takano, 1989.",
+      "source_chunk": 603
+    },
+    {
+      "title": "A Man Without Words",
+      "author": "Susan Schaller",
+      "context": "A man without words: Schaller, 1991.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Mental Life of Children",
+      "author": "Elizabeth Spelke",
+      "context": "Baby thoughts: Spelke et al., 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Origin of Concepts",
+      "author": "Elizabeth Spelke",
+      "context": "Baby arithmetic: Wynn, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Cognitive Animal: Empirical and Theoretical Perspectives on Cognition",
+      "author": "Marc D. Hauser",
+      "context": "Animal thinking: Gallistel, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Cognitive Animal: Empirical and Theoretical Perspectives on Cognition",
+      "author": "Marc D. Hauser",
+      "context": "Monkey friends and relations: Cheney & Seyfarth, 1992.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Mental Images and Their Transformations",
+      "author": "Roger Shepard",
+      "context": "Visual thinkers: Shepard, 1978; Shepard & Cooper, 1982.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Mental Rotation with Complex Figures",
+      "author": "Stephen Kosslyn",
+      "context": "Einstein: Kosslyn, 1983.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Mental Images and Their Transformations",
+      "author": "Roger Shepard & Lynn Cooper",
+      "context": "Mind’s eye: Shepard & Cooper, 1982; Kosslyn, 1983; Pinker, 1985.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language of the Mind",
+      "author": "Steven Pinker",
+      "context": "Mind’s eye: Shepard & Cooper, 1982; Kosslyn, 1983; Pinker, 1985.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Representations: Studies in the Mind-Brain Interface",
+      "author": "John Haugeland",
+      "context": "Representational theory of mind: in Haugeland, 1981, articles by Haugeland, Newell & Simon, Pylyshyn, Dennett, Marr, Searle, Putnam, and Fodor.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Language and Thought: Evaluations and Applications",
+      "author": "Steven Pinker & Jacques Mehler",
+      "context": "Representational theory of mind: in Pinker and Mehler, 1988, articles by Fodor & Pylyshyn and Pinker & Prince.",
+      "source_chunk": 603
+    },
+    {
+      "title": "Semantics and Cognition",
+      "author": "Ray Jackendoff",
+      "context": "Jackendoff, 1987.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Language of Thought",
+      "author": "Jerry Fodor",
+      "context": "English versus mentalese: Fodor, 1975; McDermott, 1981.",
+      "source_chunk": 603
+    },
+    {
+      "title": "The Columbia Journalism Review",
+      "author": "Columbia University",
+      "context": "Headlines: Columbia Journalism Review, 1980.",
+      "source_chunk": 603
+    },
+    {
+      "title": "X-bar syntax",
+      "author": "Jackendoff",
+      "context": "X-bar syntax: Jackendoff, 1977; Kornai & Pullum, 1990.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Word-order correlations",
+      "author": "Greenberg",
+      "context": "Word-order correlations: Greenberg, 1963; Dryer, 1992.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Verbs’ demands",
+      "author": "Grimshaw",
+      "context": "Verbs’ demands: Grimshaw, 1990; Pinker, 1989.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Blinkenlights",
+      "author": "Raymond",
+      "context": "Blinkenlights: Raymond, 1991.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Deep structure",
+      "author": "Chomsky",
+      "context": "Deep structure: Chomsky, 1965, 1988.",
+      "source_chunk": 605
+    },
+    {
+      "title": "The Whore of Mensa",
+      "author": "Allen",
+      "context": "The Whore of Mensa: Allen, 1983.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Grammatical Man",
+      "author": "Campbell",
+      "context": "Grammatical Man: Campbell, 1982.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Bantu verbs",
+      "author": "Bresnan",
+      "context": "Bantu verbs: Bresnan & Moshi, 1988; Wald, 1990.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Part-Vulcans and other novel forms",
+      "author": "Sproat",
+      "context": "Part-Vulcans and other novel forms: Sproat, 1992.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Word-building machinery",
+      "author": "Aronoff",
+      "context": "Word-building machinery: Aronoff, 1976; Chomsky & Halle, 1968/1991; Di Sciullo & Williams, 1987; Kiparsky, 1982; Selkirk, 1982; Sproat, 1992; Williams, 1981.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Inflectional rules as linguistic fruit flies",
+      "author": "Pinker",
+      "context": "Inflectional rules as linguistic fruit flies: Pinker & Prince, 1988, 1992; Pinker, 1991.",
+      "source_chunk": 605
+    },
+    {
+      "title": "People versus artificial neural networks",
+      "author": "Prasada",
+      "context": "People versus artificial neural networks: Prasada & Pinker, 1993; Sproat, 1992; McClelland & Rumelhart, 1986.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Heads of words",
+      "author": "Williams",
+      "context": "Heads of words: Williams, 1981; Selkirk, 1982.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Irregular verbs",
+      "author": "Chomsky",
+      "context": "Irregular verbs: Chomsky & Halle, 1968/1991; Kiparsky, 1982; Pinker & Prince, 1988, 1992; Pinker, 1991; Mencken, 1936.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Irregular doggerel",
+      "author": "Espy",
+      "context": "Irregular doggerel: author unknown, from Espy, 1975.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Dizzy Dean",
+      "author": "Espy",
+      "context": "Dizzy Dean: Staten, 1992; Espy, 1975.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Irregularity and young minds",
+      "author": "Yourcenar",
+      "context": "Irregularity and young minds: Yourcenar, 1961; quotation from Michael Maratsos.",
+      "source_chunk": 605
+    },
+    {
+      "title": "Dizzy Dean",
+      "author": "Staten",
+      "context": "Dizzy Dean: Staten, 1992; Espy, 1975.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Dizzy Dean",
+      "author": "Espy",
+      "context": "Dizzy Dean: Staten, 1992; Espy, 1975.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Irregularity and young minds",
+      "author": "Yourcenar",
+      "context": "Irregularity and young minds: Yourcenar, 1961; quotation from Michael Maratsos.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Flying out",
+      "author": "Kiparsky",
+      "context": "Flying out: Kiparsky, 1982; Kim, Pinker, Prince, & Prasada, 1991; Kim, Marcus, Pinker, Hollander, & Coppola, in press; Pinker & Prince, 1992; Marcus, Clahsen, Brinkmann, Wiese, Woest, and Pinker, 1993.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Mice-eaters",
+      "author": "Kiparsky",
+      "context": "Mice-eaters: Kiparsky, 1982; Gordon, 1986.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Mice-eaters",
+      "author": "Gordon",
+      "context": "Mice-eaters: Kiparsky, 1982; Gordon, 1986.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Morphological products, syntactic atoms, and listemes",
+      "author": "Di Sciullo",
+      "context": "Morphological products, syntactic atoms, and listemes: Di Sciullo and Williams, 1987.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Morphological products, syntactic atoms, and listemes",
+      "author": "Williams",
+      "context": "Morphological products, syntactic atoms, and listemes: Di Sciullo and Williams, 1987.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Shakespeare’s vocabulary",
+      "author": "Bryson",
+      "context": "Shakespeare’s vocabulary: Bryson, 1990; Ku...",
+      "source_chunk": 606
+    },
+    {
+      "title": "Shakespeare’s vocabulary",
+      "author": "Ku",
+      "context": "Shakespeare’s vocabulary: Bryson, 1990; Ku...",
+      "source_chunk": 606
+    },
+    {
+      "title": "Counting words",
+      "author": "Miller",
+      "context": "Counting words: Miller, 1977, 1991; Carey, 1978; Lorge & Chall, 1963.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Counting words",
+      "author": "Carey",
+      "context": "Counting words: Miller, 1977, 1991; Carey, 1978; Lorge & Chall, 1963.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Counting words",
+      "author": "Lorge",
+      "context": "Counting words: Miller, 1977, 1991; Carey, 1978; Lorge & Chall, 1963.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Counting words",
+      "author": "Chall",
+      "context": "Counting words: Miller, 1977, 1991; Carey, 1978; Lorge & Chall, 1963.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Typical vocabulary size",
+      "author": "Miller",
+      "context": "Typical vocabulary size: Miller, 1991.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Course in General Linguistics",
+      "author": "Saussure",
+      "context": "Word as arbitrary symbol: Saussure, 1916/1959; Hurford, 1989.",
+      "source_chunk": 606
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Hurford",
+      "context": "Word as arbitrary symbol: Saussure, 1916/1959; Hurford, 1989.",
+      "source_chunk": 606
+    },
+    {
+      "title": "You and me in ASL",
+      "author": "Petitto",
+      "context": "“You” and “me” in ASL: Petitto, 1988.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Word and Object",
+      "author": "Quine",
+      "context": "“Gavagai!”: Quine, 1960.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Principles of Categorization",
+      "author": "Rosch",
+      "context": "Categories: Rosch, 1978; Anderson, 1990.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Cognitive Psychology and Its Implications",
+      "author": "Anderson",
+      "context": "Categories: Rosch, 1978; Anderson, 1990.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Babies and objects",
+      "author": "Spelke",
+      "context": "Babies and objects: Spelke et al., 1992; Baillargeon, in press.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Babies and objects",
+      "author": "Baillargeon",
+      "context": "Babies and objects: Spelke et al., 1992; Baillargeon, in press.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Children learning words",
+      "author": "Markman",
+      "context": "Children learning words: Markman, 1989.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Children, words, and kinds",
+      "author": "Markman",
+      "context": "Children, words, and kinds: Markman, 1989; Keil, 1989; Clark, 1993; Pinker, 1989, 1994.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Children, words, and kinds",
+      "author": "Keil",
+      "context": "Children, words, and kinds: Markman, 1989; Keil, 1989; Clark, 1993; Pinker, 1989, 1994.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Child Language",
+      "author": "Clark",
+      "context": "Children, words, and kinds: Markman, 1989; Keil, 1989; Clark, 1993; Pinker, 1989, 1994.",
+      "source_chunk": 606
+    },
+    {
+      "title": "The Language Learning Machine",
+      "author": "Pinker",
+      "context": "Children, words, and kinds: Markman, 1989; Keil, 1989; Clark, 1993; Pinker, 1989, 1994.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Sibbing",
+      "author": "Brown",
+      "context": "Sibbing: Brown, 1957; Gleitman, 1990.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Sibbing",
+      "author": "Gleitman",
+      "context": "Sibbing: Brown, 1957; Gleitman, 1990.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Sine-wave speech",
+      "author": "Remez",
+      "context": "Sine-wave speech: Remez et al., 1981.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Duplex perception of speech components",
+      "author": "Liberman",
+      "context": "“Duplex” perception of speech components: Liberman & Mattingly, 1989.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Duplex perception of speech components",
+      "author": "Mattingly",
+      "context": "“Duplex” perception of speech components: Liberman & Mattingly, 1989.",
+      "source_chunk": 606
+    },
+    {
+      "title": "The McGurk effect",
+      "author": "McGurk",
+      "context": "McGurk effect: McGurk & MacDonald, 1976.",
+      "source_chunk": 606
+    },
+    {
+      "title": "The McGurk effect",
+      "author": "MacDonald",
+      "context": "McGurk effect: McGurk & MacDonald, 1976.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Speech segmentation",
+      "author": "Cole",
+      "context": "Speech segmentation: Cole & Jakimik, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Speech segmentation",
+      "author": "Jakimik",
+      "context": "Speech segmentation: Cole & Jakimik, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Oronyms",
+      "author": "Brandreth",
+      "context": "Oronyms: Brandreth, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Pullet surprises",
+      "author": "Lederer",
+      "context": "Pullet surprises: Lederer, 1987; Brandreth, 1980; LINGUIST electronic bulletin board, 1992.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Pullet surprises",
+      "author": "Brandreth",
+      "context": "Pullet surprises: Lederer, 1987; Brandreth, 1980; LINGUIST electronic bulletin board, 1992.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Smeared phonemes",
+      "author": "Liberman",
+      "context": "Smeared phonemes: Liberman et al., 1967.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Rate of speech perception",
+      "author": "Miller",
+      "context": "Rate of speech perception: Miller, 1967; Liberman et al., 1967; Cole & Jakimik, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Rate of speech perception",
+      "author": "Liberman",
+      "context": "Rate of speech perception: Miller, 1967; Liberman et al., 1967; Cole & Jakimik, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Rate of speech perception",
+      "author": "Cole",
+      "context": "Rate of speech perception: Miller, 1967; Liberman et al., 1967; Cole & Jakimik, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Rate of speech perception",
+      "author": "Jakimik",
+      "context": "Rate of speech perception: Miller, 1967; Liberman et al., 1967; Cole & Jakimik, 1980.",
+      "source_chunk": 606
+    },
+    {
+      "title": "Liberman et al., 1967",
+      "author": "Liberman",
+      "context": "Smeared phonemes: Liberman et al., 1967.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Miller, 1967",
+      "author": "Miller",
+      "context": "Rate of speech perception: Miller, 1967; Liberman et al., 1967; Cole & Jakimik, 1980.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Cole & Jakimik, 1980",
+      "author": "Cole & Jakimik",
+      "context": "Rate of speech perception: Miller, 1967; Liberman et al., 1967; Cole & Jakimik, 1980.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Bamberg & Mandel, 1991",
+      "author": "Bamberg & Mandel",
+      "context": "DragonDictate: Bamberg & Mandel, 1991.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Crystal, 1987",
+      "author": "Crystal",
+      "context": "Vocal tract: Crystal, 1987; Lieberman, 1984; Denes & Pinson, 1973; Miller, 1991; Green, 1976; Halle, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Lieberman, 1984",
+      "author": "Lieberman",
+      "context": "Vocal tract: Crystal, 1987; Lieberman, 1984; Denes & Pinson, 1973; Miller, 1991; Green, 1976; Halle, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Denes & Pinson, 1973",
+      "author": "Denes & Pinson",
+      "context": "Vocal tract: Crystal, 1987; Lieberman, 1984; Denes & Pinson, 1973; Miller, 1991; Green, 1976; Halle, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Miller, 1991",
+      "author": "Miller",
+      "context": "Vocal tract: Crystal, 1987; Lieberman, 1984; Denes & Pinson, 1973; Miller, 1991; Green, 1976; Halle, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Green, 1976",
+      "author": "Green",
+      "context": "Vocal tract: Crystal, 1987; Lieberman, 1984; Denes & Pinson, 1973; Miller, 1991; Green, 1976; Halle, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Halle, 1990",
+      "author": "Halle",
+      "context": "Vocal tract: Crystal, 1987; Lieberman, 1984; Denes & Pinson, 1973; Miller, 1991; Green, 1976; Halle, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Brown, 1958",
+      "author": "Brown",
+      "context": "Phonetic symbolism: Brown, 1958.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Cooper & Ross, 1975",
+      "author": "Cooper & Ross",
+      "context": "Fiddle-faddle, flim-flam: Cooper & Ross, 1975; Pinker & Birdsong, 1979.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Pinker & Birdsong, 1979",
+      "author": "Pinker & Birdsong",
+      "context": "Fiddle-faddle, flim-flam: Cooper & Ross, 1975; Pinker & Birdsong, 1979.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Halle, 1983",
+      "author": "Halle",
+      "context": "Speech gestures and distinctive features: Halle, 1983, 1990.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Kaye, 1989",
+      "author": "Kaye",
+      "context": "Syllables and feet: Kaye, 1989; Jackendoff, 1987.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Jackendoff, 1987",
+      "author": "Jackendoff",
+      "context": "Syllables and feet: Kaye, 1989; Jackendoff, 1987.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Kenstowicz & Kisseberth, 1979",
+      "author": "Kenstowicz & Kisseberth",
+      "context": "Phonological rules: Kenstowicz & Kisseberth, 1979; Kaye, 1989; Halle, 1990; Chomsky & Halle, 1968/1991.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Chomsky & Halle, 1968/1991",
+      "author": "Chomsky & Halle",
+      "context": "Phonological rules: Kenstowicz & Kisseberth, 1979; Kaye, 1989; Halle, 1990; Chomsky & Halle, 1968/1991.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Thomason, 1984",
+      "author": "Thomason",
+      "context": "Speaking in tongues: Thomason, 1984; Samarin, 1972.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Samarin, 1972",
+      "author": "Samarin",
+      "context": "Speaking in tongues: Thomason, 1984; Samarin, 1972.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Espy, 1975",
+      "author": "Espy",
+      "context": "“Giacche Enne Binnestaucche”: Espy, 1975.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Phonology with tiers",
+      "author": "Kaye",
+      "context": "Phonological rules: Kenstowicz & Kisseberth, 1979; Kaye, 1989; Halle, 1990; Chomsky & Halle, 1968/1991.\n\nPhonology with tiers: Kaye, 1989.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Preface to Pygmalion",
+      "author": "Shaw",
+      "context": "Shaw: Preface to Pygmalion. Slurvian: Lederer, 1987.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Slurvian",
+      "author": "Lederer",
+      "context": "Shaw: Preface to Pygmalion. Slurvian: Lederer, 1987.",
+      "source_chunk": 607
+    },
+    {
+      "title": "American pronunciation",
+      "author": "Cassidy",
+      "context": "American pronunciation: Cassidy, 1985.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Quine, 1987",
+      "author": "Quine",
+      "context": "Quine on redundancy: Quine, 1987.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Jordan & Rosenbaum, 1989",
+      "author": "Jordan & Rosenbaum",
+      "context": "Graceful motion: Jordan & Rosenbaum, 1989.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Mattingly & Studdert-Kennedy, 1991",
+      "author": "Mattingly & Studdert-Kennedy",
+      "context": "Why speech recognition is hard: Liberman et al., 1967; Mattingly & Studdert-Kennedy, 1991; Lieberman, 1984; Bamberg & Mandel, 1991; Cole & Jakimik, 1980.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Nonsense in noise",
+      "author": "Miller",
+      "context": "Nonsense in noise: Miller, 1967.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Phonemic restoration effect",
+      "author": "Warren",
+      "context": "Phonemic restoration effect: Warren, 1970.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Problems with top-down perception",
+      "author": "Fodor",
+      "context": "Problems with top-down perception: Fodor, 1983.",
+      "source_chunk": 607
+    },
+    {
+      "title": "HEARSAY system",
+      "author": "Lesser et al.",
+      "context": "HEARSAY system: Lesser et al., 1975.",
+      "source_chunk": 607
+    },
+    {
+      "title": "C. Chomsky, 1970",
+      "author": "C. Chomsky",
+      "context": "Spelling poem: quoted in C. Chomsky, 1970.\n\nRationality of English orthography: Chomsky & Halle, 1968/1991; C. Chomsky, 1970.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Writing systems",
+      "author": "Crystal",
+      "context": "Writing systems: Crystal, 1987; Miller, 1991; Logan, 1986.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Logan, 1986",
+      "author": "Logan",
+      "context": "Writing systems: Crystal, 1987; Miller, 1991; Logan, 1986.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Man and Superman",
+      "author": "Shaw",
+      "context": "Two tragedies in life: from Man and Superman.",
+      "source_chunk": 607
+    },
+    {
+      "title": "The Innocents Abroad",
+      "author": "Twain",
+      "context": "Twain on foreigners: from The Innocents Abroad.",
+      "source_chunk": 607
+    },
+    {
+      "title": "Frazier & Fodor, 1978",
+      "author": null,
+      "context": "Late closure and minimal attachment, pro and con: Frazier & Fodor, 1978; Ford et al., 1982; Wanner, 1988; Garfield, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Ford et al., 1982",
+      "author": null,
+      "context": "Late closure and minimal attachment, pro and con: Frazier & Fodor, 1978; Ford et al., 1982; Wanner, 1988; Garfield, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Wanner, 1988",
+      "author": null,
+      "context": "Late closure and minimal attachment, pro and con: Frazier & Fodor, 1978; Ford et al., 1982; Wanner, 1988; Garfield, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Garfield, 1987",
+      "author": null,
+      "context": "Late closure and minimal attachment, pro and con: Frazier & Fodor, 1978; Ford et al., 1982; Wanner, 1988; Garfield, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "The language of judges",
+      "author": "Solan",
+      "context": "The language of judges: Solan, 1993.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Language and law",
+      "author": "Tiersma",
+      "context": "Language and law: Tiersma, 1993.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Fillers and gaps",
+      "author": "Wanner & Maratsos",
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Bever & McElree, 1988",
+      "author": null,
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "MacDonald, 1989",
+      "author": null,
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Nicol & Swinney, 1989",
+      "author": null,
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Garnsey, Tanenhaus, & Chapman, 1989",
+      "author": null,
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Kluender & Kutas, 1993",
+      "author": null,
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "J. D. Fodor, 1989",
+      "author": null,
+      "context": "Fillers and gaps: Wanner & Maratsos, 1978; Bever & McElree, 1988; MacDonald, 1989; Nicol & Swinney, 1989; Garnsey, Tanenhaus, & Chapman, 1989; Kluender & Kutas, 1993; J. D. Fodor, 1989.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Bever, 1970",
+      "author": null,
+      "context": "Shortening filler-gap distances: Bever, 1970; Yngve, 1960; Williams, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Yngve, 1960",
+      "author": null,
+      "context": "Shortening filler-gap distances: Bever, 1970; Yngve, 1960; Williams, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Williams, 1990",
+      "author": null,
+      "context": "Shortening filler-gap distances: Bever, 1970; Yngve, 1960; Williams, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Berwick & Weinberg, 1984",
+      "author": null,
+      "context": "Bounding phrase movement to help parsing: Berwick & Weinberg, 1984.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Watergate transcripts",
+      "author": "Committee on the Judiciary, U.S. House of Representatives",
+      "context": "Watergate transcripts: Committee on the Judiciary, U.S. House of Representatives, 1974; New York Times Staff, 1974.",
+      "source_chunk": 609
+    },
+    {
+      "title": "New York Times Staff, 1974",
+      "author": null,
+      "context": "Watergate transcripts: Committee on the Judiciary, U.S. House of Representatives, 1974; New York Times Staff, 1974.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Masson v. The New Yorker Magazine",
+      "author": null,
+      "context": "Masson v. The New Yorker Magazine: Time, July 1, 1991, p. 68; Newsweek, July 1, 1991, p. 67.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Time, July 1, 1991",
+      "author": null,
+      "context": "Masson v. The New Yorker Magazine: Time, July 1, 1991, p. 68; Newsweek, July 1, 1991, p. 67.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Newsweek, July 1, 1991",
+      "author": null,
+      "context": "Masson v. The New Yorker Magazine: Time, July 1, 1991, p. 68; Newsweek, July 1, 1991, p. 67.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Grice, 1975",
+      "author": null,
+      "context": "Discourse, pragmatics, and inference: Grice, 1975; Levinson, 1983; Sperber & Wilson, 1986; Leech, 1983; Clark & Clark, 1977.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Levinson, 1983",
+      "author": null,
+      "context": "Discourse, pragmatics, and inference: Grice, 1975; Levinson, 1983; Sperber & Wilson, 1986; Leech, 1983; Clark & Clark, 1977.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Sperber & Wilson, 1986",
+      "author": null,
+      "context": "Discourse, pragmatics, and inference: Grice, 1975; Levinson, 1983; Sperber & Wilson, 1986; Leech, 1983; Clark & Clark, 1977.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Leech, 1983",
+      "author": null,
+      "context": "Discourse, pragmatics, and inference: Grice, 1975; Levinson, 1983; Sperber & Wilson, 1986; Leech, 1983; Clark & Clark, 1977.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Clark & Clark, 1977",
+      "author": null,
+      "context": "Discourse, pragmatics, and inference: Grice, 1975; Levinson, 1983; Sperber & Wilson, 1986; Leech, 1983; Clark & Clark, 1977.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Scripts and stereotypes",
+      "author": "Schanck & Riesbeck",
+      "context": "Scripts and stereotypes: Schanck & Riesbeck, 1981.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Programming common sense",
+      "author": "Freedman",
+      "context": "Programming common sense: Freedman, 1990; Wallich, 1991; Lenat & Guha, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Freedman, 1990",
+      "author": null,
+      "context": "Programming common sense: Freedman, 1990; Wallich, 1991; Lenat & Guha, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Wallich, 1991",
+      "author": null,
+      "context": "Programming common sense: Freedman, 1990; Wallich, 1991; Lenat & Guha, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Lenat & Guha, 1990",
+      "author": null,
+      "context": "Programming common sense: Freedman, 1990; Wallich, 1991; Lenat & Guha, 1990.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Logic of conversation",
+      "author": "Grice",
+      "context": "Logic of conversation: Grice, 1975; Sperber & Wilson, 1986.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Letter of recommendation",
+      "author": "Grice",
+      "context": "Letter of recommendation: Grice, 1975; Norman & Rumelhart, 1975.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Norman & Rumelhart, 1975",
+      "author": null,
+      "context": "Letter of recommendation: Grice, 1975; Norman & Rumelhart, 1975.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Politeness",
+      "author": "Brown & Levinson",
+      "context": "Politeness: Brown & Levinson, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Conduit metaphor",
+      "author": "Lakoff & Johnson",
+      "context": "Conduit metaphor: Lakoff & Johnson, 1980.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Variation without limit",
+      "author": "Joos",
+      "context": "Variation without limit: Joos, 1957, p. 96.",
+      "source_chunk": 609
+    },
+    {
+      "title": "One Earthly language",
+      "author": "Chomsky",
+      "context": "One Earthly language: Chomsky, 1991.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Language differences",
+      "author": "Crystal",
+      "context": "Language differences: Crystal, 1987; Comrie, 1990; Department of Linguistics, Ohio State University.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Comrie, 1990",
+      "author": null,
+      "context": "Language differences: Crystal, 1987; Comrie, 1990; Department of Linguistics, Ohio State University.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Department of Linguistics, Ohio State University",
+      "author": null,
+      "context": "Language differences: Crystal, 1987; Comrie, 1990; Department of Linguistics, Ohio State University.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Language universals",
+      "author": "Greenberg",
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Greenberg, Ferguson, & Moravscik, 1978",
+      "author": null,
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Comrie, 1981",
+      "author": null,
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Hawkins, 1988",
+      "author": null,
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Shopen, 1985",
+      "author": null,
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Keenan, 1976",
+      "author": null,
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Bybee, 1985",
+      "author": null,
+      "context": "Language universals: Greenberg, 1963; Greenberg, Ferguson, & Moravscik, 1978; Comrie, 1981; Hawkins, 1988; Shopen, 1985; Keenan, 1976; Bybee, 1985.",
+      "source_chunk": 609
+    },
+    {
+      "title": "History versus typology",
+      "author": "Kiparsky",
+      "context": "History versus typology: Kiparsky, 1976; Wang, 1976; Aronoff, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Wang, 1976",
+      "author": null,
+      "context": "History versus typology: Kiparsky, 1976; Wang, 1976; Aronoff, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Aronoff, 1987",
+      "author": null,
+      "context": "History versus typology: Kiparsky, 1976; Wang, 1976; Aronoff, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "SOV, SVO, and center-embedding",
+      "author": "Kuno",
+      "context": "SOV, SVO, and center-embedding: Kuno, 1974.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Crosslinguistic meaning of \"subject\"",
+      "author": "Keenan",
+      "context": "Crosslinguistic meaning of \"subject\": Keenan, 1976; Pinker, 1984, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Pinker, 1984",
+      "author": null,
+      "context": "Crosslinguistic meaning of \"subject\": Keenan, 1976; Pinker, 1984, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Pinker, 1987",
+      "author": null,
+      "context": "Crosslinguistic meaning of \"subject\": Keenan, 1976; Pinker, 1984, 1987.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Human versus animal communication",
+      "author": "Hockett",
+      "context": "Human versus animal communication: Hockett, 1960.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Evolution disfavoring change for change’s sake",
+      "author": "Williams",
+      "context": "Evolution disfavoring change for change’s sake: Williams, 1966.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Babel speeds evolution",
+      "author": "Dyson",
+      "context": "Babel speeds evolution: Dyson, 1979; Babel provides women: Crystal, 1987, p. 42.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Babel provides women",
+      "author": "Crystal",
+      "context": "Babel speeds evolution: Dyson, 1979; Babel provides women: Crystal, 1987, p. 42.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Languages and species",
+      "author": "Darwin",
+      "context": "Languages and species: Darwin, 1874, p. 106.",
+      "source_chunk": 609
+    },
+    {
+      "title": "Bernstein",
+      "author": "Bernstein",
+      "context": "Bernstein on broadcasted: Bernstein, 1977, p. 81.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Wordwatchers",
+      "author": "Quine",
+      "context": "Wordwatchers: Quine, 1987; Thomas, 1990.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Wordwatchers",
+      "author": "Thomas",
+      "context": "Wordwatchers: Quine, 1987; Thomas, 1990.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Taking it on the lam",
+      "author": "Allen",
+      "context": "Taking it on the lam: Allen, 1983.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Bad grammar leading to violence",
+      "author": "Bolinger",
+      "context": "Bad grammar leading to violence: Bolinger, 1980, pp. 4–6.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Shock-grammarian",
+      "author": "Simon",
+      "context": "Shock-grammarian: Simon, 1980, pp. 97, 165–166.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Crazy English",
+      "author": "Lederer",
+      "context": "Crazy English: Lederer, 1990, pp. 15–21.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Slurvian",
+      "author": "Lederer",
+      "context": "Slurvian: Lederer, 1987, pp. 114–117.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Howlers",
+      "author": "Lederer",
+      "context": "Howlers: Lederer, 1987; Brunvand, 1989.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Howlers",
+      "author": "Brunvand",
+      "context": "Howlers: Lederer, 1987; Brunvand, 1989.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Urban legends and xeroxlore",
+      "author": "Brunvand",
+      "context": "Urban legends and xeroxlore: Brunvand, 1989.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Language sages",
+      "author": "Bernstein",
+      "context": "Language sages: Bernstein, 1977; Safire, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Language sages",
+      "author": "Safire",
+      "context": "Language sages: Bernstein, 1977; Safire, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Child language transcripts",
+      "author": "MacWhinney",
+      "context": "Child language transcripts: MacWhinney, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Me and Jennifer/Between you and I",
+      "author": "Emonds",
+      "context": "Me and Jennifer/Between you and I: Emonds, 1986.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Low-lifes, cut-throats, ne’er-do-wells, and other disreputable compounds",
+      "author": "Quirk",
+      "context": "Low-lifes, cut-throats, ne’er-do-wells, and other disreputable compounds: Quirk et al., 1985.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Adjectives from participles",
+      "author": "Bresnan",
+      "context": "Adjectives from participles: Bresnan, 1982.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Language as a window into human nature",
+      "author": "Rymer",
+      "context": "Language as a window into human nature: Rymer, 1993.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Sentence understanding, relativism, and fiberglass powerboats",
+      "author": "Fodor",
+      "context": "Sentence understanding, relativism, and fiberglass powerboats: Fodor, 1985, p. 5.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Standard Social Science Model",
+      "author": "Tooby",
+      "context": "Standard Social Science Model: Tooby & Cosmides, 1992; Degler, 1991; Brown, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Standard Social Science Model",
+      "author": "Cosmides",
+      "context": "Standard Social Science Model: Tooby & Cosmides, 1992; Degler, 1991; Brown, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Standard Social Science Model",
+      "author": "Degler",
+      "context": "Standard Social Science Model: Tooby & Cosmides, 1992; Degler, 1991; Brown, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Standard Social Science Model",
+      "author": "Brown",
+      "context": "Standard Social Science Model: Tooby & Cosmides, 1992; Degler, 1991; Brown, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Biological determinism",
+      "author": "Gould",
+      "context": "“Biological determinism”: Gould, 1981; Lewontin, Rose, & Kamin, 1984; Kitcher, 1985; Chorover, 1979; See Degler, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Biological determinism",
+      "author": "Lewontin",
+      "context": "“Biological determinism”: Gould, 1981; Lewontin, Rose, & Kamin, 1984; Kitcher, 1985; Chorover, 1979; See Degler, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Biological determinism",
+      "author": "Rose",
+      "context": "“Biological determinism”: Gould, 1981; Lewontin, Rose, & Kamin, 1984; Kitcher, 1985; Chorover, 1979; See Degler, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Biological determinism",
+      "author": "Kamin",
+      "context": "“Biological determinism”: Gould, 1981; Lewontin, Rose, & Kamin, 1984; Kitcher, 1985; Chorover, 1979; See Degler, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Biological determinism",
+      "author": "Kitcher",
+      "context": "“Biological determinism”: Gould, 1981; Lewontin, Rose, & Kamin, 1984; Kitcher, 1985; Chorover, 1979; See Degler, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Biological determinism",
+      "author": "Chorover",
+      "context": "“Biological determinism”: Gould, 1981; Lewontin, Rose, & Kamin, 1984; Kitcher, 1985; Chorover, 1979; See Degler, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Educating either sex",
+      "author": "Mead",
+      "context": "Educating either sex: Mead, 1935.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Training a dozen infants",
+      "author": "Watson",
+      "context": "Training a dozen infants: Watson, 1925.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Darwin",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "James",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Marr",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Symons",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Sperber",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Tooby",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Cosmides",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Jackendoff",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Gazzaniga",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Keil",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Gallistel",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Shepard",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Rozin",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Evolutionary psychology",
+      "author": "Schull",
+      "context": "Evolutionary psychology: Darwin, 1872, 1874; James, 1892/1920; Marr, 1982; Symons, 1979, 1992; Sperber, 1985, in press; Tooby & Cosmides, 1990a, b, 1992; Jackendoff, 1987, 1992; Gazzaniga, 1992; Keil, 1989; Gallistel, 1990; Cosmides & Tooby, 1987; Shepard, 1987; Rozin & Schull, 1988; See also Konner, 1982, and the contributions to Barkow, Cosmides, & Tooby, 1992, and Hirschfeld & Gelman, in press.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Merchants of astonishment",
+      "author": "Geertz",
+      "context": "Merchants of astonishment: Geertz, 1984.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Mead in Samoa",
+      "author": "Freeman",
+      "context": "Mead in Samoa: Freeman, 1983.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Anthropologists swimming through metaculture",
+      "author": "Brown",
+      "context": "Anthropologists swimming through metaculture: Brown, 1991; Sperber, 1982; Tooby & Cosmides, 1992, p. 92.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Anthropologists swimming through metaculture",
+      "author": "Sperber",
+      "context": "Anthropologists swimming through metaculture: Brown, 1991; Sperber, 1982; Tooby & Cosmides, 1992, p. 92.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Anthropologists swimming through metaculture",
+      "author": "Tooby",
+      "context": "Anthropologists swimming through metaculture: Brown, 1991; Sperber, 1982; Tooby & Cosmides, 1992, p. 92.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Anthropologists swimming through metaculture",
+      "author": "Cosmides",
+      "context": "Anthropologists swimming through metaculture: Brown, 1991; Sperber, 1982; Tooby & Cosmides, 1992, p. 92.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Universal People",
+      "author": "Brown",
+      "context": "Universal People: Brown, 1991.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Strictures on similarity",
+      "author": "Goodman",
+      "context": "Strictures on similarity: Goodman, 1972, p. 445.",
+      "source_chunk": 617
+    },
+    {
+      "title": "Innate similarity space",
+      "author": "Quine",
+      "context": "Innate similarity space: Quine, 1969.",
+      "source_chunk": 617
+    },
+    {
+      "title": "The neolithic transition and the genetics of populations in Europe",
+      "author": "A. J. Ammerman",
+      "context": "Ammerman, A. J., & Cavalli-Sforza, L. L. 1984. The neolithic transition and the genetics of populations in Europe. Princeton, N.J.: Princeton University Press.",
+      "source_chunk": 619
+    },
+    {
+      "title": "The adaptive character of thought",
+      "author": "J. R. Anderson",
+      "context": "Anderson, J. R. 1990. The adaptive character of thought. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 619
+    },
+    {
+      "title": "Word formation in generative grammar",
+      "author": "M. Aronoff",
+      "context": "Aronoff, M. 1976. Word formation in generative grammar. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 619
+    },
+    {
+      "title": "The cognitive foundations of natural history",
+      "author": "S. Atran",
+      "context": "Atran, S. 1990. The cognitive foundations of natural history. New York: Cambridge University Press.",
+      "source_chunk": 619
+    },
+    {
+      "title": "The adapted mind: Evolutionary psychology and the generation of culture",
+      "author": "J. H. Barkow",
+      "context": "Barkow, J. H., Cosmides, L., & Tooby, J. (Eds.) 1992. The adapted mind: Evolutionary psychology and the generation of culture. New York: Oxford University Press.",
+      "source_chunk": 619
+    },
+    {
+      "title": "Symbols and syntax: A Darwinian approach to language development",
+      "author": "E. Bates, D. Thal, & V. Marchman",
+      "context": "Bates, E., Thal, D., & Marchman, 1991. Symbols and syntax: A Darwinian approach to language development. In Krasnegor et al., 1991.",
+      "source_chunk": 620
+    },
+    {
+      "title": "Developmental behavioral neuroscience: The Minnesota Symposia on Child Psychology",
+      "author": "M. Gunnar & C. Nelson (Eds.)",
+      "context": "Bellugi, U., Bihrle, A., Neville, H., Doherty, S., & Jernigan, T. 1992. Language, cognition, and brain organization in a neurodevelopmental disorder. In M. Gunnar & C. Nelson (Eds.), Developmental behavioral neuroscience: The Minnesota Symposia on Child Psychology. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 620
+    },
+    {
+      "title": "Basic color terms: Their universality and evolution",
+      "author": "B. Berlin & P. Kay",
+      "context": "Berlin, B., & Kay, P., 1969. Basic color terms: Their universality and evolution. Berkeley: University of California Press.",
+      "source_chunk": 620
+    },
+    {
+      "title": "The careful writer: A modern guide to English usage",
+      "author": "T. M. Bernstein",
+      "context": "Bernstein, T. M. 1977. The careful writer: A modern guide to English usage. New York: Atheneum.",
+      "source_chunk": 620
+    },
+    {
+      "title": "The acquisition of syntactic knowledge",
+      "author": "R. C. Berwick",
+      "context": "Berwick, R. C. 1985. The acquisition of syntactic knowledge. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 620
+    },
+    {
+      "title": "Principle-based parsing: Computation and psycholinguistics",
+      "author": "R. C. Berwick, S. P. Abney, & C. Tenny (Eds.)",
+      "context": "Berwick, R. C., Abney, S. P., & Tenny, C. (Eds.), 1991. Principle-based parsing: Computation and psycholinguistics. Dordrecht, Netherlands: Kluwer.",
+      "source_chunk": 620
+    },
+    {
+      "title": "The grammatical basis of linguistic performance",
+      "author": "R. C. Berwick & A. Weinberg",
+      "context": "Berwick, R. C., & Weinberg, A. 1984. The grammatical basis of linguistic performance. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 620
+    },
+    {
+      "title": "Cognition and the development of language",
+      "author": "J. R. Hayes (Ed.)",
+      "context": "Bever, T. G. 1970. The cognitive basis for linguistic structures. In J. R. Hayes (Ed.), Cognition and the development of language. New York: Wiley.",
+      "source_chunk": 620
+    },
+    {
+      "title": "Cognition and the development of language",
+      "author": null,
+      "context": "Bever, T. G. 1970. The cognitive basis for linguistic structures. In J. R. Hayes (Ed.), Cognition and the development of language. New York: Wiley.",
+      "source_chunk": 621
+    },
+    {
+      "title": "From reading to neurons",
+      "author": null,
+      "context": "Bever, T. G., Carrithers, C., Cowart, W., & Townsend, D. J. 1989. Language processing and familial handedness. In A. M. Galaburda (Ed.), From reading to neurons. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Roots of language",
+      "author": "D. Bickerton",
+      "context": "Bickerton, D. 1981. Roots of language. Ann Arbor, Mich.: Karoma.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Language and species",
+      "author": "D. Bickerton",
+      "context": "Bickerton, D. 1990. Language and species. Chicago: University of Chicago Press.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Proceedings of the 17th Annual Meeting of the Berkeley Linguistics Society: General Session and Parasession on the Grammar of Event Structure",
+      "author": null,
+      "context": "Bickerton, D. 1992. The pace of syntactic acquisition. In L. A. Sutton, C. Johnson, & R. Shields (Eds.), Proceedings of the 17th Annual Meeting of the Berkeley Linguistics Society: General Session and Parasession on the Grammar of Event Structure. Berkeley, Calif.: Berkeley Linguistics Society.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Metalinguistic performance and interlinguistic competence",
+      "author": "D. Birdsong",
+      "context": "Birdsong, D. 1989. Metalinguistic performance and interlinguistic competence. New York: Springer-Verlag.",
+      "source_chunk": 621
+    },
+    {
+      "title": "The linguistic shaping of thought: A study in the impact of language on thinking in China and the west",
+      "author": "A. H. Bloom",
+      "context": "Bloom, A. H. 1981. The linguistic shaping of thought: A study in the impact of language on thinking in China and the west. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Language: The loaded weapon",
+      "author": "D. Bolinger",
+      "context": "Bolinger, D. 1980. Language: The loaded weapon. New York: Longman.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Challenging Chomsky",
+      "author": "R. P. Botha",
+      "context": "Botha, R. P. 1989. Challenging Chomsky. Cambridge, Mass.: Blackwell.",
+      "source_chunk": 621
+    },
+    {
+      "title": "Language: The loaded weapon",
+      "author": "D. Bolinger",
+      "context": "Bolinger, D. 1980. Language: The loaded weapon. New York: Longman.",
+      "source_chunk": 622
+    },
+    {
+      "title": "Challenging Chomsky",
+      "author": "R. P. Botha",
+      "context": "Botha, R. P. 1989. Challenging Chomsky. Cambridge, Mass.: Blackwell.",
+      "source_chunk": 622
+    },
+    {
+      "title": "The ontogenesis of grammar: A theoretical symposium",
+      "author": "D. I. Slobin (Ed.)",
+      "context": "Braine, M. D. S. 1971. On two types of models of the internalization of grammars. In D. I. Slobin (Ed.), The ontogenesis of grammar: A theoretical symposium. New York: Academic Press.",
+      "source_chunk": 622
+    },
+    {
+      "title": "The joy of lex",
+      "author": "G. Brandreth",
+      "context": "Brandreth, G. 1980. The joy of lex. New York: Morrow.",
+      "source_chunk": 622
+    },
+    {
+      "title": "Human universals",
+      "author": "D. E. Brown",
+      "context": "Brown, D. E. 1991. Human universals. New York: McGraw-Hill.",
+      "source_chunk": 622
+    },
+    {
+      "title": "Politeness: Some universals in language usage",
+      "author": "P. Brown & S. C. Levinson",
+      "context": "Brown, P., & Levinson, S. C. 1987. Politeness: Some universals in language usage. New York: Cambridge University Press.",
+      "source_chunk": 622
+    },
+    {
+      "title": "Words and things",
+      "author": "R. Brown",
+      "context": "Brown, R. 1958. Words and things. New York: Free Press.",
+      "source_chunk": 622
+    },
+    {
+      "title": "Words and things",
+      "author": "R. Brown",
+      "context": "Brown, R. 1958. Words and things. New York: Free Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "A first language: The early stages",
+      "author": "R. Brown",
+      "context": "Brown, R. 1973. A first language: The early stages. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Curses! Broiled again! The hottest urban legends going",
+      "author": "J. H. Brunvand",
+      "context": "Brunvand, J. H. 1989. Curses! Broiled again! The hottest urban legends going. New York: Norton.",
+      "source_chunk": 623
+    },
+    {
+      "title": "The mother tongue",
+      "author": "B. Bryson",
+      "context": "Bryson, B. 1990. The mother tongue. New York: Morrow.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Animals without backbones",
+      "author": "R. Buchsbaum",
+      "context": "Buchsbaum, R. 1948. Animals without backbones (2nd ed.). Chicago: University of Chicago Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Patterns of language: Structure, variation, change",
+      "author": "R. Burling",
+      "context": "Burling, R. 1992. Patterns of language: Structure, variation, change. New York: Academic Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Morphology: A study of the relation between meaning and form",
+      "author": "J. Bybee",
+      "context": "Bybee, J. 1985. Morphology: A study of the relation between meaning and form. Philadelphia: Benjamins.",
+      "source_chunk": 623
+    },
+    {
+      "title": "The throwing madonna: Essays on the brain",
+      "author": "W. H. Calvin",
+      "context": "Calvin, W. H. 1983. The throwing madonna: Essays on the brain. New York: McGraw-Hill.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Grammatical man",
+      "author": "J. Campbell",
+      "context": "Campbell, J. 1982. Grammatical man. New York: Simon & Schuster.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Neurolinguistics and linguistic aphasiology",
+      "author": "D. Caplan",
+      "context": "Caplan, D. 1987. Neurolinguistics and linguistic aphasiology. New York: Cambridge University Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Language: Structure, processing, and disorders",
+      "author": "D. Caplan",
+      "context": "Caplan, D. 1992. Language: Structure, processing, and disorders. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Conceptual change in childhood",
+      "author": "S. Carey",
+      "context": "Carey, S. 1985. Conceptual change in childhood. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Elephants",
+      "author": "R. Carrington",
+      "context": "Carrington, R. 1958. Elephants. London: Chatto & Windus.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Language, thought, and reality: Selected writings of Benjamin Lee Whorf",
+      "author": "J. B. Carroll (Ed.)",
+      "context": "Carroll, J. B. (Ed.) 1956. Language, thought, and reality: Selected writings of Benjamin Lee Whorf. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Alice’s adventures in Wonderland and Through the looking-glass",
+      "author": "L. Carroll",
+      "context": "Carroll, L. 1871/1981. Alice’s adventures in Wonderland and Through the looking-glass. New York: Bantam Books.",
+      "source_chunk": 623
+    },
+    {
+      "title": "Alice’s adventures in Wonderland and Through the looking-glass",
+      "author": "L. Carroll",
+      "context": "Carroll, L. 1871/1981. Alice’s adventures in Wonderland and Through the looking-glass. New York: Bantam Books.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Dictionary of American regional English",
+      "author": "F. G. Cassidy",
+      "context": "Cassidy, F. G. (Ed.). 1985. Dictionary of American regional English. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Cultural transmission and evolution: A quantitative approach",
+      "author": "L. L. Cavalli-Sforza and M. W. Feldman",
+      "context": "Cavalli-Sforza, L. L., & Feldman, M. W. 1981. Cultural transmission and evolution: A quantitative approach. Princeton, N.J.: Princeton University Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Syntactic structures",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1957. Syntactic structures. The Hague: Mouton.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Aspects of the theory of syntax",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1965. Aspects of the theory of syntax. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Language and mind",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1972. Language and mind (enl. ed.). New York: Harcourt Brace Jovanovich.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Reflections on language",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1975. Reflections on language. Pantheon.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Rules and representations",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1980a. Rules and representations. New York: Columbia University Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Barriers",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1986. Barriers. Cambridge: MIT Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "Language and problems of knowledge: The Managua lectures",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1988. Language and problems of knowledge: The Managua lectures. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "The sound pattern of English",
+      "author": "N. Chomsky and M. Halle",
+      "context": "Chomsky, N., & Halle, M. 1968/1991. The sound pattern of English. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "From genesis to genocide",
+      "author": "S. Chorover",
+      "context": "Chorover, S. 1979. From genesis to genocide. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 624
+    },
+    {
+      "title": "The sound pattern of English",
+      "author": "N. Chomsky & M. Halle",
+      "context": "Chomsky, N., & Halle, M. 1968/1991. The sound pattern of English. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "From genesis to genocide",
+      "author": "S. Chorover",
+      "context": "Chorover, S. 1979. From genesis to genocide. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The lexicon in acquisition",
+      "author": "E. V. Clark",
+      "context": "Clark, E. V. 1993. The lexicon in acquisition. New York: Cambridge University Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "Psychology and language",
+      "author": "H. H. Clark & E. V. Clark",
+      "context": "Clark, H. H., & Clark, E. V. 1977. Psychology and language. New York: Harcourt Brace Jovanovich.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The horrors of the German language",
+      "author": "S. L. Clemens",
+      "context": "Clemens, S. L. 1910. The horrors of the German language. In Mark Twain’s speeches. New York: Harper.",
+      "source_chunk": 625
+    },
+    {
+      "title": "Perception and production of fluent speech",
+      "author": "R. A. Cole (Ed.)",
+      "context": "Cole, R. A., & Jakimik, J. 1980. A model of speech perception. In R. A. Cole (Ed.), Perception and production of fluent speech. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 625
+    },
+    {
+      "title": "Squad helps dog bite victim",
+      "author": "Columbia Journalism Review (Ed.)",
+      "context": "Columbia Journalism Review. (Ed.) 1980. Squad helps dog bite victim. New York: Doubleday.",
+      "source_chunk": 625
+    },
+    {
+      "title": "Transcripts of eight recorded presidential conversations",
+      "author": "Committee on the Judiciary, United States House of Representatives, 93rd Congress",
+      "context": "Committee on the Judiciary, United States House of Representatives, 93rd Congress. 1974. Transcripts of eight recorded presidential conversations. Serial No. 34. Washington, D.C.: U.S. Government Printing Office.",
+      "source_chunk": 625
+    },
+    {
+      "title": "Language universals and linguistic typology",
+      "author": "B. Comrie",
+      "context": "Comrie, B. 1981. Language universals and linguistic typology. Chicago: University of Chicago Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The world’s major languages",
+      "author": "B. Comrie",
+      "context": "Comrie, B. 1990. The world’s major languages. New York: Oxford University Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "First contact: New Guinea highlanders encounter the outside world",
+      "author": "B. Connolly & R. Anderson",
+      "context": "Connolly, B., & Anderson, R. 1987. First contact: New Guinea highlanders encounter the outside world. New York: Viking Penguin.",
+      "source_chunk": 625
+    },
+    {
+      "title": "Papers from the parasession on functionalism",
+      "author": "R. E. Grossman, L. J. San, & T. J Vance (Eds.)",
+      "context": "Cooper, W. E., & Ross, J. R. 1975. World order. In R. E. Grossman, L. J. San, & T. J Vance (Eds.), Papers from the parasession on functionalism. Chicago: Chicago Linguistics Society.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The lopsided ape",
+      "author": "M. Corballis",
+      "context": "Corballis, M. 1991. The lopsided ape. New York: Oxford University Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The left-hander syndrome: The causes and consequences of left-handedness",
+      "author": "S. Coren",
+      "context": "Coren, S. 1992. The left-hander syndrome: The causes and consequences of left-handedness. New York: Free Press.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The syntax-there-but-not-there paradox: A linguistic account",
+      "author": "T. L. Cornell, V. A. Fromkin, & G. Mauner",
+      "context": "Cornell, T. L., Fromkin, V. A., & Mauner, G. 1993. The syntax-there-but-not-there paradox: A linguistic account. Current Directions in Psychological Science, 2.",
+      "source_chunk": 625
+    },
+    {
+      "title": "The latest on the best: Essays on evolution and optimality",
+      "author": null,
+      "context": "Cosmides, L. & Tooby, J. 1987. From evolution to behavior: Evolutionary psychology as the missing link. In J. Dupré (Ed.), The latest on the best: Essays on evolution and optimality. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 626
+    },
+    {
+      "title": "Cognitive adaptations for social exchange",
+      "author": null,
+      "context": "Cosmides, L., & Tooby, J. 1992. Cognitive adaptations for social exchange. In Barkow, Cosmides, & Tooby, 1992.",
+      "source_chunk": 626
+    },
+    {
+      "title": "Language and thought in normal and handicapped children",
+      "author": null,
+      "context": "Cromer, R. F. 1991. The cognition hypothesis of language acquisition? In R. F. Cromer, Language and thought in normal and handicapped children. Cambridge, Mass.: Blackwell.",
+      "source_chunk": 626
+    },
+    {
+      "title": "The ant and the peacock",
+      "author": "H. Cronin",
+      "context": "Cronin, H. 1992. The ant and the peacock. New York: Cambridge University Press.",
+      "source_chunk": 626
+    },
+    {
+      "title": "The Cambridge encyclopedia of language",
+      "author": "D. Crystal",
+      "context": "Crystal, D. 1987. The Cambridge encyclopedia of language. New York: Cambridge University Press.",
+      "source_chunk": 626
+    },
+    {
+      "title": "Interaction in human development",
+      "author": null,
+      "context": "Curtiss, S. 1989. The independence and task-specificity of language. In A. Bornstein & J. Bruner (Eds.), Interaction in human development. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 626
+    },
+    {
+      "title": "Homicide",
+      "author": "M. Daly & M. Wilson",
+      "context": "Daly, M., & Wilson, M. 1988. Homicide. Hawthorne, N.Y.: Aldine de Gruyter.",
+      "source_chunk": 626
+    },
+    {
+      "title": "On the origin of species",
+      "author": "C. R. Darwin",
+      "context": "Darwin, C. R. 1859/1964. On the origin of species. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 626
+    },
+    {
+      "title": "The expression of emotion in man and animals",
+      "author": "C. R. Darwin",
+      "context": "Darwin, C. R. 1872. The expression of emotion in man and animals. London: Murray.",
+      "source_chunk": 626
+    },
+    {
+      "title": "The descent of man and selection in relation to sex",
+      "author": "C. R. Darwin",
+      "context": "Darwin, C. R. 1874. The descent of man and selection in relation to sex (2nd ed.). New York: Hurst & Co.",
+      "source_chunk": 626
+    },
+    {
+      "title": "The blind watchmaker",
+      "author": "R. Dawkins",
+      "context": "Dawkins, R. 1986. The blind watchmaker. New York: Norton.",
+      "source_chunk": 626
+    },
+    {
+      "title": "Intelligence and evolutionary biology",
+      "author": null,
+      "context": "Deacon, T. W. 1988. Evolution of human language circuits. In H. Jerison & I. Jerison (Eds.), Intelligence and evolutionary biology. New York: Springer-Verlag.",
+      "source_chunk": 626
+    },
+    {
+      "title": "Intelligence and evolutionary biology",
+      "author": null,
+      "context": "Deacon, T. W. 1988. Evolution of human language circuits. In H. Jerison & I. Jerison (Eds.), Intelligence and evolutionary biology. New York: Springer-Verlag.",
+      "source_chunk": 627
+    },
+    {
+      "title": "In search of human nature: The decline and revival of Darwinism in American social thought",
+      "author": "C. N. Degler",
+      "context": "Degler, C. N. 1991. In search of human nature: The decline and revival of Darwinism in American social thought. New York: Oxford University Press.",
+      "source_chunk": 627
+    },
+    {
+      "title": "The speech chain: The physics and biology of spoken language",
+      "author": "P. B. Denes & E. N. Pinson",
+      "context": "Denes, P. B., & Pinson, E. N. 1973. The speech chain: The physics and biology of spoken language. Garden City, N.Y.: Anchor/Doubleday.",
+      "source_chunk": 627
+    },
+    {
+      "title": "Language files",
+      "author": "Department of Linguistics, Ohio State University",
+      "context": "Department of Linguistics, Ohio State University. 1991. Language files (5th ed.). Columbus: Ohio State University.",
+      "source_chunk": 627
+    },
+    {
+      "title": "On the definition of word",
+      "author": "A. M. DiSciullo & E. Williams",
+      "context": "DiSciullo, A. M., & Williams, E. 1987. On the definition of word. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 627
+    },
+    {
+      "title": "Disturbing the universe",
+      "author": "F. Dyson",
+      "context": "Dyson, F. 1979. Disturbing the universe. New York: Harper.",
+      "source_chunk": 627
+    },
+    {
+      "title": "Bushisms",
+      "author": "The Editors of The New Republic",
+      "context": "The Editors of The New Republic. 1992. Bushisms. New York: Workman.",
+      "source_chunk": 627
+    },
+    {
+      "title": "A festschrift for Sol Saporta",
+      "author": null,
+      "context": "Emonds, J. 1986. Grammatically deviant prestige constructions. In A festschrift for Sol Saporta. Seattle: Noit Amrofer.",
+      "source_chunk": 627
+    },
+    {
+      "title": "An almanac of words at play",
+      "author": "W. R. Espy",
+      "context": "Espy, W. R. 1975. An almanac of words at play. New York: Clarkson Potter.",
+      "source_chunk": 628
+    },
+    {
+      "title": "The word’s gotten out",
+      "author": "W. R. Espy",
+      "context": "Espy, W. R. 1989. The word’s gotten out. New York: Clarkson Potter.",
+      "source_chunk": 628
+    },
+    {
+      "title": "Visual agnosia",
+      "author": "M. J. Farah",
+      "context": "Farah, M. J. 1990. Visual agnosia. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 628
+    },
+    {
+      "title": "Cognitive development",
+      "author": "J. H. Flavell, P. H. Miller, S. A. Miller",
+      "context": "Flavell, J. H., Miller, P. H., & Miller, S. A. 1993. Cognitive development (3rd ed.). Englewood Cliffs, N.J.: Prentice Hall.",
+      "source_chunk": 628
+    },
+    {
+      "title": "The language of thought",
+      "author": "J. A. Fodor",
+      "context": "Fodor, J. A. 1975. The language of thought. New York: Crowell.",
+      "source_chunk": 628
+    },
+    {
+      "title": "The modularity of mind",
+      "author": "J. A. Fodor",
+      "context": "Fodor, J. A. 1983. The modularity of mind. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 628
+    },
+    {
+      "title": "A competence-based theory of syntactic closure",
+      "author": "Ford, M., Bresnan, J., & Kaplan, R. M.",
+      "context": "Ford, M., Bresnan, J., & Kaplan, R. M. 1982. A competence-based theory of syntactic closure. In Bresnan, 1982.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Against lexical generation of syntax",
+      "author": "Frazier, L.",
+      "context": "Frazier, L. 1989. Against lexical generation of syntax. In Marslen-Wilson, 1989.",
+      "source_chunk": 629
+    },
+    {
+      "title": "The sausage machine. A new two-stage parsing model",
+      "author": "Frazier, L., & Fodor, J. D.",
+      "context": "Frazier, L., & Fodor, J. D. 1978. The sausage machine. A new two-stage parsing model. Cognition, 6, 291–328.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Common sense and the computer",
+      "author": "Freedman, D. H.",
+      "context": "Freedman, D. H. 1990. Common sense and the computer. Discover, August, 65–71.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Margaret Mead and Samoa: The making and unmaking of an anthropological myth",
+      "author": "Freeman, D.",
+      "context": "Freeman, D. 1983. Margaret Mead and Samoa: The making and unmaking of an anthropological myth. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Foundations of generative syntax",
+      "author": "Friedin, R.",
+      "context": "Friedin, R. 1992. Foundations of generative syntax. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Primate brain evolution",
+      "author": "Armstrong, E., & Falk, D. (Eds.)",
+      "context": "Galaburda, A.M., & Pandya, D. N. 1982. Role of architectonics and connections in the study of primate brain evolution. In E. Armstrong & D. Falk (Eds.), Primate brain evolution. New York: Plenum.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Neural and cognitive mechanisms underlying speech, language, and reading",
+      "author": "Tallal, P. (Ed.)",
+      "context": "Gallen, C. 1994. Neuromagnetic assessment of human cortical function and dysfunction: Magnetic source imaging. In P. Tallal (Ed.), Neural and cognitive mechanisms underlying speech, language, and reading. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "The organization of learning",
+      "author": "Gallistel, C. R.",
+      "context": "Gallistel, C. R. 1990. The organization of learning. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Aminal cognition",
+      "author": "Gallistel, C. R. (Ed.)",
+      "context": "Gallistel, C. R. (Ed.) 1992. Aminal cognition. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Minnesota symposium on child psychology, Vol. 8",
+      "author": "Pick, A. (Ed.)",
+      "context": "Gardner, B. T., & Gardner, R. A. 1974. Comparing the early utterances of child and chimpanzee. In A. Pick (Ed.), Minnesota symposium on child psychology, Vol. 8. Minneapolis: University of Minnesota Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "The shattered mind",
+      "author": "Gardner, H.",
+      "context": "Gardner, H. 1974. The shattered mind. New York: Vintage.",
+      "source_chunk": 629
+    },
+    {
+      "title": "The mind’s new science: A history of the cognitive revolution",
+      "author": "Gardner, H.",
+      "context": "Gardner, H. 1985. The mind’s new science: A history of the cognitive revolution. New York: Basic Books.",
+      "source_chunk": 629
+    },
+    {
+      "title": "Modularity in knowledge representation and natural-language understanding",
+      "author": "Garfield, J. (Ed.)",
+      "context": "Garfield, J. (Ed.) 1987. Modularity in knowledge representation and natural-language understanding. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 629
+    },
+    {
+      "title": "The integrated mind",
+      "author": "M. S. Gazzaniga",
+      "context": "Gazzaniga, M. S. 1978. The integrated mind. New York: Plenum.",
+      "source_chunk": 630
+    },
+    {
+      "title": "Nature’s mind",
+      "author": "M. S. Gazzaniga",
+      "context": "Gazzaniga, M. S. 1992. Nature’s mind. New York: Basic Books.",
+      "source_chunk": 630
+    },
+    {
+      "title": "On beyond zebra",
+      "author": "T. S. Geisel",
+      "context": "Geisel, T. S. 1955. On beyond zebra, by Dr. Seuss. New York: Random House.",
+      "source_chunk": 630
+    },
+    {
+      "title": "Cerebral lateralization: Biological mechanisms, associations, and pathology",
+      "author": "N. Geschwind & A. Galaburda",
+      "context": "Geschwind, N., & Galaburda, A. 1987. Cerebral lateralization: Biological mechanisms, associations, and pathology. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 630
+    },
+    {
+      "title": "A computational theory of human linguistic processing: Memory limitations and processing breakdown",
+      "author": "E. Gibson",
+      "context": "Gibson, E. In press. A computational theory of human linguistic processing: Memory limitations and processing breakdown. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 630
+    },
+    {
+      "title": "Universals of human language",
+      "author": "J. H. Greenberg, C. A. Ferguson, E. A. Moravcsik (Eds.)",
+      "context": "Greenberg, J. H., Ferguson, C. A., & Moravcsik, E. A. (Eds.) 1978. Universals of human language (4 vols.). Stanford, Calif.: Stanford University Press.",
+      "source_chunk": 632
+    },
+    {
+      "title": "Argument structure",
+      "author": "J. Grimshaw",
+      "context": "Grimshaw, J. 1990. Argument structure. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 632
+    },
+    {
+      "title": "Life with two languages: An introduction to bilingualism",
+      "author": "F. Grosjean",
+      "context": "Grosjean, F., 1982. Life with two languages: An introduction to bilingualism. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 632
+    },
+    {
+      "title": "Mirror of language: The debate on bilingualism",
+      "author": "K. Hakuta",
+      "context": "Hakuta, K. 1986. Mirror of language: The debate on bilingualism. New York: Basic Books.",
+      "source_chunk": 632
+    },
+    {
+      "title": "On Noam Chomsky: Critical essays",
+      "author": "G. Harman (Ed.)",
+      "context": "Harman, G. (Ed.) 1974. On Noam Chomsky: Critical essays. New York: Doubleday.",
+      "source_chunk": 632
+    },
+    {
+      "title": "The linguistics wars",
+      "author": "R. A. Harris",
+      "context": "Harris, R. A. 1993. The linguistics wars. New York: Oxford University Press.",
+      "source_chunk": 632
+    },
+    {
+      "title": "The linguistics wars",
+      "author": "R. A. Harris",
+      "context": "Harris, R. A. 1993. The linguistics wars. New York: Oxford University Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Mind design",
+      "author": "J. Haugeland (Ed.)",
+      "context": "Haugeland, J. (Ed.) 1981. Mind design. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Explaining language universals",
+      "author": "J. Hawkins (Ed.)",
+      "context": "Hawkins, J. (Ed.) 1988. Explaining language universals. Basil Blackwell.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Language in thought and action",
+      "author": "S. I. Hayakawa",
+      "context": "Hayakawa, S. I. 1964. Language in thought and action (2nd ed.). New York: Harcourt Brace.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Ways with words: Language, life and work in communities and classrooms",
+      "author": "S. B. Heath",
+      "context": "Heath, S. B. 1983. Ways with words: Language, life and work in communities and classrooms. New York: Cambridge University Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Domain specificity in cognition and culture",
+      "author": "L. A. Hirschfeld & S. A. Gelman (Eds.)",
+      "context": "Hirschfeld, L. A., & Gelman, S. A. (Eds.) In press. Domain specificity in cognition and culture. New York: Cambridge University Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Language comprehension: A new look at some old themes",
+      "author": "K. Hirsh-Pasek & R. M. Golinkoff",
+      "context": "Hirsh-Pasek, K., & Golinkoff, R. M. 1991. Language comprehension: A new look at some old themes. In Krasnegor et al., 1991.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Metamagical themas",
+      "author": "D. R. Hofstadter",
+      "context": "Hofstadter, D. R. 1985. Metamagical themas. New York: Basic Books.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Pidgins and creoles",
+      "author": "J. Holm",
+      "context": "Holm, J. 1988. Pidgins and creoles (2 vols.). New York: Cambridge University Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Beginning Cherokee",
+      "author": "R. B. Holmes & B. S. Smith",
+      "context": "Holmes, R. B., & Smith, B. S. 1977. Beginning Cherokee (2nd ed.). Norman, Okla.: University of Oklahoma Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Eye, brain, and vision",
+      "author": "D. Hubel",
+      "context": "Hubel, D. 1988. Eye, brain, and vision. San Francisco: Freeman.",
+      "source_chunk": 633
+    },
+    {
+      "title": "Linguistic variability and intellectual development",
+      "author": "W. von Humboldt",
+      "context": "Humboldt, W. von. 1836/1972. Linguistic variability and intellectual development (G. C. Buck & F. Raven, Trans.). Philadelphia: University of Pennsylvania Press.",
+      "source_chunk": 633
+    },
+    {
+      "title": "First language acquisition: Method, description, and explanation",
+      "author": "D. Ingram",
+      "context": "Ingram, D. 1989. First language acquisition: Method, description, and explanation. New York: Cambridge University Press.",
+      "source_chunk": 634
+    },
+    {
+      "title": "X-bar syntax: A study of phrase structure",
+      "author": "R. S. Jackendoff",
+      "context": "Jackendoff, R. S. 1977. X-bar syntax: A study of phrase structure. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 634
+    },
+    {
+      "title": "Consciousness and the computational mind",
+      "author": "R. S. Jackendoff",
+      "context": "Jackendoff, R. S. 1987. Consciousness and the computational mind. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 634
+    },
+    {
+      "title": "Languages of the mind",
+      "author": "R. S. Jackendoff",
+      "context": "Jackendoff, R. S. 1992. Languages of the mind. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 634
+    },
+    {
+      "title": "Psychology: Briefer course",
+      "author": "W. James",
+      "context": "James, W. 1892/1920. Psychology: Briefer course. New York: Henry Holt & Company.",
+      "source_chunk": 634
+    },
+    {
+      "title": "Growth and structure of the English language",
+      "author": "O. Jespersen",
+      "context": "Jespersen, O. 1938/1982. Growth and structure of the English language. Chicago: University of Chicago Press.",
+      "source_chunk": 634
+    },
+    {
+      "title": "Samuel Johnson’s Dictionary: A modern selection",
+      "author": null,
+      "context": "Johnson, S. 1755. Preface to the Dictionary. Reprinted in E. L. McAdam, Jr., and G. Milne (Eds.), 1964, Samuel Johnson’s Dictionary: A modern selection. New York: Pantheon.",
+      "source_chunk": 634
+    },
+    {
+      "title": "Readings in linguistics: The development of descriptive linguistics in America since 1925",
+      "author": "M. Joos (Ed.)",
+      "context": "Joos, M. (Ed.) 1957. Readings in linguistics: The development of descriptive linguistics in America since 1925. Washington, D.C.: American Council of Learned Societies.",
+      "source_chunk": 634
+    },
+    {
+      "title": "The Chomskyan turn",
+      "author": "A. Kasher (Ed.)",
+      "context": "Kasher, A. (Ed.) 1991. The Chomskyan turn. Cambridge, Mass.: Blackwell.",
+      "source_chunk": 634
+    },
+    {
+      "title": "The languages of the world",
+      "author": "K. Katzner",
+      "context": "Katzner, K. 1977. The languages of the world. New York: Routledge & Kegan Paul.",
+      "source_chunk": 634
+    },
+    {
+      "title": "The Chomskyan turn",
+      "author": "A. Kasher",
+      "context": "Kasher, A. (Ed.) 1991. The Chomskyan turn. Cambridge, Mass.: Blackwell.",
+      "source_chunk": 635
+    },
+    {
+      "title": "The languages of the world",
+      "author": "K. Katzner",
+      "context": "Katzner, K. 1977. The languages of the world. New York: Routledge & Kegan Paul.",
+      "source_chunk": 635
+    },
+    {
+      "title": "Phonology: A cognitive view",
+      "author": "J. Kaye",
+      "context": "Kaye, J. 1989. Phonology: A cognitive view. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 635
+    },
+    {
+      "title": "Concepts, kinds, and conceptual development",
+      "author": "F. Keil",
+      "context": "Keil, F. 1989. Concepts, kinds, and conceptual development. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 635
+    },
+    {
+      "title": "Generative phonology",
+      "author": "M. Kenstowicz",
+      "context": "Kenstowicz, M., & Kisseberth, C. 1979. Generative phonology. New York: Academic Press.",
+      "source_chunk": 635
+    },
+    {
+      "title": "Vaulting ambition: Sociobiology and the quest for human nature",
+      "author": "Kitcher, P.",
+      "context": "Kitcher, P. 1985. Vaulting ambition: Sociobiology and the quest for human nature. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 636
+    },
+    {
+      "title": "The signs of language",
+      "author": "Klima, E., & Bellugi, U.",
+      "context": "Klima, E., & Bellugi, U. 1979. The signs of language. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 636
+    },
+    {
+      "title": "Ghosts in the mind’s machine: Creating and using images in the brain",
+      "author": "Kosslyn, S. M.",
+      "context": "Kosslyn, S. M. 1983. Ghosts in the mind’s machine: Creating and using images in the brain. New York: Norton.",
+      "source_chunk": 636
+    },
+    {
+      "title": "Biological and behavioral determinants of language development",
+      "author": null,
+      "context": "Krasnegor, N. A., Rumbaugh, D. M., Schiefelbusch, R. L., & Studdert-Kennedy, M. (Eds.) 1991. Biological and behavioral determinants of language development. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 636
+    },
+    {
+      "title": "Science and sanity: An introduction to non-Aristotelian systems and General Semantics",
+      "author": "Korzybski, A.",
+      "context": "Korzybski, A. 1933. Science and sanity: An introduction to non-Aristotelian systems and General Semantics. Lancaster, Penn.: International Non-Aristotelian Library.",
+      "source_chunk": 636
+    },
+    {
+      "title": "The tangled wing: Biological constraints on the human spirit",
+      "author": "Konner, M.",
+      "context": "Konner, M. 1982. The tangled wing: Biological constraints on the human spirit. Harper.",
+      "source_chunk": 636
+    },
+    {
+      "title": "Women, fire, and dangerous things",
+      "author": "G. Lakoff",
+      "context": "Lakoff, G. 1987. Women, fire, and dangerous things. Chicago: University of Chicago Press.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Metaphors we live by",
+      "author": "G. Lakoff & M. Johnson",
+      "context": "Lakoff, G., & Johnson, M. 1980. Metaphors we live by. Chicago: University of Chicago Press.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Talking power: The politics of language in our lives",
+      "author": "R. Lakoff",
+      "context": "Lakoff, R. 1990. Talking power: The politics of language in our lives. New York: Basic Books.",
+      "source_chunk": 637
+    },
+    {
+      "title": "The field guide to early man",
+      "author": "D. Lambert & The Diagram Group",
+      "context": "Lambert, D., & The Diagram Group. 1987. The field guide to early man. New York: Facts on File Publications.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Anguished English",
+      "author": "R. Lederer",
+      "context": "Lederer, R. 1987. Anguished English. Charleston: Wyrick.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Crazy English",
+      "author": "R. Lederer",
+      "context": "Lederer, R. 1990. Crazy English. New York: Pocket Books.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Principles of pragmatics",
+      "author": "G. N. Leech",
+      "context": "Leech, G. N. 1983. Principles of pragmatics. London: Longman.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Building large knowledge-based systems",
+      "author": "D. B. Lenat & D. V. Guha",
+      "context": "Lenat, D. B., & Guha, D. V. 1990. Building large knowledge-based systems. Reading, Mass.: Addison-Wesley.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Biological foundations of language",
+      "author": "E. H. Lenneberg",
+      "context": "Lenneberg, E. H. 1967. Biological foundations of language. New York: Wiley.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Pragmatics",
+      "author": "S. C. Levinson",
+      "context": "Levinson, S. C. 1983. Pragmatics. New York: Cambridge University Press.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Human diversity",
+      "author": "R. C. Lewontin",
+      "context": "Lewontin, R. C. 1982. Human diversity. San Francisco: Scientific American.",
+      "source_chunk": 637
+    },
+    {
+      "title": "Not in our genes",
+      "author": "R. C. Lewontin, S. Rose, & L. Kamin",
+      "context": "Lewontin, R. C., Rose, S., & Kamin, L. 1984. Not in our genes. New York: Pantheon.",
+      "source_chunk": 637
+    },
+    {
+      "title": "The biology and evolution of language",
+      "author": "P. Lieberman",
+      "context": "Lieberman, P. 1984. The biology and evolution of language. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 637
+    },
+    {
+      "title": "The biology and evolution of language",
+      "author": "P. Lieberman",
+      "context": "Lieberman, P. 1984. The biology and evolution of language. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 638
+    },
+    {
+      "title": "Not invented here",
+      "author": "P. Lieberman",
+      "context": "Lieberman, P. 1990. Not invented here. In Pinker & Bloom, 1990.",
+      "source_chunk": 638
+    },
+    {
+      "title": "Cognitive development and the acquisition of language",
+      "author": null,
+      "context": "Limber, J. 1973. The genesis of complex sentences. In T. E. Moore (Ed.), Cognitive development and the acquisition of language. New York: Academic Press.",
+      "source_chunk": 638
+    },
+    {
+      "title": "The alphabet effect",
+      "author": "R. K. Logan",
+      "context": "Logan, R. K. 1986. The alphabet effect. New York: St. Martin’s Press.",
+      "source_chunk": 638
+    },
+    {
+      "title": "Genetic aspects of speech and language disorders",
+      "author": null,
+      "context": "Ludlow, C. L., & Cooper, J. A. (Eds.) 1983. Genetic aspects of speech and language disorders. New York: Academic Press.",
+      "source_chunk": 638
+    },
+    {
+      "title": "The CHILDES Project: Tools for Analyzing Talk",
+      "author": "B. MacWhinney",
+      "context": "MacWhinney, B. 1991. The CHILDES Project: Tools for Analyzing Talk. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Hopí time: A linguistic analysis of temporal concepts in the Hopí language",
+      "author": "E. Malotki",
+      "context": "Malotki, E. 1983. Hopi time: A linguistic analysis of temporal concepts in the Hopi language. Berlin: Mouton.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Categorization and naming in children: Problems of induction",
+      "author": "E. Markman",
+      "context": "Markman, E. 1989. Categorization and naming in children: Problems of induction. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Vision",
+      "author": "D. Marr",
+      "context": "Marr, D. 1982. Vision. San Francisco: Freeman.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Lexical representation and process",
+      "author": "W. Marslen-Wilson (Ed.)",
+      "context": "Marslen-Wilson, W. (Ed.) 1989. Lexical representation and process. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Quaternary extinctions",
+      "author": "P. Martin & R. Klein",
+      "context": "Martin, P., & Klein, R. 1984. Quaternary extinctions. Tucson: University of Arizona Press.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Modularity and the motor theory of speech perception",
+      "author": "I. G. Mattingly & M. Studdert-Kennedy (Eds.)",
+      "context": "Mattingly, I. G., & Studdert-Kennedy, M. (Eds.) 1991. Modularity and the motor theory of speech perception. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Conceptual issues in evolutionary biology",
+      "author": "E. Sober (Ed.)",
+      "context": "Maynard Smith, J. 1984. Optimization theory in evolution. In E. Sober (Ed.), Conceptual issues in evolutionary biology. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 639
+    },
+    {
+      "title": "Conceptual issues in evolutionary biology",
+      "author": "E. Sober (Ed.)",
+      "context": "Maynard Smith, J. 1984. Optimization theory in evolution. In E. Sober (Ed.), Conceptual issues in evolutionary biology. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 640
+    },
+    {
+      "title": "The problems of biology",
+      "author": "J. Maynard Smith",
+      "context": "Maynard Smith, J. 1986. The problems of biology. Oxford: Oxford University Press.",
+      "source_chunk": 640
+    },
+    {
+      "title": "Games, sex, and evolution",
+      "author": "J. Maynard Smith",
+      "context": "Maynard Smith, J. 1988. Games, sex, and evolution. New York: Harvester Wheatsheaf.",
+      "source_chunk": 640
+    },
+    {
+      "title": "The growth of biological thought",
+      "author": "E. Mayr",
+      "context": "Mayr, E. 1982. The growth of biological thought. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 640
+    },
+    {
+      "title": "Parallel distributed processing: Explorations in the microstructure of cognition, Vol. 2: Psychological and biological models",
+      "author": "J. L. McClelland, D. E. Rumelhart, & The PDP Research Group",
+      "context": "McClelland, J. L., Rumelhart, D. E., & The PDP Research Group. 1986. Parallel distributed processing: Explorations in the microstructure of cognition, Vol. 2: Psychological and biological models. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 640
+    },
+    {
+      "title": "The story of English",
+      "author": "R. McCrum, W. Cran, & R. MacNeil",
+      "context": "McCrum, R., Cran, W., & MacNeil, R. 1986. The story of English. New York: Viking.",
+      "source_chunk": 640
+    },
+    {
+      "title": "Sex and temperament in three primitive societies",
+      "author": "M. Mead",
+      "context": "Mead, M. 1935. Sex and temperament in three primitive societies. New York: Morrow.",
+      "source_chunk": 640
+    },
+    {
+      "title": "The uniqueness of the individual",
+      "author": "P. B. Medawar",
+      "context": "Medawar, P. B. 1957. An unsolved problem in biology. In P. B. Medawar, The uniqueness of the individual. London: Methuen.",
+      "source_chunk": 640
+    },
+    {
+      "title": "The American language",
+      "author": "H. Mencken",
+      "context": "Mencken, H. 1936. The American language. New York: Knopf.",
+      "source_chunk": 640
+    },
+    {
+      "title": "Lolita",
+      "author": "V. Nabokov",
+      "context": "Nabokov, V. 1958. Lolita. New York: Putnam.",
+      "source_chunk": 642
+    },
+    {
+      "title": "The other side of silence",
+      "author": "A. Neisser",
+      "context": "Neisser, A. 1983. The other side of silence. New York: Knopf.",
+      "source_chunk": 642
+    },
+    {
+      "title": "The White House Transcripts",
+      "author": "New York Times Staff",
+      "context": "New York Times Staff. 1974. The White House Transcripts. New York: Bantam Books.",
+      "source_chunk": 642
+    },
+    {
+      "title": "Explorations in cognition",
+      "author": "D. Norman & D. E. Rumelhart (Eds.)",
+      "context": "Norman, D., & Rumelhart, D. E. (Eds.) 1975. Explorations in cognition. San Francisco: Freeman.",
+      "source_chunk": 642
+    },
+    {
+      "title": "Systems that learn",
+      "author": "D. N. Osherson, M. Stob, and S. Weinstein",
+      "context": "Osherson, D. N., Stob, M., and Weinstein, S. 1985. Systems that learn. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 642
+    },
+    {
+      "title": "Language: An invitation to cognitive science, Vol. 1",
+      "author": "D. N. Osherson & H. Lasnik (Eds.)",
+      "context": "Osherson, D. N., & Lasnik, H. (Eds.) 1990. Language: An invitation to cognitive science, Vol. 1. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 642
+    },
+    {
+      "title": "Language: An invitation to cognitive science, Vol. 1",
+      "author": "Osherson, D. N., & Lasnik, H. (Eds.)",
+      "context": "Osherson, D. N., & Lasnik, H. (Eds.) 1990. Language: An invitation to cognitive science, Vol. 1. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 643
+    },
+    {
+      "title": "Visual cognition and action: An invitation to cognitive science, Vol. 2",
+      "author": "Osherson, D. N., Kosslyn, S. M., & Hollerbach, J. M. (Eds.).",
+      "context": "Osherson, D. N., Kosslyn, S. M., & Hollerbach, J. M. (Eds.). 1990. Visual cognition and action: An invitation to cognitive science, Vol. 2. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 643
+    },
+    {
+      "title": "Thinking: An invitation to cognitive science, Vol. 3",
+      "author": "Osherson, D. N., & Smith, E. E. (Eds.)",
+      "context": "Osherson, D. N., & Smith, E. E. (Eds.), 1990. Thinking: An invitation to cognitive science, Vol. 3. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 643
+    },
+    {
+      "title": "The units of language acquisition",
+      "author": "Peters, A. M.",
+      "context": "Peters, A. M. 1983. The units of language acquisition. New York: Cambridge University Press.",
+      "source_chunk": 643
+    },
+    {
+      "title": "Language and learning: The debate between Jean Piaget and Noam Chomsky",
+      "author": "Piattelli-Palmarini, M. (Ed.)",
+      "context": "Piattelli-Palmarini, M. (Ed.) 1980. Language and learning: The debate between Jean Piaget and Noam Chomsky. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 643
+    },
+    {
+      "title": "Language learnability and language development",
+      "author": "Pinker, S.",
+      "context": "Pinker, S. 1984. Language learnability and language development. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 643
+    },
+    {
+      "title": "Formal models of language learning",
+      "author": "Steven Pinker",
+      "context": "Pinker, S. 1979. Formal models of language learning. Cognition, 7, 217–283.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Language learnability and language development",
+      "author": "Steven Pinker",
+      "context": "Pinker, S. 1984. Language learnability and language development. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Visual cognition",
+      "author": "Steven Pinker (Ed.)",
+      "context": "Pinker, S. (Ed.) 1985. Visual cognition. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Mechanisms of language acquisition",
+      "author": "B. MacWhinney (Ed.)",
+      "context": "Pinker, S. 1987. The bootstrapping problem in language acquisition. In B. MacWhinney (Ed.), Mechanisms of language acquisition. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Learnability and cognition: The acquisition of argument structure",
+      "author": "Steven Pinker",
+      "context": "Pinker, S. 1989. Learnability and cognition: The acquisition of argument structure. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Language acquisition",
+      "author": "Osherson & Lasnik",
+      "context": "Pinker, S. 1990. Language acquisition. In Osherson & Lasnik, 1990.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Connections and symbols",
+      "author": "Steven Pinker and J. Mehler (Eds.)",
+      "context": "Pinker, S., & Mehler, J. (Eds.) 1988. Connections and symbols. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 644
+    },
+    {
+      "title": "The bootstrapping problem in language acquisition",
+      "author": "Steven Pinker",
+      "context": "Pinker, S. 1987. The bootstrapping problem in language acquisition. In B. MacWhinney (Ed.), Mechanisms of language acquisition. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Origins of the human brain",
+      "author": "J.-P. Changeux (Ed.)",
+      "context": "Pinker, S. In press. Facts about human language relevant to its evolution. In J.-P. Changeux (Ed.), Origins of the human brain. New York: Oxford University Press.",
+      "source_chunk": 644
+    },
+    {
+      "title": "Language and Species",
+      "author": "D. Bickerton",
+      "context": "Pinker, S. 1992. Review of Bickerton’s “Language and Species.” Language, 68, 375–382.",
+      "source_chunk": 644
+    },
+    {
+      "title": "What the hands reveal about the brain",
+      "author": "Poizner, H., Klima, E. S., & Bellugi, U.",
+      "context": "Poizner, H., Klima, E. S., & Bellugi, U. 1990. What the hands reveal about the brain. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "Foundations of cognitive science",
+      "author": "Posner, M. I. (Ed.)",
+      "context": "Posner, M. I. (Ed.) 1989. Foundations of cognitive science. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "The great Eskimo vocabulary hoax and other irreverent essays on the study of language",
+      "author": "Pullum, G. K.",
+      "context": "Pullum, G. K. 1991. The great Eskimo vocabulary hoax and other irreverent essays on the study of language. Chicago: University of Chicago Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "The philosophy of language",
+      "author": "J. Searle (Ed.)",
+      "context": "Putnam, H. 1971. The “innateness hypothesis” and explanatory models in linguistics. In J. Searle (Ed.), The philosophy of language. New York: Oxford University Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "The origins and development of the English language",
+      "author": "Pyles, T., & Algeo, J.",
+      "context": "Pyles, T., & Algeo, J. 1982. The origins and development of the English language (3rd ed.). New York: Harcourt Brace Jovanovich.",
+      "source_chunk": 645
+    },
+    {
+      "title": "Word and object",
+      "author": "Quine, W. V. O.",
+      "context": "Quine, W. V. O. 1960. Word and object. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "Ontological relativity and other essays",
+      "author": "Quine, W. V. O.",
+      "context": "Quine, W. V. O. 1969. Natural kinds. In Ontological relativity and other essays. New York: Columbia University Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "Quiddities: An intermittently philosophical dictionary",
+      "author": "Quine, W. V. O.",
+      "context": "Quine, W. V. O. 1987. Quiddities: An intermittently philosophical dictionary. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "A comprehensive grammar of the English language",
+      "author": "Quirk, R., Greenbaum, S., Leech, G., & Svartvik, J.",
+      "context": "Quirk, R., Greenbaum, S., Leech, G., & Svartvik, J. 1985. A comprehensive grammar of the English language. New York: Longman.",
+      "source_chunk": 645
+    },
+    {
+      "title": "Transformational syntax: A first course",
+      "author": "Radford, A.",
+      "context": "Radford, A. 1988. Transformational syntax: A first course (2nd ed.). New York: Cambridge University Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "The new hacker’s dictionary",
+      "author": "Raymond, E. S. (Ed.)",
+      "context": "Raymond, E. S. (Ed.) 1991. The new hacker’s dictionary. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 645
+    },
+    {
+      "title": "The new hacker’s dictionary",
+      "author": "E. S. Raymond",
+      "context": "Raymond, E. S. (Ed.) 1991. The new hacker’s dictionary. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Archaeology and language: The puzzle of Indo-European origins",
+      "author": "C. Renfrew",
+      "context": "Renfrew, C. 1987. Archaeology and language: The puzzle of Indo-European origins. New York: Cambridge University Press.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Introduction to the theory of grammar",
+      "author": "H. van Riemsdijk & E. Williams",
+      "context": "Riemsdijk, H. van, & Williams, E. 1986. Introduction to the theory of grammar. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Cognition and categorization",
+      "author": "E. Rosch & B. Lloyd (Eds.)",
+      "context": "Rosch, E. 1978. Principles of categorization. In E. Rosch & B. Lloyd (Eds.), Cognition and categorization. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Stevens’s handbook of experimental psychology",
+      "author": "R. C. Atkinson, R. J. Herrnstein, G. Lindzey, & R. D. Luce (Eds.)",
+      "context": "Rozin, P., & Schull, J. 1988. The adaptive-evolutionary point of view in experimental psychology. In R. C. Atkinson, R. J. Herrnstein, G. Lindzey, & R. D. Luce (Eds.), Stevens’s handbook of experimental psychology. New York: Wiley.",
+      "source_chunk": 646
+    },
+    {
+      "title": "A guide to the world’s languages, Vol. 1",
+      "author": "M. Ruhlen",
+      "context": "Ruhlen, M. 1987. A guide to the world’s languages, Vol. 1. Stanford University Press.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Parallel distributed processing: Explorations in the microstructure of cognition, Vol. 1: Foundations",
+      "author": "D. E. Rumelhart, J. L. McClelland, & The PDP Research Group",
+      "context": "Rumelhart, D. E., McClelland, J. L., & The PDP Research Group. 1986. Parallel distributed processing: Explorations in the microstructure of cognition, Vol. 1: Foundations. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Genie: An abused child’s flight from silence",
+      "author": "R. Rymer",
+      "context": "Rymer, R. 1993. Genie: An abused child’s flight from silence, New York: HarperCollins.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Coming to terms",
+      "author": "W. Safire",
+      "context": "Safire, W. 1991. Coming to terms. New York: Henry Holt.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Shadows of forgotten ancestors",
+      "author": "C. Sagan & A. Druyan",
+      "context": "Sagan, C., & Druyan, A. 1992. Shadows of forgotten ancestors. New York: Random House.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Tongues of men and angels: The religious language of Pentecostalism",
+      "author": "W. J. Samarin",
+      "context": "Samarin, W. J. 1972. Tongues of men and angels: The religious language of Pentecostalism. New York: Macmillan.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Linguistic evolution",
+      "author": "M. L. Samuels",
+      "context": "Samuels, M. L. 1972. Linguistic evolution. New York: Cambridge University Press.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Language",
+      "author": "E. Sapir",
+      "context": "Sapir, E. 1921. Language. New York: Harcourt, Brace, and World.",
+      "source_chunk": 646
+    },
+    {
+      "title": "Linguistic evolution",
+      "author": "M. L. Samuels",
+      "context": "Samuels, M. L. 1972. Linguistic evolution. New York: Cambridge University Press.",
+      "source_chunk": 647
+    },
+    {
+      "title": "Language",
+      "author": "E. Sapir",
+      "context": "Sapir, E. 1921. Language. New York: Harcourt, Brace, and World.",
+      "source_chunk": 647
+    },
+    {
+      "title": "Course in general linguistics",
+      "author": "F. de Saussure",
+      "context": "Saussure, F. de. 1916/1959. Course in general linguistics. New York: McGraw-Hill.",
+      "source_chunk": 647
+    },
+    {
+      "title": "A man without words",
+      "author": "S. Schaller",
+      "context": "Schaller, S. 1991. A man without words. New York: Summit Books.",
+      "source_chunk": 647
+    },
+    {
+      "title": "Inside computer understanding: Five programs plus miniatures",
+      "author": "R. C. Schanck & C. K. Riesbeck",
+      "context": "Schanck, R. C., & Riesbeck, C. K. 1981. Inside computer understanding: Five programs plus miniatures. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 647
+    },
+    {
+      "title": "The philosophy of language",
+      "author": "J. Searle (Ed.)",
+      "context": "Searle, J. (Ed.) 1971. The philosophy of language. New York: Oxford University Press.",
+      "source_chunk": 647
+    },
+    {
+      "title": "The mental image",
+      "author": "R. N. Shepard",
+      "context": "Shepard, R. N. 1978. The mental image. American Psychologist, 33, 125–137.",
+      "source_chunk": 647
+    },
+    {
+      "title": "The latest on the best: Essays on evolution and optimality",
+      "author": "J. Dupré (Ed.)",
+      "context": "Shepard, R. N. 1987. Evolution of a mesh between principles of the mind and regularities of the world. In J. Dupré (Ed.), The latest on the best: Essays on evolution and optimality. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 647
+    },
+    {
+      "title": "Mental images and their transformations",
+      "author": "R. N. Shepard & L. A. Cooper",
+      "context": "Shepard, R. N., and Cooper, L. A. 1982. Mental images and their transformations. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 647
+    },
+    {
+      "title": "The syntax of words",
+      "author": "E. O. Selkirk",
+      "context": "Selkirk, E. O. 1982. The syntax of words. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 647
+    },
+    {
+      "title": "Mental images and their transformations",
+      "author": "R. N. Shepard and L. A. Cooper",
+      "context": "Shepard, R. N., and Cooper, L. A. 1982. Mental images and their transformations. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "The mother tongue: How linguists have reconstructed the ancestor of all living languages",
+      "author": "V. Shevoroshkin",
+      "context": "Shevoroshkin, V. 1990. The mother tongue: How linguists have reconstructed the ancestor of all living languages. The Sciences, 30, 20–27.",
+      "source_chunk": 648
+    },
+    {
+      "title": "Typology, relationship, and time",
+      "author": "V. Shevoroshkin and T. L. Markey",
+      "context": "Shevoroshkin, V., & Markey, T. L. 1986. Typology, relationship, and time. Ann Arbor, Mich.: Karoma.",
+      "source_chunk": 648
+    },
+    {
+      "title": "Language typology and syntactic description",
+      "author": "T. Shopen (Ed.)",
+      "context": "Shopen, T. (Ed.) 1985. Language typology and syntactic description, 3 vols. New York: Cambridge University Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "Paradigms lost",
+      "author": "J. Simon",
+      "context": "Simon, J. 1980. Paradigms lost. New York: Clarkson Potter.",
+      "source_chunk": 648
+    },
+    {
+      "title": "Computers and human language",
+      "author": "G. W. Smith",
+      "context": "Smith, G. W. 1991. Computers and human language. New York: Oxford University Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "The language of judges",
+      "author": "L. M. Solan",
+      "context": "Solan, L. M. 1993. The language of judges. Chicago: University of Chicago Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "Understanding language through sign language research",
+      "author": "P. Siple (Ed.)",
+      "context": "Siple, P. (Ed.) 1978. Understanding language through sign language research. New York: Academic Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "Language change in childhood and in history",
+      "author": "D. I. Slobin",
+      "context": "Slobin, D. I. 1977. Language change in childhood and in history. In J. Macnamara (Ed.), Language learning and thought. New York: Academic Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "The crosslinguistic study of language acquisition",
+      "author": "D. I. Slobin (Ed.)",
+      "context": "Slobin, D. I. (Ed.) 1985. The crosslinguistic study of language acquisition, Vols. 1 & 2. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 648
+    },
+    {
+      "title": "The crosslinguistic study of language acquisition",
+      "author": "D. I. Slobin (Ed.)",
+      "context": "Slobin, D. I. (Ed.) 1992. The crosslinguistic study of language acquisition, Vol. 3. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 648
+    },
+    {
+      "title": "On anthropological knowledge",
+      "author": "D. Sperber",
+      "context": "Sperber, D. 1982. On anthropological knowledge. New York: Cambridge University Press.",
+      "source_chunk": 648
+    },
+    {
+      "title": "On anthropological knowledge",
+      "author": "D. Sperber",
+      "context": "Sperber, D. 1982. On anthropological knowledge. New York: Cambridge University Press.",
+      "source_chunk": 649
+    },
+    {
+      "title": "Relevance: Communication and cognition",
+      "author": "D. Sperber & D. Wilson",
+      "context": "Sperber, D., & Wilson, D. 1986. Relevance: Communication and cognition. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 649
+    },
+    {
+      "title": "Morphology and computation",
+      "author": "R. Sproat",
+      "context": "Sproat, R. 1992. Morphology and computation. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 649
+    },
+    {
+      "title": "Ol’ Diz",
+      "author": "V. Staten",
+      "context": "Staten, V. 1992. Ol’ Diz. New York: HarperCollins.",
+      "source_chunk": 649
+    },
+    {
+      "title": "An Encyclopedia of AUX: A Study of Cross-Linguistic Equivalence",
+      "author": "S. Steele (with Akmajian, A., Demers, R., Jelinek, E., Kitagawa, C., Oehrle, R., and Wasow, T.)",
+      "context": "Steele, S. (with Akmajian, A., Demers, R., Jelinek, E., Kitagawa, C., Oehrle, R., and Wasow, T.) 1981. An Encyclopedia of AUX: A Study of Cross-Linguistic Equivalence. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 649
+    },
+    {
+      "title": "The cognitive neurosciences",
+      "author": "M. S. Gazzaniga (Ed.)",
+      "context": "Stromswold, K. J. 1994. The cognitive and neural bases of language acquisition. In M. S. Gazzaniga (Ed.), The cognitive neurosciences. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 649
+    },
+    {
+      "title": "The evolution of human sexuality",
+      "author": "Symons, D.",
+      "context": "Symons, D. 1979. The evolution of human sexuality. New York: Oxford University Press.",
+      "source_chunk": 650
+    },
+    {
+      "title": "Nim",
+      "author": "Terrace, H. S.",
+      "context": "Terrace, H. S. 1979. Nim. New York: Knopf.",
+      "source_chunk": 650
+    },
+    {
+      "title": "Et cetera, et cetera: Notes of a wordwatcher",
+      "author": "Thomas, L.",
+      "context": "Thomas L. 1990. Et cetera, et cetera: Notes of a wordwatcher. Boston: Little, Brown.",
+      "source_chunk": 650
+    },
+    {
+      "title": "Classification and index of the world’s languages",
+      "author": "C. F. Voegelin, F. M. Voegelin",
+      "context": "Voegelin, C. F., & Voegelin, F. M. 1977. Classification and index of the world’s languages. New York: Elsevier.",
+      "source_chunk": 651
+    },
+    {
+      "title": "The world’s major langauges",
+      "author": "B. Comrie (Ed.)",
+      "context": "Wald, B. 1990. Swahili and the Bantu languages. In B. Comrie (Ed.), The world’s major langauges. New York: Oxford University Press.",
+      "source_chunk": 651
+    },
+    {
+      "title": "How they do it",
+      "author": "R. A. Wallace",
+      "context": "Wallace, R. A. 1980. How they do it. New York: Morrow.",
+      "source_chunk": 651
+    },
+    {
+      "title": "Aping language",
+      "author": "J. Wallman",
+      "context": "Wallman, J. 1992. Aping language. New York: Cambridge University Press.",
+      "source_chunk": 651
+    },
+    {
+      "title": "Linguistic theory and psychological reality",
+      "author": "M. Halle, J. Bresnan, & G. A. Miller (Eds.)",
+      "context": "Wanner, E., & Maratsos, M. 1978. An ATN approach to comprehension. In M. Halle, J. Bresnan, & G. A. Miller (Eds.), Linguistic theory and psychological reality. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 651
+    },
+    {
+      "title": "The development of language and of language researchers: Papers presented to Roger Brown",
+      "author": "F. Kessel (Ed.)",
+      "context": "Wanner, E. 1988. The parser’s architecture. In F. Kessel (Ed.), The development of language and of language researchers: Papers presented to Roger Brown. Hillsdale, N.J.: Erlbaum.",
+      "source_chunk": 651
+    },
+    {
+      "title": "Neurobiology of neocortex",
+      "author": "P. Rakic & W. Singer (Eds.)",
+      "context": "von der Malsburg, C., & Singer, W. 1988. Principles of cortical network organization. In P. Rakic & W. Singer (Eds.), Neurobiology of neocortex. New York: Wiley.",
+      "source_chunk": 651
+    },
+    {
+      "title": "Behaviorism",
+      "author": "Watson, J. B.",
+      "context": "Watson, J. B. 1925. Behaviorism. New York: Norton.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Computer power and human reason",
+      "author": "Weizenbaum, J.",
+      "context": "Weizenbaum, J. 1976. Computer power and human reason. San Francisco: Freeman.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Formal principles of language acquisition",
+      "author": "Wexler, K., and Culicover, P.",
+      "context": "Wexler, K., and Culicover, P. 1980. Formal principles of language acquisition. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 652
+    },
+    {
+      "title": "American Sign Language and sign systems",
+      "author": "Wilbur, R.",
+      "context": "Wilbur, R. 1979. American Sign Language and sign systems. Baltimore: University Park Press.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Adaptation and natural selection: A critique of some current evolutionary thought",
+      "author": "Williams, G. C.",
+      "context": "Williams, G. C. 1966. Adaptation and natural selection: A critique of some current evolutionary thought. Princeton, N.J.: Princeton University Press.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Natural selection",
+      "author": "Williams, G. C.",
+      "context": "Williams, G. C. 1992. Natural selection. New York: Oxford University Press.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Sacred elephant",
+      "author": "Williams, H.",
+      "context": "Williams, H. 1989. Sacred elephant. New York: Harmony Books.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Style: Toward clarity and grace",
+      "author": "Williams, J. M.",
+      "context": "Williams, J. M. 1990. Style: Toward clarity and grace. Chicago: University of Chicago Press.",
+      "source_chunk": 652
+    },
+    {
+      "title": "The man who mistook his wife for a chattel",
+      "author": "Wilson, M., & Daly, M.",
+      "context": "Wilson, M., & Daly, M. 1992. The man who mistook his wife for a chattel. In Barkow, Cosmides, & Tooby, 1992.",
+      "source_chunk": 652
+    },
+    {
+      "title": "Artificial Intelligence",
+      "author": "Winston, P. H.",
+      "context": "Winston, P. H. 1992. Artificial Intelligence (4th ed.). Reading, Mass.: Addison-Wesley.",
+      "source_chunk": 652
+    },
+    {
+      "title": "The memoirs of Hadrian",
+      "author": "Yourcenar, M.",
+      "context": "Yourcenar, M. 1961. The memoirs of Hadrian. New York: Farrar, Straus.",
+      "source_chunk": 652
+    },
+    {
+      "title": "The memoirs of Hadrian",
+      "author": "Marguerite Yourcenar",
+      "context": "Yourcenar, M. 1961. The memoirs of Hadrian. New York: Farrar, Straus.",
+      "source_chunk": 653
+    },
+    {
+      "title": "Nineteen Eighty-Four",
+      "author": "Orwell",
+      "context": "Nineteen Eighty-Four (Orwell), 44-45, 73",
+      "source_chunk": 675
+    },
+    {
+      "title": "Nineteen Eighty-Four",
+      "author": "Orwell",
+      "context": "Nineteen Eighty-Four (Orwell), 44–45, 73",
+      "source_chunk": 676
+    },
+    {
+      "title": "Two Solitudes",
+      "author": "Hugh MacLennan",
+      "context": "Canada in the 1950s and 1960s was a land of “two solitudes,” as the title of a classic book put it, with the French- and English-speaking communities of Montreal occupying different halves of the island.",
+      "source_chunk": 682
+    },
+    {
+      "title": "Language Learnability and Language Development",
+      "author": "Steven Pinker",
+      "context": "After graduating, I did a postdoctoral fellowship at MIT with Bresnan and developed a theory of language acquisition based on her theory, which I later expanded into a technical book, Language Learnability and Language Development.",
+      "source_chunk": 684
+    },
+    {
+      "title": "Learnability and Cognition",
+      "author": null,
+      "context": "it was presented in a second technical book, Learnability and Cognition.",
+      "source_chunk": 685
+    },
+    {
+      "title": "Words and Rules: The Ingredients of Language",
+      "author": null,
+      "context": "and, improbably, a second popular book on language: Words and Rules: The Ingredients of Language.",
+      "source_chunk": 685
+    },
+    {
+      "title": "The Language Instinct",
+      "author": null,
+      "context": "I wrote the first draft of The Language Instinct over a summer in a day-and-night frenzy, taking one week per chapter, a pace I have not duplicated since.",
+      "source_chunk": 688
+    },
+    {
+      "title": "How the Mind Works",
+      "author": null,
+      "context": "Nor could I have foreseen that some of the loose ends would lead to four subsequent books: How the Mind Works, Words and Rules, The Blank Slate, and The Stuff of Thought.",
+      "source_chunk": 688
+    },
+    {
+      "title": "Words and Rules",
+      "author": null,
+      "context": "Nor could I have foreseen that some of the loose ends would lead to four subsequent books: How the Mind Works, Words and Rules, The Blank Slate, and The Stuff of Thought.",
+      "source_chunk": 688
+    },
+    {
+      "title": "The Blank Slate",
+      "author": null,
+      "context": "Nor could I have foreseen that some of the loose ends would lead to four subsequent books: How the Mind Works, Words and Rules, The Blank Slate, and The Stuff of Thought.",
+      "source_chunk": 688
+    },
+    {
+      "title": "The Stuff of Thought",
+      "author": null,
+      "context": "Nor could I have foreseen that some of the loose ends would lead to four subsequent books: How the Mind Works, Words and Rules, The Blank Slate, and The Stuff of Thought.",
+      "source_chunk": 688
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "I am still shamefaced that the first printing of The Language Instinct announced that flitch is not an English word and contained the remarkable claim that King Arthur spoke Old English (“You must never have met a Welshman,” wrote one reader).",
+      "source_chunk": 689
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "Frequently Asked Questions\n\nHERE ARE THE QUESTIONS I get asked the most often in connection with The Language Instinct:",
+      "source_chunk": 690
+    },
+    {
+      "title": "The Stuff of Thought",
+      "author": "Steven Pinker",
+      "context": "Recently I have shifted my focus to semantics and pragmatics, pursuing questions that grew out of The Stuff of Thought.",
+      "source_chunk": 690
+    },
+    {
+      "title": "The Language Instinct",
+      "author": null,
+      "context": "A book on human genetics or nanotechnology would be hopelessly out of date a dozen years after its publication, but I like to think that The Language Instinct is still a useful introduction to the science of language today.",
+      "source_chunk": 691
+    },
+    {
+      "title": "The Blank Slate",
+      "author": "Steven Pinker",
+      "context": "and my 2002 book, The Blank Slate, explored some of the ramifications of his influence.",
+      "source_chunk": 692
+    },
+    {
+      "title": "Foundations of Language",
+      "author": "Ray Jackendoff",
+      "context": "Jackendoff lays out a coherent vision for the science of language in his recent book Foundations of Language, which I endorse wholeheartedly.",
+      "source_chunk": 692
+    },
+    {
+      "title": "The Nurture Assumption",
+      "author": "Judith Rich Harris",
+      "context": "In her famous 1998 book by that tide, she argued that the most important influence parents have on their children is at the moment of conception.",
+      "source_chunk": 694
+    },
+    {
+      "title": "The Blank Slate",
+      "author": null,
+      "context": "I wrote a foreword to her book and discussed it at length in The Blank Slate.",
+      "source_chunk": 694
+    },
+    {
+      "title": "The Stuff of Thought",
+      "author": "Steven Pinker",
+      "context": "In The Stuff of Thought, I review this new research and argue that the problem with the idea that language affects thought is not that it’s entirely wrong but that there are many ways in which language can affect thought, and people tend to blur them together.",
+      "source_chunk": 697
+    },
+    {
+      "title": "Words and Rules: The Ingredients of Language",
+      "author": null,
+      "context": "Words and Rules: The Ingredients of Language looks at the combinatorial richness of word formation and its implications for the machinery of cognition.",
+      "source_chunk": 698
+    },
+    {
+      "title": "The Stuff of Thought: Language as a Window into Human Nature",
+      "author": null,
+      "context": "The Stuff of Thought: Language as a Window into Human Nature looks at the meanings of words and how they originate and spread.",
+      "source_chunk": 698
+    },
+    {
+      "title": "Simpler Syntax",
+      "author": "Ray Jackendoff and Peter Culicover",
+      "context": "a more recent version with this flavor can be found in Ray Jackendoff and Peter Culicover’s Simpler Syntax.",
+      "source_chunk": 698
+    },
+    {
+      "title": "How Children Learn the Meanings of Words",
+      "author": "Paul Bloom",
+      "context": "In his lovely book How Children Learn the Meanings of Words, Paul Bloom argues that children have no mental mechanisms dedicated to word learning and learn a word the way they learn any other kind of fact.",
+      "source_chunk": 699
+    },
+    {
+      "title": "Words and Rules",
+      "author": null,
+      "context": "The sound pattern of English and the logic behind the vagaries of its spelling are explored more deeply in Words and Rules, including the extraordinary suggestion by Chomsky and Morris Halle that English spelling \"comes remarkably close to being an optimal orthographic system.\"",
+      "source_chunk": 699
+    },
+    {
+      "title": "The Language Instinct",
+      "author": null,
+      "context": "One raging public debate involving language went unmentioned in The Language Instinct: the “reading wars,” or dispute over whether children should be explicitly taught to read by decoding the sounds of words from their spelling (loosely known as “phonics”) or whether they can develop it instinctively by being immersed in a text-rich environment (often called “whole language”).",
+      "source_chunk": 700
+    },
+    {
+      "title": "Why Our Children Can’t Read",
+      "author": "Diane McGuinness",
+      "context": "Diane McGuinness’s Why Our Children Can’t Read is my favorite book on the subject.",
+      "source_chunk": 700
+    },
+    {
+      "title": "The Stuff of Thought",
+      "author": null,
+      "context": "A deeper discussion, which links these phenomena to social and evolutionary psychology, can be found in a chapter called “Games People Play” in The Stuff of Thought.",
+      "source_chunk": 700
+    },
+    {
+      "title": "The Atoms of Language",
+      "author": "Mark Baker",
+      "context": "In The Atoms of Language, the linguist Mark Baker presents an explicit empirical case for a Universal Grammar with a smallish set of parameters differentiating all human languages.",
+      "source_chunk": 701
+    },
+    {
+      "title": "How Babies Talk",
+      "author": "Roberta Golinkoff",
+      "context": "A nice introduction to how babies talk is a book called How Babies Talk by the psychologists Roberta Golinkoff and Kathy Hirsh-Pasek.",
+      "source_chunk": 704
+    },
+    {
+      "title": "How Babies Talk",
+      "author": "Kathy Hirsh-Pasek",
+      "context": "A nice introduction to how babies talk is a book called How Babies Talk by the psychologists Roberta Golinkoff and Kathy Hirsh-Pasek.",
+      "source_chunk": 704
+    },
+    {
+      "title": "The Birth of the Mind",
+      "author": "Gary Marcus",
+      "context": "In his highly readable book The Birth of the Mind, my former student Gary Marcus explains the basic science behind embryonic brain development, and speculates on how the circuits underlying language and cognition might be laid down by genes and early neural activity.",
+      "source_chunk": 707
+    },
+    {
+      "title": "Language Evolution: States of the Art",
+      "author": null,
+      "context": "A recent volume called Language Evolution: States of the Art contains position statements by the major players;",
+      "source_chunk": 708
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "The evolution of language, which didn’t exist as a field when I wrote The Language Instinct, is now the subject of many books, conferences, and research programs.",
+      "source_chunk": 708
+    },
+    {
+      "title": "Language Evolution: States of the Art",
+      "author": null,
+      "context": "I have an essay in it arguing (as I did in this chapter) that language is an adaptation to the “cognitive niche,” in which humans use language to negotiate cooperative relationships and to share technical know-how.",
+      "source_chunk": 708
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "I have an essay in it arguing (as I did in this chapter) that language is an adaptation to the “cognitive niche,” in which humans use language to negotiate cooperative relationships and to share technical know-how.",
+      "source_chunk": 708
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "I have an essay in it arguing (as I did in this chapter) that language is an adaptation to the “cognitive niche,” in which humans use language to negotiate cooperative relationships and to share technical know-how.",
+      "source_chunk": 708
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "I have an essay in it arguing (as I did in this chapter) that language is an adaptation to the “cognitive niche,” in which humans use language to negotiate cooperative relationships and to share technical know-how.",
+      "source_chunk": 708
+    },
+    {
+      "title": "Infinite Jest",
+      "author": "David Foster Wallace",
+      "context": "As a radical language libertine, I even made an appearance as a character in David Foster Wallace’s novel Infinite Jest.",
+      "source_chunk": 710
+    },
+    {
+      "title": "How the Mind Works",
+      "author": "Steven Pinker",
+      "context": "Chapter 13: Mind Design. I have expanded the content of this chapter into two books: How the Mind Works, which is about the other cognitive and emotional instincts that make up human nature...",
+      "source_chunk": 711
+    },
+    {
+      "title": "The Blank Slate",
+      "author": "Steven Pinker",
+      "context": "Chapter 13: Mind Design. I have expanded the content of this chapter into two books: ... and The Blank Slate, which is about the idea of human nature and its political, moral, and emotional colorings.",
+      "source_chunk": 711
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "If you liked The Language Instinct, I think you’ll like these…",
+      "source_chunk": 711
+    },
+    {
+      "title": "Words and Rules",
+      "author": "Steven Pinker",
+      "context": "Steven Pinker, How the Mind Works (1997), Words and Rules (1999), The Blank Slate (2002)...",
+      "source_chunk": 711
+    },
+    {
+      "title": "The Best American Science and Nature Writing",
+      "author": null,
+      "context": "Steven Pinker, How the Mind Works (1997), Words and Rules (1999), The Blank Slate (2002), The Best American Science and Nature Writing (2004)...",
+      "source_chunk": 711
+    },
+    {
+      "title": "The Stuff of Thought",
+      "author": "Steven Pinker",
+      "context": "Steven Pinker, How the Mind Works (1997), Words and Rules (1999), The Blank Slate (2002), The Best American Science and Nature Writing (2004), and The Stuff of Thought (2007).",
+      "source_chunk": 711
+    },
+    {
+      "title": "The Cambridge Encyclopedia of Language",
+      "author": "David Crystal",
+      "context": "David Crystal, The Cambridge Encyclopedia of Language (2nd ed., 1997) and The Cambridge Encyclopedia of the English Language (2nd ed., 2003).",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Cambridge Encyclopedia of the English Language",
+      "author": "David Crystal",
+      "context": "David Crystal, The Cambridge Encyclopedia of Language (2nd ed., 1997) and The Cambridge Encyclopedia of the English Language (2nd ed., 2003).",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Nurture Assumption",
+      "author": "Judith Rich Harris",
+      "context": "Judith Rich Harris, The Nurture Assumption (1998) and No Two Alike (2006).",
+      "source_chunk": 712
+    },
+    {
+      "title": "No Two Alike",
+      "author": "Judith Rich Harris",
+      "context": "Judith Rich Harris, The Nurture Assumption (1998) and No Two Alike (2006).",
+      "source_chunk": 712
+    },
+    {
+      "title": "Word on the Street: Debunking the Myth of “Pure” Standard English",
+      "author": "John McWhorter",
+      "context": "John McWhorter, Word on the Street: Debunking the Myth of “Pure” Standard English (2001), and The Power of Babel: A Natural History of Language (2005).",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Power of Babel: A Natural History of Language",
+      "author": "John McWhorter",
+      "context": "John McWhorter, Word on the Street: Debunking the Myth of “Pure” Standard English (2001), and The Power of Babel: A Natural History of Language (2005).",
+      "source_chunk": 712
+    },
+    {
+      "title": "Far from the Madding Gerund, and Other Dispatches from Language Log",
+      "author": "Mark Liberman and Geoffrey K. Pullum",
+      "context": "Mark Liberman and Geoffrey K. Pullum, Far from the Madding Gerund, and Other Dispatches from Language Log (2006).",
+      "source_chunk": 712
+    },
+    {
+      "title": "Why Our Children Can’t Read and What We Can Do About It: A Scientific Revolution in Reading",
+      "author": "Diane McGuinness",
+      "context": "Diane McGuinness, Why Our Children Can’t Read and What We Can Do About It: A Scientific Revolution in Reading (1997).",
+      "source_chunk": 712
+    },
+    {
+      "title": "Late-Talking Children",
+      "author": "Thomas Sowell",
+      "context": "Thomas Sowell, Late-Talking Children (1998) and The Einstein Syndrome: Bright Children Who Talk Late (2002).",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Einstein Syndrome: Bright Children Who Talk Late",
+      "author": "Thomas Sowell",
+      "context": "Thomas Sowell, Late-Talking Children (1998) and The Einstein Syndrome: Bright Children Who Talk Late (2002).",
+      "source_chunk": 712
+    },
+    {
+      "title": "The Mother Tongue: English and How It Got That Way",
+      "author": "Bill Bryson",
+      "context": "Bill Bryson, The Mother Tongue: English and How It Got That Way (1991).",
+      "source_chunk": 712
+    },
+    {
+      "title": "Words and Things",
+      "author": "Roger Brown",
+      "context": "Roger Brown, Words and Things (1958).",
+      "source_chunk": 712
+    },
+    {
+      "title": "Words and Things",
+      "author": "Roger Brown",
+      "context": "Roger Brown, Words and Things (1958). One of the inspirations for this book, from my graduate school adviser.",
+      "source_chunk": 713
+    },
+    {
+      "title": "The Workings of Language",
+      "author": null,
+      "context": "Rebecca Wheeler (Ed.), The Workings of Language (1999), and Stuart Hirschberg and Terry Hirschberg (Eds.), Reflections on Language (1999). Essays by linguists and journalists on many aspects of language in the public sphere, including “uptalk,” accents, sex differences, Ebonics, the reading wars, literary style, and the English-only movement.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Reflections on Language",
+      "author": "Stuart Hirschberg and Terry Hirschberg (Eds.)",
+      "context": "Rebecca Wheeler (Ed.), The Workings of Language (1999), and Stuart Hirschberg and Terry Hirschberg (Eds.), Reflections on Language (1999). Essays by linguists and journalists on many aspects of language in the public sphere, including “uptalk,” accents, sex differences, Ebonics, the reading wars, literary style, and the English-only movement.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Empires of the World",
+      "author": "Nicholas Ostler",
+      "context": "Nicholas Ostler, Empires of the World (2005). A history of the world through the history of its languages.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Proust and the Squid: The Story and Science of the Reading Brain",
+      "author": "Maryanne Wolf",
+      "context": "Maryanne Wolf, Proust and the Squid: The Story and Science of the Reading Brain (2007). Last-minute addition: another excellent book on the science of reading.",
+      "source_chunk": 713
+    },
+    {
+      "title": "WORDS AND RULES: THE INGREDIENTS OF LANGUAGE",
+      "author": "Steven Pinker",
+      "context": "WORDS AND RULES: THE INGREDIENTS OF LANGUAGE\n\nHow does language work, and how do we learn to speak? Why do languages change over time, and why do they have so many quirks and irregularities? In this original and totally entertaining book, written in the same engaging style that illuminated his bestselling classics, The Language Instinct and How the Mind Works, Steven Pinker explores the profound mysteries of language.",
+      "source_chunk": 713
+    },
+    {
+      "title": "Foundations of Language",
+      "author": "Ray Jackendoff",
+      "context": "Foundations of Language: Jackendoff 2002.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Pirahã",
+      "author": "Daniel L. Everett",
+      "context": "Pirahã: Everett 2005.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Ebonics",
+      "author": "John McWhorter",
+      "context": "Ebonics: McWhorter 1999; Pullum 1999.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Do parents matter?",
+      "author": "Judith Rich Harris",
+      "context": "Do parents matter? Harris 1998, 2006; Pinker 2002, chapter 19.",
+      "source_chunk": 714
+    },
+    {
+      "title": "How children learn the meanings of words",
+      "author": "Paul Bloom",
+      "context": "How children learn the meanings of words: Bloom 1999.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Reading wars",
+      "author": "Deborah McGuinness",
+      "context": "Reading wars: McGuinness 1997; Anderson 2000.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Pirahã again",
+      "author": "Daniel L. Everett",
+      "context": "Pirahã again: Everett 2005, which includes several commentaries; Liberman 2006; Nevins, Pesetsky, & Rodrigues 2007.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Minimalism",
+      "author": "Noam Chomsky",
+      "context": "Minimalism: Chomsky 1995.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Simpler syntax",
+      "author": "Joan Bresnan",
+      "context": "Simpler syntax: Bresnan 1982, Culicover, & Jackendoff 2005.",
+      "source_chunk": 714
+    },
+    {
+      "title": "Dr. Dolittle’s delusion: Animal communication, linguistics, and the uniqueness of human language",
+      "author": "S. R. Anderson",
+      "context": "Anderson, S. R. 2004. Dr. Dolittle’s delusion: Animal communication, linguistics, and the uniqueness of human language. New Haven: Yale University Press.",
+      "source_chunk": 716
+    },
+    {
+      "title": "The atoms of language",
+      "author": "M. Baker",
+      "context": "Baker, M. 2001. The atoms of language. New York: Basic Books.",
+      "source_chunk": 716
+    },
+    {
+      "title": "Noam Chomsky: A life of dissent",
+      "author": "R. F. Barsky",
+      "context": "Barsky, R. F. 1997. Noam Chomsky: A life of dissent. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 716
+    },
+    {
+      "title": "Second language acquisition and the critical period hypothesis",
+      "author": "D. Birdsong (ed.)",
+      "context": "Birdsong, D., ed. 1999. Second language acquisition and the critical period hypothesis. Mahwah, N.J.: Erlbaum.",
+      "source_chunk": 716
+    },
+    {
+      "title": "How children learn the meanings of words",
+      "author": "P. Bloom",
+      "context": "Bloom, P. 1999. How children learn the meanings of words. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 716
+    },
+    {
+      "title": "The mental representation of grammatical relations",
+      "author": "J. Bresnan",
+      "context": "Bresnan, J. 1982. The mental representation of grammatical relations. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 716
+    },
+    {
+      "title": "Genes, peoples, and languages",
+      "author": "L. L. Cavalli-Sforza",
+      "context": "Cavalli-Sforza, L. L. 2000. Genes, peoples, and languages. New York: North Point Press.",
+      "source_chunk": 716
+    },
+    {
+      "title": "The minimalist program",
+      "author": "N. Chomsky",
+      "context": "Chomsky, N. 1995. The minimalist program. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 716
+    },
+    {
+      "title": "The Chomsky reader",
+      "author": "N. Chomsky & J. Peck",
+      "context": "Chomsky, N., & Peck, J. 1987. The Chomsky reader. New York: Pantheon Books.",
+      "source_chunk": 716
+    },
+    {
+      "title": "The minimalist program",
+      "author": "Noam Chomsky",
+      "context": "Chomsky, N. 1995. The minimalist program. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 717
+    },
+    {
+      "title": "The Chomsky reader",
+      "author": "Noam Chomsky, Jonathan Peck",
+      "context": "Chomsky, N., & Peck, J. 1987. The Chomsky reader. New York: Pantheon Books.",
+      "source_chunk": 717
+    },
+    {
+      "title": "Language evolution: States of the art",
+      "author": "Morten H. Christiansen, Simon Kirby",
+      "context": "Christiansen, M., & Kirby, S., eds. 2003. Language evolution: States of the art. New York: Oxford University Press.",
+      "source_chunk": 717
+    },
+    {
+      "title": "The anti-Chomsky reader",
+      "author": "Paul Collier, David Horowitz",
+      "context": "Collier, P., & Horowitz, D. 2004. The anti-Chomsky reader. San Francisco: Encounter Books.",
+      "source_chunk": 717
+    },
+    {
+      "title": "Simpler Syntax",
+      "author": "Peter W. Culicover, Ray Jackendoff",
+      "context": "Culicover, P. W., & Jackendoff, R. 2005. Simpler Syntax. New York: Oxford University Press.",
+      "source_chunk": 717
+    },
+    {
+      "title": "Investigations in universal grammar: A guide to experiments on the acquisition of syntax and semantics, language, speech, and communication",
+      "author": "Stephen Grain, Robert Thornton",
+      "context": "Grain, S., & Thornton, R. 1998. Investigations in universal grammar: A guide to experiments on the acquisition of syntax and semantics, language, speech, and communication. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 717
+    },
+    {
+      "title": "The cognitive neurosciences",
+      "author": "M. S. Gazzaniga",
+      "context": "Gazzaniga, M. S. 2004. The cognitive neurosciences. 3rd ed. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 718
+    },
+    {
+      "title": "Language in mind: Advances in the study of language and thought",
+      "author": null,
+      "context": "Gentner, D., & Goldin-Meadow, S., eds. 2003. Language in mind: Advances in the study of language and thought. Cambridge, Mass.: MIT Press.",
+      "source_chunk": 718
+    },
+    {
+      "title": "How babies talk: The magic and mystery of language in the first three years of life",
+      "author": "R. Golinkoff and K. Hirsh-Pasek",
+      "context": "Golinkoff, R., & Hirsh-Pasek, K. 2000. How babies talk: The magic and mystery of language in the first three years of life. New York: Penguin.",
+      "source_chunk": 718
+    },
+    {
+      "title": "The nurture assumption: Why children turn out the way they do",
+      "author": "J. R. Harris",
+      "context": "Harris, J. R. 1998. The nurture assumption: Why children turn out the way they do. New York: Free Press.",
+      "source_chunk": 718
+    },
+    {
+      "title": "No two alike: Human nature and human individuality",
+      "author": "J. R. Harris",
+      "context": "Harris, J. R. 2006. No two alike: Human nature and human individuality. New York: Norton.",
+      "source_chunk": 718
+    },
+    {
+      "title": "The nurture assumption: Why children turn out the way they do",
+      "author": "J. R. Harris",
+      "context": "Harris, J. R. 1998. The nurture assumption: Why children turn out the way they do. New York: Free Press.",
+      "source_chunk": 719
+    },
+    {
+      "title": "No two alike: Human nature and human individuality",
+      "author": "J. R. Harris",
+      "context": "———. 2006. No two alike: Human nature and human individuality. New York: Norton.",
+      "source_chunk": 719
+    },
+    {
+      "title": "Foundations of language: Brain, meaning, grammar, evolution",
+      "author": "R. Jackendoff",
+      "context": "Jackendoff, R. 2002. Foundations of language: Brain, meaning, grammar, evolution. New York: Oxford University Press.",
+      "source_chunk": 719
+    },
+    {
+      "title": "The first word: The search for the origins of language",
+      "author": "C. Kenneally",
+      "context": "Kenneally, C. 2007. The first word: The search for the origins of language. New York: Viking.",
+      "source_chunk": 719
+    },
+    {
+      "title": "Space in language and cognition",
+      "author": "S. C. Levinson",
+      "context": "Levinson, S. C. 2003. Space in language and cognition. New York: Cambridge University Press.",
+      "source_chunk": 719
+    },
+    {
+      "title": "The birth of the mind",
+      "author": "G. F. Marcus",
+      "context": "Marcus, G. F. 2002. The birth of the mind. New York: Basic Books.",
+      "source_chunk": 719
+    },
+    {
+      "title": "The Cambridge companion to Chomsky",
+      "author": "J. A. McGilvray",
+      "context": "McGilvray, J. A. 2005. The Cambridge companion to Chomsky. New York: Cambridge University Press.",
+      "source_chunk": 719
+    },
+    {
+      "title": "Why our children can’t read",
+      "author": "D. McGuinness",
+      "context": "McGuinness, D. 1997. Why our children can’t read. New York: Free Press.",
+      "source_chunk": 719
+    },
+    {
+      "title": "The Cambridge companion to Chomsky",
+      "author": "J. A. McGilvray",
+      "context": "McGilvray, J. A. 2005. The Cambridge companion to Chomsky. New York: Cambridge University Press.",
+      "source_chunk": 720
+    },
+    {
+      "title": "Why our children can’t read",
+      "author": "D. McGuinness",
+      "context": "McGuinness, D. 1997. Why our children can’t read. New York: Free Press.",
+      "source_chunk": 720
+    },
+    {
+      "title": "Language classification by numbers",
+      "author": "A. M. S. McMahon & R. McMahon",
+      "context": "McMahon, A. M. S., & McMahon, R. 2005. Language classification by numbers, Oxford linguistics. New York: Oxford University Press.",
+      "source_chunk": 720
+    },
+    {
+      "title": "Word on the street: Debunking the myth of “pure” standard English",
+      "author": "J. McWhorter",
+      "context": "McWhorter, J. 1999. Word on the street: Debunking the myth of “pure” standard English. Westport, Conn.: Praeger.",
+      "source_chunk": 720
+    },
+    {
+      "title": "The Alex studies: Cognitive and communicative abilities of grey parrots",
+      "author": "I. M. Pepperberg",
+      "context": "Pepperberg, I. M. 1999. The Alex studies: Cognitive and communicative abilities of grey parrots. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 720
+    },
+    {
+      "title": "The blank slate: The modern denial of human nature",
+      "author": "S. Pinker",
+      "context": "Pinker, S. 2002. The blank slate: The modern denial of human nature. New York: Penguin.",
+      "source_chunk": 720
+    },
+    {
+      "title": "Constructing a language: A usage-based theory of language acquisition",
+      "author": "M. Tomasello",
+      "context": "Tomasello, M. 2003. Constructing a language: A usage-based theory of language acquisition. Cambridge, Mass.: Harvard University Press.",
+      "source_chunk": 722
+    },
+    {
+      "title": "How the Mind Works",
+      "author": "Steven Pinker",
+      "context": "He is the author of six books, including How the Mind Works and The Blank Slate (both Pulitzer Prize finalists and winners of the William James Book Prize), as well as Words and Rules and The Stuff of Thought.",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Blank Slate",
+      "author": "Steven Pinker",
+      "context": "He is the author of six books, including How the Mind Works and The Blank Slate (both Pulitzer Prize finalists and winners of the William James Book Prize), as well as Words and Rules and The Stuff of Thought.",
+      "source_chunk": 723
+    },
+    {
+      "title": "Words and Rules",
+      "author": "Steven Pinker",
+      "context": "He is the author of six books, including How the Mind Works and The Blank Slate (both Pulitzer Prize finalists and winners of the William James Book Prize), as well as Words and Rules and The Stuff of Thought.",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Stuff of Thought",
+      "author": "Steven Pinker",
+      "context": "He is the author of six books, including How the Mind Works and The Blank Slate (both Pulitzer Prize finalists and winners of the William James Book Prize), as well as Words and Rules and The Stuff of Thought.",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Selfish Gene",
+      "author": "Richard Dawkins",
+      "context": "—Richard Dawkins, author of The Selfish Gene",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "MORE PRAISE FOR\n\nThe Language Instinct",
+      "source_chunk": 723
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "Whatever its eventual impact on linguistics and psychology, The Language Instinct will undoubtedly be greeted as a distinguished contribution to the lay understanding of science.",
+      "source_chunk": 726
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "Run, don’t walk, to your local bookstore and buy The Language Instinct. In a dazzling, informative, and funny book, Steven Pinker brings you into the wonderful world of language.",
+      "source_chunk": 727
+    },
+    {
+      "title": "The Language Instinct",
+      "author": "Steven Pinker",
+      "context": "Steven Pinker has made several landmark contributions to cognitive science in the past, and his latest book The Language Instinct constitutes yet another one.",
+      "source_chunk": 728
+    },
+    {
+      "title": "The Mind’s New Science",
+      "author": "Howard Gardner",
+      "context": "—Howard Gardner, Graduate School of Education, Harvard University; author of The Mind’s New Science",
+      "source_chunk": 729
+    },
+    {
+      "title": "The Stuff of Thought: Language and Human Nature",
+      "author": "Steven Pinker",
+      "context": "OTHER BOOKS BY STEVEN PINKER\n\nThe Stuff of Thought: Language and Human Nature",
+      "source_chunk": 729
+    },
+    {
+      "title": "The Blank Slate: The Modern Denial of Human Nature",
+      "author": "Steven Pinker",
+      "context": "OTHER BOOKS BY STEVEN PINKER\n\nThe Blank Slate: The Modern Denial of Human Nature",
+      "source_chunk": 729
+    },
+    {
+      "title": "Words and Rules: The Ingredients of Language",
+      "author": "Steven Pinker",
+      "context": "OTHER BOOKS BY STEVEN PINKER\n\nWords and Rules: The Ingredients of Language",
+      "source_chunk": 729
+    },
+    {
+      "title": "How the Mind Works",
+      "author": "Steven Pinker",
+      "context": "OTHER BOOKS BY STEVEN PINKER\n\nHow the Mind Works",
+      "source_chunk": 729
+    },
+    {
+      "title": "Learnability and Cognition: The Acquisition of Argument Structure",
+      "author": "Steven Pinker",
+      "context": "OTHER BOOKS BY STEVEN PINKER\n\nLearnability and Cognition: The Acquisition of Argument Structure",
+      "source_chunk": 729
+    },
+    {
+      "title": "Language Learnability and Language Development",
+      "author": "Steven Pinker",
+      "context": "OTHER BOOKS BY STEVEN PINKER\n\nLanguage Learnability and Language Development",
+      "source_chunk": 729
+    }
+  ]
+}
